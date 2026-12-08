@@ -2,7 +2,7 @@
 
 Source-verified VPN, password manager, and security software affiliate programs.
 
-Live ranked page with full terms, approval requirements, and sources: [https://bestaffiliateprograms.cc/best-affiliate-programs/rankings/recurring-vpn](https://bestaffiliateprograms.cc/best-affiliate-programs/rankings/recurring-vpn?utm_source=github&utm_medium=open-data&utm_campaign=payout-tables)
+Live ranked page with full terms, approval requirements, and sources: [https://bestaffiliateprograms.cc/best-affiliate-programs/rankings/recurring-vpn](https://bestaffiliateprograms.cc/best-affiliate-programs/rankings/recurring-vpn-security?utm_source=github&utm_medium=open-data&utm_campaign=payout-tables)
 
 Snapshot date: 2026-12-08 (102 verified open-data programs matched; top 50 shown below).
 
