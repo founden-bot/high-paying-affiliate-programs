@@ -16,6 +16,9 @@ Every row is date-stamped (`lastVerified`) and traces to each brand's published 
 | Ecommerce & Creator Platforms | [tables/ecommerce-creator.md](tables/ecommerce-creator.md) | [Best Ecommerce Affiliate Programs](https://bestaffiliateprograms.cc/best-affiliate-programs/ecommerce?utm_source=github&utm_medium=open-data&utm_campaign=payout-tables) |
 | Developer Tools & APIs | [tables/developer-tools.md](tables/developer-tools.md) | [Best Developer Tools Affiliate Programs](https://bestaffiliateprograms.cc/best-affiliate-programs/for/developer-tools?utm_source=github&utm_medium=open-data&utm_campaign=payout-tables) |
 | Lifetime Recurring Commission | [tables/lifetime-recurring.md](tables/lifetime-recurring.md) | [Lifetime Recurring Ranking](https://bestaffiliateprograms.cc/best-affiliate-programs/rankings/lifetime-recurring?utm_source=github&utm_medium=open-data&utm_campaign=payout-tables) |
+| PayPal Payouts | [tables/paypal-payouts.md](tables/paypal-payouts.md) | [PayPal Payouts Ranking](https://bestaffiliateprograms.cc/best-affiliate-programs/rankings/paypal-payouts?utm_source=github&utm_medium=open-data&utm_campaign=payout-tables) |
+| Pay Per Lead / Sign-Up | [tables/pay-per-lead.md](tables/pay-per-lead.md) | [Pay Per Lead Ranking](https://bestaffiliateprograms.cc/best-affiliate-programs/rankings/pay-per-lead?utm_source=github&utm_medium=open-data&utm_campaign=payout-tables) |
+| Head-to-Head Comparisons (101 pairs) | [tables/head-to-head-comparisons.md](tables/head-to-head-comparisons.md) | [Compare Hub](https://bestaffiliateprograms.cc/compare?utm_source=github&utm_medium=open-data&utm_campaign=payout-tables) |
 
 ## More Live Payout Rankings & Comparisons
 
