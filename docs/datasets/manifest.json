@@ -1,0 +1,758 @@
+[
+  {
+    "id": "2027-recurring-b2b-saas-commission-benchmarks",
+    "shortName": "Recurring B2B SaaS",
+    "title": "2027 Recurring B2B SaaS Affiliate Commission-Rate Benchmark Report",
+    "publishedDate": "2026-12-13",
+    "benchmarkYear": 2027,
+    "programCount": 350,
+    "recurringCount": 350,
+    "recurringSharePct": 100,
+    "medianCommissionPct": 25,
+    "p75CommissionPct": 30,
+    "maxCommissionPct": 100,
+    "medianCookieDays": 60,
+    "medianModeledValueUsd": 70,
+    "p75ModeledValueUsd": 94,
+    "maxModeledValueUsd": 1000,
+    "topNetworks": [
+      {
+        "name": "In-house",
+        "count": 144
+      },
+      {
+        "name": "Dub",
+        "count": 56
+      },
+      {
+        "name": "PartnerStack",
+        "count": 43
+      },
+      {
+        "name": "FirstPromoter",
+        "count": 33
+      },
+      {
+        "name": "Rewardful",
+        "count": 20
+      },
+      {
+        "name": "Impact",
+        "count": 11
+      }
+    ],
+    "primaryUrl": "https://bestaffiliateprograms.cc/best/recurring-b2b-saas",
+    "secondaryUrls": [
+      {
+        "label": "All SaaS Affiliate Programs",
+        "url": "https://bestaffiliateprograms.cc/best-affiliate-programs/saas"
+      },
+      {
+        "label": "Recurring Affiliate Calculator",
+        "url": "https://bestaffiliateprograms.cc/recurring-affiliate-calculator"
+      },
+      {
+        "label": "Sponsor Your SaaS Program ($1/click)",
+        "url": "https://bestaffiliateprograms.cc/advertise"
+      }
+    ],
+    "pdfFile": "2027-recurring-b2b-saas-commission-benchmarks.pdf",
+    "csvFile": "2027-recurring-b2b-saas-commission-benchmarks.csv",
+    "jsonFile": "2027-recurring-b2b-saas-commission-benchmarks.json",
+    "htmlFile": "2027-recurring-b2b-saas-commission-benchmarks.html",
+    "pdfSizeBytes": 475475
+  },
+  {
+    "id": "2027-ai-saas-generative-ai-affiliate-benchmarks",
+    "shortName": "AI SaaS & Generative AI",
+    "title": "2027 AI SaaS & Generative AI Affiliate Commission-Rate Benchmark Report",
+    "publishedDate": "2026-12-13",
+    "benchmarkYear": 2027,
+    "programCount": 366,
+    "recurringCount": 252,
+    "recurringSharePct": 69,
+    "medianCommissionPct": 30,
+    "p75CommissionPct": 33,
+    "maxCommissionPct": 100,
+    "medianCookieDays": 60,
+    "medianModeledValueUsd": 53,
+    "p75ModeledValueUsd": 90,
+    "maxModeledValueUsd": 1000,
+    "topNetworks": [
+      {
+        "name": "In-house",
+        "count": 149
+      },
+      {
+        "name": "Dub",
+        "count": 52
+      },
+      {
+        "name": "PartnerStack",
+        "count": 31
+      },
+      {
+        "name": "FirstPromoter",
+        "count": 26
+      },
+      {
+        "name": "Rewardful",
+        "count": 25
+      },
+      {
+        "name": "FlexOffers",
+        "count": 18
+      }
+    ],
+    "primaryUrl": "https://bestaffiliateprograms.cc/best/high-ticket-ai-affiliate-programs",
+    "secondaryUrls": [
+      {
+        "label": "AI Tools Affiliate Directory",
+        "url": "https://bestaffiliateprograms.cc/best-affiliate-programs/for/ai-tools"
+      },
+      {
+        "label": "AI Video Affiliate Programs",
+        "url": "https://bestaffiliateprograms.cc/best-affiliate-programs/for/ai-video"
+      },
+      {
+        "label": "Recurring Affiliate Calculator",
+        "url": "https://bestaffiliateprograms.cc/recurring-affiliate-calculator"
+      }
+    ],
+    "pdfFile": "2027-ai-saas-generative-ai-affiliate-benchmarks.pdf",
+    "csvFile": "2027-ai-saas-generative-ai-affiliate-benchmarks.csv",
+    "jsonFile": "2027-ai-saas-generative-ai-affiliate-benchmarks.json",
+    "htmlFile": "2027-ai-saas-generative-ai-affiliate-benchmarks.html",
+    "pdfSizeBytes": 487395
+  },
+  {
+    "id": "2027-affiliate-tracking-partner-software-benchmarks",
+    "shortName": "Affiliate Tracking & Partner Software",
+    "title": "2027 Affiliate Tracking & Partner Software Commission-Rate Benchmark Report",
+    "publishedDate": "2026-12-13",
+    "benchmarkYear": 2027,
+    "programCount": 58,
+    "recurringCount": 39,
+    "recurringSharePct": 67,
+    "medianCommissionPct": 27.5,
+    "p75CommissionPct": 30,
+    "maxCommissionPct": 75,
+    "medianCookieDays": 60,
+    "medianModeledValueUsd": 77,
+    "p75ModeledValueUsd": 120,
+    "maxModeledValueUsd": 1000,
+    "topNetworks": [
+      {
+        "name": "In-house",
+        "count": 18
+      },
+      {
+        "name": "PartnerStack",
+        "count": 9
+      },
+      {
+        "name": "FirstPromoter",
+        "count": 6
+      },
+      {
+        "name": "Rewardful",
+        "count": 5
+      },
+      {
+        "name": "Tapfiliate",
+        "count": 3
+      },
+      {
+        "name": "Dub",
+        "count": 3
+      }
+    ],
+    "primaryUrl": "https://bestaffiliateprograms.cc/blog/best-saas-affiliate-software-programs-2026",
+    "secondaryUrls": [
+      {
+        "label": "Marketing & Partner SaaS Directory",
+        "url": "https://bestaffiliateprograms.cc/best-affiliate-programs/marketing"
+      },
+      {
+        "label": "All Affiliate Networks",
+        "url": "https://bestaffiliateprograms.cc/networks"
+      },
+      {
+        "label": "Sponsor Your Program ($1/click)",
+        "url": "https://bestaffiliateprograms.cc/advertise"
+      }
+    ],
+    "pdfFile": "2027-affiliate-tracking-partner-software-benchmarks.pdf",
+    "csvFile": "2027-affiliate-tracking-partner-software-benchmarks.csv",
+    "jsonFile": "2027-affiliate-tracking-partner-software-benchmarks.json",
+    "htmlFile": "2027-affiliate-tracking-partner-software-benchmarks.html",
+    "pdfSizeBytes": 492153
+  },
+  {
+    "id": "2027-email-marketing-newsletter-affiliate-benchmarks",
+    "shortName": "Email Marketing & Newsletters",
+    "title": "2027 Email Marketing & Newsletter Platform Affiliate Commission Benchmarks",
+    "publishedDate": "2026-12-13",
+    "benchmarkYear": 2027,
+    "programCount": 97,
+    "recurringCount": 73,
+    "recurringSharePct": 75,
+    "medianCommissionPct": 30,
+    "p75CommissionPct": 30,
+    "maxCommissionPct": 100,
+    "medianCookieDays": 90,
+    "medianModeledValueUsd": 70,
+    "p75ModeledValueUsd": 110,
+    "maxModeledValueUsd": 399,
+    "topNetworks": [
+      {
+        "name": "In-house",
+        "count": 38
+      },
+      {
+        "name": "PartnerStack",
+        "count": 17
+      },
+      {
+        "name": "Dub",
+        "count": 10
+      },
+      {
+        "name": "FirstPromoter",
+        "count": 8
+      },
+      {
+        "name": "Impact",
+        "count": 4
+      },
+      {
+        "name": "Tolt",
+        "count": 4
+      }
+    ],
+    "primaryUrl": "https://bestaffiliateprograms.cc/best/email-marketing",
+    "secondaryUrls": [
+      {
+        "label": "Email Marketing Niche Directory",
+        "url": "https://bestaffiliateprograms.cc/best-affiliate-programs/for/email-marketing"
+      },
+      {
+        "label": "Email Marketing Affiliate Guide",
+        "url": "https://bestaffiliateprograms.cc/blog/best-email-marketing-affiliate-programs-2026"
+      },
+      {
+        "label": "Recurring Affiliate Calculator",
+        "url": "https://bestaffiliateprograms.cc/recurring-affiliate-calculator"
+      }
+    ],
+    "pdfFile": "2027-email-marketing-newsletter-affiliate-benchmarks.pdf",
+    "csvFile": "2027-email-marketing-newsletter-affiliate-benchmarks.csv",
+    "jsonFile": "2027-email-marketing-newsletter-affiliate-benchmarks.json",
+    "htmlFile": "2027-email-marketing-newsletter-affiliate-benchmarks.html",
+    "pdfSizeBytes": 476076
+  },
+  {
+    "id": "2027-seo-content-marketing-saas-affiliate-benchmarks",
+    "shortName": "SEO & Content Marketing SaaS",
+    "title": "2027 SEO & Content Marketing SaaS Affiliate Commission-Rate Benchmarks",
+    "publishedDate": "2026-12-13",
+    "benchmarkYear": 2027,
+    "programCount": 55,
+    "recurringCount": 42,
+    "recurringSharePct": 76,
+    "medianCommissionPct": 30,
+    "p75CommissionPct": 30,
+    "maxCommissionPct": 50,
+    "medianCookieDays": 60,
+    "medianModeledValueUsd": 70,
+    "p75ModeledValueUsd": 105,
+    "maxModeledValueUsd": 280,
+    "topNetworks": [
+      {
+        "name": "In-house",
+        "count": 23
+      },
+      {
+        "name": "FirstPromoter",
+        "count": 6
+      },
+      {
+        "name": "Rewardful",
+        "count": 6
+      },
+      {
+        "name": "FlexOffers",
+        "count": 4
+      },
+      {
+        "name": "Dub",
+        "count": 4
+      },
+      {
+        "name": "PartnerStack",
+        "count": 3
+      }
+    ],
+    "primaryUrl": "https://bestaffiliateprograms.cc/best-affiliate-programs/for/seo-tools",
+    "secondaryUrls": [
+      {
+        "label": "SEO Affiliate Programs Guide",
+        "url": "https://bestaffiliateprograms.cc/blog/best-seo-affiliate-programs-2026"
+      },
+      {
+        "label": "Marketing Affiliate Directory",
+        "url": "https://bestaffiliateprograms.cc/best-affiliate-programs/marketing"
+      },
+      {
+        "label": "Compare Programs Side by Side",
+        "url": "https://bestaffiliateprograms.cc/compare"
+      }
+    ],
+    "pdfFile": "2027-seo-content-marketing-saas-affiliate-benchmarks.pdf",
+    "csvFile": "2027-seo-content-marketing-saas-affiliate-benchmarks.csv",
+    "jsonFile": "2027-seo-content-marketing-saas-affiliate-benchmarks.json",
+    "htmlFile": "2027-seo-content-marketing-saas-affiliate-benchmarks.html",
+    "pdfSizeBytes": 488681
+  },
+  {
+    "id": "2027-web-hosting-cloud-cpa-affiliate-benchmarks",
+    "shortName": "Managed Web Hosting & Cloud CPA",
+    "title": "2027 Managed Web Hosting & Cloud CPA Affiliate Commission Benchmarks",
+    "publishedDate": "2026-12-13",
+    "benchmarkYear": 2027,
+    "programCount": 118,
+    "recurringCount": 27,
+    "recurringSharePct": 23,
+    "medianCommissionPct": 25,
+    "p75CommissionPct": 35,
+    "maxCommissionPct": 100,
+    "medianCookieDays": 60,
+    "medianModeledValueUsd": 45,
+    "p75ModeledValueUsd": 75,
+    "maxModeledValueUsd": 300,
+    "topNetworks": [
+      {
+        "name": "In-house",
+        "count": 72
+      },
+      {
+        "name": "Impact",
+        "count": 15
+      },
+      {
+        "name": "FlexOffers",
+        "count": 5
+      },
+      {
+        "name": "CJ",
+        "count": 5
+      },
+      {
+        "name": "Awin",
+        "count": 4
+      },
+      {
+        "name": "In-house (WHMCS)",
+        "count": 3
+      }
+    ],
+    "primaryUrl": "https://bestaffiliateprograms.cc/best/web-hosting-cpa",
+    "secondaryUrls": [
+      {
+        "label": "All Hosting Affiliate Programs",
+        "url": "https://bestaffiliateprograms.cc/best-affiliate-programs/hosting"
+      },
+      {
+        "label": "Web Hosting Affiliate Guide",
+        "url": "https://bestaffiliateprograms.cc/blog/best-web-hosting-affiliate-programs-2026"
+      },
+      {
+        "label": "Web Hosting Niche Rankings",
+        "url": "https://bestaffiliateprograms.cc/best-affiliate-programs/for/web-hosting"
+      }
+    ],
+    "pdfFile": "2027-web-hosting-cloud-cpa-affiliate-benchmarks.pdf",
+    "csvFile": "2027-web-hosting-cloud-cpa-affiliate-benchmarks.csv",
+    "jsonFile": "2027-web-hosting-cloud-cpa-affiliate-benchmarks.json",
+    "htmlFile": "2027-web-hosting-cloud-cpa-affiliate-benchmarks.html",
+    "pdfSizeBytes": 492137
+  },
+  {
+    "id": "2027-devtools-apis-cloud-gpu-affiliate-benchmarks",
+    "shortName": "Developer Tools, APIs & Cloud GPU",
+    "title": "2027 Developer Tools, APIs & Cloud Infrastructure Affiliate Benchmarks",
+    "publishedDate": "2026-12-13",
+    "benchmarkYear": 2027,
+    "programCount": 149,
+    "recurringCount": 88,
+    "recurringSharePct": 59,
+    "medianCommissionPct": 20,
+    "p75CommissionPct": 30,
+    "maxCommissionPct": 100,
+    "medianCookieDays": 60,
+    "medianModeledValueUsd": 45,
+    "p75ModeledValueUsd": 75,
+    "maxModeledValueUsd": 550,
+    "topNetworks": [
+      {
+        "name": "In-house",
+        "count": 77
+      },
+      {
+        "name": "PartnerStack",
+        "count": 12
+      },
+      {
+        "name": "Dub",
+        "count": 12
+      },
+      {
+        "name": "FirstPromoter",
+        "count": 10
+      },
+      {
+        "name": "Impact",
+        "count": 8
+      },
+      {
+        "name": "FlexOffers",
+        "count": 7
+      }
+    ],
+    "primaryUrl": "https://bestaffiliateprograms.cc/best/cloud-gpu-hosting",
+    "secondaryUrls": [
+      {
+        "label": "No-Code & Dev SaaS Directory",
+        "url": "https://bestaffiliateprograms.cc/best-affiliate-programs/for/no-code"
+      },
+      {
+        "label": "Web Scraping & API Programs",
+        "url": "https://bestaffiliateprograms.cc/best-affiliate-programs/for/web-scraping"
+      },
+      {
+        "label": "Open Dataset & API",
+        "url": "https://bestaffiliateprograms.cc/data"
+      }
+    ],
+    "pdfFile": "2027-devtools-apis-cloud-gpu-affiliate-benchmarks.pdf",
+    "csvFile": "2027-devtools-apis-cloud-gpu-affiliate-benchmarks.csv",
+    "jsonFile": "2027-devtools-apis-cloud-gpu-affiliate-benchmarks.json",
+    "htmlFile": "2027-devtools-apis-cloud-gpu-affiliate-benchmarks.html",
+    "pdfSizeBytes": 489905
+  },
+  {
+    "id": "2027-crm-sales-tech-outreach-saas-benchmarks",
+    "shortName": "CRM, Sales Tech & B2B Outreach",
+    "title": "2027 CRM, Sales Tech & B2B Outreach SaaS Affiliate Commission Benchmarks",
+    "publishedDate": "2026-12-13",
+    "benchmarkYear": 2027,
+    "programCount": 96,
+    "recurringCount": 68,
+    "recurringSharePct": 71,
+    "medianCommissionPct": 25,
+    "p75CommissionPct": 30,
+    "maxCommissionPct": 100,
+    "medianCookieDays": 90,
+    "medianModeledValueUsd": 90,
+    "p75ModeledValueUsd": 130,
+    "maxModeledValueUsd": 1000,
+    "topNetworks": [
+      {
+        "name": "In-house",
+        "count": 40
+      },
+      {
+        "name": "PartnerStack",
+        "count": 22
+      },
+      {
+        "name": "FirstPromoter",
+        "count": 9
+      },
+      {
+        "name": "Dub",
+        "count": 8
+      },
+      {
+        "name": "Reditus",
+        "count": 4
+      },
+      {
+        "name": "Impact",
+        "count": 2
+      }
+    ],
+    "primaryUrl": "https://bestaffiliateprograms.cc/best-affiliate-programs/for/crm",
+    "secondaryUrls": [
+      {
+        "label": "Business Software Directory",
+        "url": "https://bestaffiliateprograms.cc/best-affiliate-programs/business"
+      },
+      {
+        "label": "Recurring B2B SaaS Hub",
+        "url": "https://bestaffiliateprograms.cc/best/recurring-b2b-saas"
+      },
+      {
+        "label": "Recurring Affiliate Calculator",
+        "url": "https://bestaffiliateprograms.cc/recurring-affiliate-calculator"
+      }
+    ],
+    "pdfFile": "2027-crm-sales-tech-outreach-saas-benchmarks.pdf",
+    "csvFile": "2027-crm-sales-tech-outreach-saas-benchmarks.csv",
+    "jsonFile": "2027-crm-sales-tech-outreach-saas-benchmarks.json",
+    "htmlFile": "2027-crm-sales-tech-outreach-saas-benchmarks.html",
+    "pdfSizeBytes": 483492
+  },
+  {
+    "id": "2027-fintech-accounting-b2b-payments-benchmarks",
+    "shortName": "Fintech, Accounting & B2B Finance",
+    "title": "2027 Fintech, Accounting & B2B Payments Affiliate Commission Benchmarks",
+    "publishedDate": "2026-12-13",
+    "benchmarkYear": 2027,
+    "programCount": 215,
+    "recurringCount": 85,
+    "recurringSharePct": 40,
+    "medianCommissionPct": 24.5,
+    "p75CommissionPct": 40,
+    "maxCommissionPct": 100,
+    "medianCookieDays": 30,
+    "medianModeledValueUsd": 40,
+    "p75ModeledValueUsd": 75,
+    "maxModeledValueUsd": 1000,
+    "topNetworks": [
+      {
+        "name": "In-house",
+        "count": 135
+      },
+      {
+        "name": "FlexOffers",
+        "count": 21
+      },
+      {
+        "name": "Impact",
+        "count": 15
+      },
+      {
+        "name": "Awin",
+        "count": 5
+      },
+      {
+        "name": "Dub",
+        "count": 5
+      },
+      {
+        "name": "FirstPromoter",
+        "count": 4
+      }
+    ],
+    "primaryUrl": "https://bestaffiliateprograms.cc/best/crypto-fintech",
+    "secondaryUrls": [
+      {
+        "label": "All Finance Affiliate Programs",
+        "url": "https://bestaffiliateprograms.cc/best-affiliate-programs/finance"
+      },
+      {
+        "label": "Accounting Software Affiliates",
+        "url": "https://bestaffiliateprograms.cc/best-affiliate-programs/for/accounting"
+      },
+      {
+        "label": "Prop Firm Affiliate Programs",
+        "url": "https://bestaffiliateprograms.cc/best-affiliate-programs/for/prop-firms"
+      }
+    ],
+    "pdfFile": "2027-fintech-accounting-b2b-payments-benchmarks.pdf",
+    "csvFile": "2027-fintech-accounting-b2b-payments-benchmarks.csv",
+    "jsonFile": "2027-fintech-accounting-b2b-payments-benchmarks.json",
+    "htmlFile": "2027-fintech-accounting-b2b-payments-benchmarks.html",
+    "pdfSizeBytes": 487281
+  },
+  {
+    "id": "2027-ecommerce-shopify-creator-tools-benchmarks",
+    "shortName": "E-commerce, Shopify & Creator Tools",
+    "title": "2027 E-commerce, Shopify & Creator Tools Affiliate Commission Benchmarks",
+    "publishedDate": "2026-12-13",
+    "benchmarkYear": 2027,
+    "programCount": 199,
+    "recurringCount": 153,
+    "recurringSharePct": 77,
+    "medianCommissionPct": 30,
+    "p75CommissionPct": 40,
+    "maxCommissionPct": 100,
+    "medianCookieDays": 45,
+    "medianModeledValueUsd": 45,
+    "p75ModeledValueUsd": 80,
+    "maxModeledValueUsd": 500,
+    "topNetworks": [
+      {
+        "name": "In-house",
+        "count": 84
+      },
+      {
+        "name": "PartnerStack",
+        "count": 22
+      },
+      {
+        "name": "Impact",
+        "count": 21
+      },
+      {
+        "name": "FlexOffers",
+        "count": 18
+      },
+      {
+        "name": "FirstPromoter",
+        "count": 10
+      },
+      {
+        "name": "Rewardful",
+        "count": 7
+      }
+    ],
+    "primaryUrl": "https://bestaffiliateprograms.cc/best/ecommerce-shopify",
+    "secondaryUrls": [
+      {
+        "label": "Creator Tools Comparison Hub",
+        "url": "https://bestaffiliateprograms.cc/best/creator-tools"
+      },
+      {
+        "label": "All E-commerce Affiliate Programs",
+        "url": "https://bestaffiliateprograms.cc/best-affiliate-programs/ecommerce"
+      },
+      {
+        "label": "Website Builders Directory",
+        "url": "https://bestaffiliateprograms.cc/best-affiliate-programs/for/website-builders"
+      }
+    ],
+    "pdfFile": "2027-ecommerce-shopify-creator-tools-benchmarks.pdf",
+    "csvFile": "2027-ecommerce-shopify-creator-tools-benchmarks.csv",
+    "jsonFile": "2027-ecommerce-shopify-creator-tools-benchmarks.json",
+    "htmlFile": "2027-ecommerce-shopify-creator-tools-benchmarks.html",
+    "pdfSizeBytes": 487185
+  },
+  {
+    "id": "2027-vpn-cybersecurity-privacy-saas-benchmarks",
+    "shortName": "VPN, Cybersecurity & Privacy SaaS",
+    "title": "2027 VPN, Cybersecurity & Privacy SaaS Affiliate Commission Benchmarks",
+    "publishedDate": "2026-12-13",
+    "benchmarkYear": 2027,
+    "programCount": 67,
+    "recurringCount": 40,
+    "recurringSharePct": 60,
+    "medianCommissionPct": 30,
+    "p75CommissionPct": 50,
+    "maxCommissionPct": 100,
+    "medianCookieDays": 60,
+    "medianModeledValueUsd": 28,
+    "p75ModeledValueUsd": 35,
+    "maxModeledValueUsd": 175,
+    "topNetworks": [
+      {
+        "name": "In-house",
+        "count": 23
+      },
+      {
+        "name": "Impact",
+        "count": 5
+      },
+      {
+        "name": "PartnerStack",
+        "count": 2
+      },
+      {
+        "name": "FirstPromoter",
+        "count": 2
+      },
+      {
+        "name": "Partnerize",
+        "count": 2
+      },
+      {
+        "name": "Awin",
+        "count": 2
+      }
+    ],
+    "primaryUrl": "https://bestaffiliateprograms.cc/best/vpn-security",
+    "secondaryUrls": [
+      {
+        "label": "All Security Affiliate Programs",
+        "url": "https://bestaffiliateprograms.cc/best-affiliate-programs/security"
+      },
+      {
+        "label": "VPN Affiliate Rankings",
+        "url": "https://bestaffiliateprograms.cc/best-affiliate-programs/for/vpn"
+      },
+      {
+        "label": "Password Manager Affiliates",
+        "url": "https://bestaffiliateprograms.cc/best-affiliate-programs/for/password-managers"
+      }
+    ],
+    "pdfFile": "2027-vpn-cybersecurity-privacy-saas-benchmarks.pdf",
+    "csvFile": "2027-vpn-cybersecurity-privacy-saas-benchmarks.csv",
+    "jsonFile": "2027-vpn-cybersecurity-privacy-saas-benchmarks.json",
+    "htmlFile": "2027-vpn-cybersecurity-privacy-saas-benchmarks.html",
+    "pdfSizeBytes": 492286
+  },
+  {
+    "id": "2027-lifetime-recurring-30-to-50-percent-master-index",
+    "shortName": "Lifetime Recurring (30%-50%+) Master Index",
+    "title": "2027 Lifetime Recurring (30% to 50%+) Affiliate Commission Master Index",
+    "publishedDate": "2026-12-13",
+    "benchmarkYear": 2027,
+    "programCount": 519,
+    "recurringCount": 519,
+    "recurringSharePct": 100,
+    "medianCommissionPct": 30,
+    "p75CommissionPct": 40,
+    "maxCommissionPct": 100,
+    "medianCookieDays": 60,
+    "medianModeledValueUsd": 70,
+    "p75ModeledValueUsd": 113,
+    "maxModeledValueUsd": 1000,
+    "topNetworks": [
+      {
+        "name": "In-house",
+        "count": 238
+      },
+      {
+        "name": "PartnerStack",
+        "count": 54
+      },
+      {
+        "name": "Dub",
+        "count": 45
+      },
+      {
+        "name": "FirstPromoter",
+        "count": 45
+      },
+      {
+        "name": "Rewardful",
+        "count": 30
+      },
+      {
+        "name": "Impact",
+        "count": 20
+      }
+    ],
+    "primaryUrl": "https://bestaffiliateprograms.cc/best-affiliate-programs/rankings/recurring",
+    "secondaryUrls": [
+      {
+        "label": "Recurring B2B SaaS Comparison",
+        "url": "https://bestaffiliateprograms.cc/best/recurring-b2b-saas"
+      },
+      {
+        "label": "Recurring Affiliate Calculator",
+        "url": "https://bestaffiliateprograms.cc/recurring-affiliate-calculator"
+      },
+      {
+        "label": "Open Dataset & JSON API",
+        "url": "https://bestaffiliateprograms.cc/data"
+      }
+    ],
+    "pdfFile": "2027-lifetime-recurring-30-to-50-percent-master-index.pdf",
+    "csvFile": "2027-lifetime-recurring-30-to-50-percent-master-index.csv",
+    "jsonFile": "2027-lifetime-recurring-30-to-50-percent-master-index.json",
+    "htmlFile": "2027-lifetime-recurring-30-to-50-percent-master-index.html",
+    "pdfSizeBytes": 503286
+  }
+]
