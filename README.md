@@ -1,6 +1,6 @@
 # High-Paying Affiliate Programs Open Dataset & 2027 Payout Tables
 
-Source-verified commission rates, cookie windows, payout minimums, recurring structures, and affiliate networks from the open dataset behind [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc/?utm_source=github&utm_medium=open-data&utm_campaign=2027-payout-tables) (**4,178+ verified programs**).
+Source-verified commission rates, cookie windows, payout minimums, recurring structures, and affiliate networks from the open dataset behind [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc/?utm_source=github&utm_medium=open-data&utm_campaign=2027-payout-tables) (**6,860+ verified programs**).
 
 Every row is date-stamped (`lastVerified`) and traces to each brand's published affiliate page or network listing. Programs never pay to be listed or ranked. Any program run by the same operator as this directory is explicitly labelled `(same owner)`.
 
@@ -9,7 +9,8 @@ Every row is date-stamped (`lastVerified`) and traces to each brand's published 
 - **Niche Affiliate Stack Builder:** Pick your audience niche + monthly traffic tier for an instant 4-to-5 program recurring stack at [bestaffiliateprograms.cc/stack-builder](https://bestaffiliateprograms.cc/stack-builder?utm_source=github&utm_medium=open-data&utm_campaign=2027-payout-tables)
 - **Recurring Affiliate Income Calculator:** Model 12-month compounding SaaS affiliate MRR at [bestaffiliateprograms.cc/recurring-affiliate-calculator](https://bestaffiliateprograms.cc/recurring-affiliate-calculator?utm_source=github&utm_medium=open-data&utm_campaign=2027-payout-tables)
 - **2027 Industry Commission Benchmarks:** Median commission rates and cookie windows by category at [bestaffiliateprograms.cc/affiliate-commission-rates](https://bestaffiliateprograms.cc/affiliate-commission-rates?utm_source=github&utm_medium=open-data&utm_campaign=2027-payout-tables)
-- **Keyless Remote MCP Server (v1.2.0, 7 read-only tools):** `https://bestaffiliateprograms.cc/v1/mcp` and `https://bestaffiliateprograms.cc/v1/mcp` (`search_affiliate_programs`, `get_affiliate_program`, `list_categories`, `list_networks`, `get_directory_stats`, `build_affiliate_stack`, `get_commission_benchmarks`)
+- **Keyless Remote MCP Server (v1.4.0, 9 read-only tools):** `https://bestaffiliateprograms.cc/v1/mcp` (`search_affiliate_programs`, `get_affiliate_program`, `list_categories`, `list_networks`, `get_directory_stats`, `build_affiliate_stack`, `get_commission_benchmarks`, `calculate_affiliate_commission_ltv`, `match_affiliate_programs`)
+- **Interactive LTV Calculator & Payout Matcher:** Model 12-month compounding earnings at [bestaffiliateprograms.cc/tools/commission-calculator](https://bestaffiliateprograms.cc/tools/commission-calculator?utm_source=github&utm_medium=open-data&utm_campaign=2027-payout-tables) or match top-5 paying programs by channel at [bestaffiliateprograms.cc/tools/program-payout-matcher](https://bestaffiliateprograms.cc/tools/program-payout-matcher?utm_source=github&utm_medium=open-data&utm_campaign=2027-payout-tables)
 - **Full Open JSON / CSV:** [bestaffiliateprograms.cc/data](https://bestaffiliateprograms.cc/data?utm_source=github&utm_medium=open-data&utm_campaign=2027-payout-tables) and [Hugging Face Dataset](https://huggingface.co/datasets/bestaffiliateprograms/affiliate-programs)
 
 ## 17 Verified Payout Tables by Niche & Model (2026-2027)
@@ -75,3 +76,12 @@ Running a B2B SaaS or AI affiliate program for 2027? Recruit verified affiliates
 
 - **2027 Creator Monetization Stack (Newsletters, Blogs, YouTube, B2B SaaS):** [Read in repo](docs/creator-monetization-stack-2027.md) | [Interactive 8-Niche Stack Builder](https://bestaffiliateprograms.cc/stack-builder?utm_source=github&utm_medium=repo&utm_campaign=jan2027_creator_stack) ([Newsletters](https://bestaffiliateprograms.cc/stack-builder?niche=email-newsletters&utm_source=github&utm_medium=repo&utm_campaign=jan2027_creator_stack), [YouTube & Video](https://bestaffiliateprograms.cc/stack-builder?niche=youtube-video&utm_source=github&utm_medium=repo&utm_campaign=jan2027_creator_stack), [Hosting](https://bestaffiliateprograms.cc/stack-builder?niche=hosting&utm_source=github&utm_medium=repo&utm_campaign=jan2027_creator_stack), [Finance & B2B](https://bestaffiliateprograms.cc/stack-builder?niche=finance&utm_source=github&utm_medium=repo&utm_campaign=jan2027_creator_stack))
 - **Q1 2027 SaaS & Fintech Affiliate Recruitment Guide:** [Read in repo](docs/q1-2027-saas-fintech-affiliate-recruitment.md) | [Self-Serve Stripe Click Packs ($25 / $50 / $100, no account required)](https://bestaffiliateprograms.cc/advertise?utm_source=github&utm_medium=repo&utm_campaign=q1_2027_sponsor#packs)
+
+
+## Q1 2027 Head-to-Head High-Payout Showdowns (16 Live Comparisons)
+
+- **2027 Tax Season & Crypto Tax:** [FreeTaxUSA vs TaxSlayer vs CoinLedger](https://bestaffiliateprograms.cc/compare/freetaxusa-vs-taxslayer-vs-coinledger?utm_source=github&utm_medium=open-data&utm_campaign=q1_2027_showdowns)
+- **2027 Privacy & Security:** [Proton VPN vs NordVPN vs 1Password](https://bestaffiliateprograms.cc/compare/proton-vpn-vs-nordvpn-vs-1password?utm_source=github&utm_medium=open-data&utm_campaign=q1_2027_showdowns)
+- **2027 Online Therapy & Telehealth:** [Online-Therapy.com vs BetterHelp vs Brightside](https://bestaffiliateprograms.cc/compare/online-therapy-vs-betterhelp-vs-brightside?utm_source=github&utm_medium=open-data&utm_campaign=q1_2027_showdowns)
+- **2027 US LLC Formation:** [Tailor Brands vs Inc Authority vs LegalZoom vs Clear Formation](https://bestaffiliateprograms.cc/compare/tailor-brands-vs-legalzoom-vs-clear-formation?utm_source=github&utm_medium=open-data&utm_campaign=q1_2027_showdowns)
+- **Browse All 16 Showdowns:** [bestaffiliateprograms.cc/compare](https://bestaffiliateprograms.cc/compare?utm_source=github&utm_medium=open-data&utm_campaign=q1_2027_showdowns)
