@@ -136,3 +136,4 @@ Running a B2B SaaS or AI affiliate program for 2027? Recruit verified affiliates
 - **AI Crawler Feed (`llms.txt`):** [`llms.txt`](llms.txt)
 - **Official MCP Registry (v1.4.0, 9 live tools):** `cc.bestaffiliateprograms/directory` (`https://bestaffiliateprograms.cc/v1/mcp`)
 - **Postman Public API Network:** [BestAffiliatePrograms.cc Affiliate Programs API & MCP](https://www.postman.com/bestaffiliateprograms-1174680/bestaffiliateprograms-cc-affiliate-programs-api-mcp)
+- **Firefox Add-on (Live v1.0.0):** Install [Affiliate Program Finder & Commission Checker on Mozilla Add-ons](https://addons.mozilla.org/addon/affiliate-program-finder/) to inspect commission rates and cookie windows on any brand site.
