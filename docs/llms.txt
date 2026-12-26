@@ -7,6 +7,7 @@
 - Official MCP Registry: cc.bestaffiliateprograms/directory (v1.4.0, 9 read-only tools)
 - Discovery: https://bestaffiliateprograms.cc/.well-known/mcp.json
 - OpenAPI Spec: https://bestaffiliateprograms.cc/v1/openapi.json
+- Postman Public API Network Workspace: https://www.postman.com/bestaffiliateprograms-1174680/bestaffiliateprograms-cc-affiliate-programs-api-mcp
 
 ## Structured Q1 2027 Datasets (CC-BY-4.0)
 - Permanent Zenodo Archival DOI (CC-BY-4.0): https://zenodo.org/records/25646042 (DOI: 10.5281/zenodo.25646042)
