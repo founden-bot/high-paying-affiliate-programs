@@ -17,7 +17,7 @@ Every row is date-stamped (`lastVerified`) and traces to each brand's published 
 
 Add a live, zero-dependency affiliate earnings and EPC comparator directly to your creator blog, newsletter, or documentation site. Covers **36 verified active high-EPC programs** across **SaaS**, **AI tools**, **Web Hosting**, and **Finance & Fintech**, backed by real 2027 industry medians.
 
-- **Interactive Builder & Live Preview:** [bestaffiliateprograms.cc/widgets/commission-comparator](https://bestaffiliateprograms.cc/widgets/commission-comparator?utm_source=github&utm_medium=embed-widget&utm_campaign=commission-comparator)
+- **Interactive Builder & Live Preview:** [bestaffiliateprograms.cc/widgets/commission-comparator](https://founden-bot.github.io/affiliate-earnings-widget/)
 - **Keyless JSON API (CORS-enabled):** `https://bestaffiliateprograms.cc/api/widgets/commission-comparator?niche=saas&traffic=25000`
 - **Drop-In Examples:** See [embed-widget/README.md](embed-widget/README.md) (WordPress, Ghost, Webflow, React/Next.js, Substack/beehiiv Markdown, and GitHub READMEs)
 
@@ -34,10 +34,10 @@ Supported `data-niche` values: `saas`, `ai-tools`, `hosting`, `finance`, `all`. 
 
 | Creator Niche | Live SVG Card URL | Interactive Builder |
 | --- | --- | --- |
-| **SaaS & Newsletters** | `https://bestaffiliateprograms.cc/embed/card/saas.svg` | [Customize SaaS widget](https://bestaffiliateprograms.cc/widgets/commission-comparator?niche=saas&utm_source=github&utm_medium=embed-widget) |
-| **AI Tools** | `https://bestaffiliateprograms.cc/embed/card/ai-tools.svg` | [Customize AI widget](https://bestaffiliateprograms.cc/widgets/commission-comparator?niche=ai-tools&utm_source=github&utm_medium=embed-widget) |
-| **Web Hosting** | `https://bestaffiliateprograms.cc/embed/card/hosting.svg` | [Customize Hosting widget](https://bestaffiliateprograms.cc/widgets/commission-comparator?niche=hosting&utm_source=github&utm_medium=embed-widget) |
-| **Finance & Fintech** | `https://bestaffiliateprograms.cc/embed/card/finance.svg` | [Customize Finance widget](https://bestaffiliateprograms.cc/widgets/commission-comparator?niche=finance&utm_source=github&utm_medium=embed-widget) |
+| **SaaS & Newsletters** | `https://bestaffiliateprograms.cc/embed/card/saas.svg` | [Customize SaaS widget](https://bestaffiliateprograms.cc/best/recurring-b2b-saas?utm_source=github&utm_medium=embed-widget) |
+| **AI Tools** | `https://bestaffiliateprograms.cc/embed/card/ai-tools.svg` | [Customize AI widget](https://bestaffiliateprograms.cc/best/high-ticket-ai-affiliate-programs?utm_source=github&utm_medium=embed-widget) |
+| **Web Hosting** | `https://bestaffiliateprograms.cc/embed/card/hosting.svg` | [Customize Hosting widget](https://bestaffiliateprograms.cc/best/web-hosting-cpa?utm_source=github&utm_medium=embed-widget) |
+| **Finance & Fintech** | `https://bestaffiliateprograms.cc/embed/card/finance.svg` | [Customize Finance widget](https://bestaffiliateprograms.cc/best/crypto-fintech?utm_source=github&utm_medium=embed-widget) |
 
 ## 2027 Citation-Ready Data Packs (Payout Terms, Vertical Commissions & Approval Rates)
 
@@ -45,11 +45,11 @@ Structured, source-verified 2027 affiliate benchmark packs built for researchers
 
 | 2027 Data Pack | Key Counted Figures | Live Page | Keyless Live JSON / CSV | Repo Copy |
 | --- | --- | --- | --- | --- |
-| **Affiliate Payout Terms (Minimums, Holds & Schedules)** | **388** programs with verbatim quotes: **$50** median min, **30-day** median hold, **86%** monthly, **69%** PayPal | [Payout Terms](https://bestaffiliateprograms.cc/affiliate-payout-terms) | [JSON](https://bestaffiliateprograms.cc/affiliate-payout-terms.json) / [CSV](https://bestaffiliateprograms.cc/affiliate-payout-terms.csv) | [JSON](benchmarks-2027/2027-affiliate-payout-terms.json) / [CSV](benchmarks-2027/2027-affiliate-payout-terms.csv) |
-| **SaaS Affiliate Commission & Payout Benchmarks** | **825** programs across **17** software kinds: **25%** median rate, **60%** recurring, **$50** min, **30-day** hold | [SaaS Benchmarks](https://bestaffiliateprograms.cc/affiliate-commission-rates/saas) | [JSON](https://bestaffiliateprograms.cc/affiliate-commission-rates.json) | [JSON](benchmarks-2027/2027-commission-benchmarks-by-vertical.json) |
-| **Web Hosting Affiliate Commission & Payout Benchmarks** | **149** programs across **6** hosting kinds: **$150** median CPA, **$100** min, **45-day** hold | [Web Hosting Benchmarks](https://bestaffiliateprograms.cc/affiliate-commission-rates/web-hosting) | [JSON](https://bestaffiliateprograms.cc/affiliate-commission-rates.json) | [JSON](benchmarks-2027/2027-commission-benchmarks-by-vertical.json) |
-| **Fintech Affiliate Commission & Payout Benchmarks** | **217** programs across **16** finance/payroll/broker kinds: **$68** min, **30-day** hold | [Fintech Benchmarks](https://bestaffiliateprograms.cc/affiliate-commission-rates/fintech) | [JSON](https://bestaffiliateprograms.cc/affiliate-commission-rates.json) | [JSON](benchmarks-2027/2027-commission-benchmarks-by-vertical.json) |
-| **New-Site Affiliate Approval Rates by Network** | **1,777** applications across ~40 new sites: PartnerStack **69%**, CJ **35%**, impact.com **25%**, Awin **19%**, Travelpayouts **100%**, Own **84%** | [Approval Rates](https://bestaffiliateprograms.cc/affiliate-approval-rates) | [JSON](https://bestaffiliateprograms.cc/affiliate-approval-rates.json) | [JSON](benchmarks-2027/2027-affiliate-approval-rates.json) |
+| **Affiliate Payout Terms (Minimums, Holds & Schedules)** | **388** programs with verbatim quotes: **$50** median min, **30-day** median hold, **86%** monthly, **69%** PayPal | [Payout Terms](https://bestaffiliateprograms.cc/data?utm_source=github&utm_medium=open-data&utm_campaign=2027-payout-terms) | [JSON](https://raw.githubusercontent.com/founden-bot/high-paying-affiliate-programs/main/benchmarks-2027/2027-affiliate-payout-terms.json) / [CSV](https://raw.githubusercontent.com/founden-bot/high-paying-affiliate-programs/main/benchmarks-2027/2027-affiliate-payout-terms.csv) | [JSON](benchmarks-2027/2027-affiliate-payout-terms.json) / [CSV](benchmarks-2027/2027-affiliate-payout-terms.csv) |
+| **SaaS Affiliate Commission & Payout Benchmarks** | **825** programs across **17** software kinds: **25%** median rate, **60%** recurring, **$50** min, **30-day** hold | [SaaS Benchmarks](https://bestaffiliateprograms.cc/best/recurring-b2b-saas?utm_source=github&utm_medium=open-data&utm_campaign=2027-rates) | [JSON](https://raw.githubusercontent.com/founden-bot/high-paying-affiliate-programs/main/data/2027-category-commission-benchmarks.json) | [JSON](benchmarks-2027/2027-commission-benchmarks-by-vertical.json) |
+| **Web Hosting Affiliate Commission & Payout Benchmarks** | **149** programs across **6** hosting kinds: **$150** median CPA, **$100** min, **45-day** hold | [Web Hosting Benchmarks](https://bestaffiliateprograms.cc/best/web-hosting-cpa?utm_source=github&utm_medium=open-data&utm_campaign=2027-rates) | [JSON](https://raw.githubusercontent.com/founden-bot/high-paying-affiliate-programs/main/data/2027-category-commission-benchmarks.json) | [JSON](benchmarks-2027/2027-commission-benchmarks-by-vertical.json) |
+| **Fintech Affiliate Commission & Payout Benchmarks** | **217** programs across **16** finance/payroll/broker kinds: **$68** min, **30-day** hold | [Fintech Benchmarks](https://bestaffiliateprograms.cc/best/crypto-fintech?utm_source=github&utm_medium=open-data&utm_campaign=2027-rates) | [JSON](https://raw.githubusercontent.com/founden-bot/high-paying-affiliate-programs/main/data/2027-category-commission-benchmarks.json) | [JSON](benchmarks-2027/2027-commission-benchmarks-by-vertical.json) |
+| **New-Site Affiliate Approval Rates by Network** | **1,777** applications across ~40 new sites: PartnerStack **69%**, CJ **35%**, impact.com **25%**, Awin **19%**, Travelpayouts **100%**, Own **84%** | [Approval Rates](https://bestaffiliateprograms.cc/data?utm_source=github&utm_medium=open-data&utm_campaign=2027-approval-rates) | [JSON](https://raw.githubusercontent.com/founden-bot/high-paying-affiliate-programs/main/benchmarks-2027/2027-affiliate-approval-rates.json) | [JSON](benchmarks-2027/2027-affiliate-approval-rates.json) |
 
 ## 17 Verified Payout Tables by Niche & Model (2026-2027)
 
@@ -108,7 +108,7 @@ Browse the live interactive portal on GitHub Pages: **https://founden-bot.github
 | 11 | **VPN, Cybersecurity & Privacy SaaS** | 67 | 30% | 60% | [Live Table](https://bestaffiliateprograms.cc/best/vpn-security) | [PDF](https://github.com/founden-bot/high-paying-affiliate-programs/releases/download/v2027.2/2027-vpn-cybersecurity-privacy-saas-benchmarks.pdf) | [CSV](benchmarks-2027/2027-vpn-cybersecurity-privacy-saas-benchmarks.csv) |
 | 12 | **Lifetime Recurring (30%-50%+) Master Index** | 519 | 30% | 100% | [Live Table](https://bestaffiliateprograms.cc/best-affiliate-programs/rankings/recurring) | [PDF](https://github.com/founden-bot/high-paying-affiliate-programs/releases/download/v2027.2/2027-lifetime-recurring-30-to-50-percent-master-index.pdf) | [CSV](benchmarks-2027/2027-lifetime-recurring-30-to-50-percent-master-index.csv) |
 
-Running a B2B SaaS or AI affiliate program for 2027? Recruit verified affiliates with self-serve **$1/Join click Sponsored cards** (first 10 clicks free, prepaid Stripe packs from $25): **https://bestaffiliateprograms.cc/advertise**
+Running a B2B SaaS or AI affiliate program for 2027? Recruit verified affiliates with self-serve **$1/Join click Sponsored cards** (first 10 clicks free, prepaid Stripe packs from $25): [bestaffiliateprograms.cc/advertise](https://bestaffiliateprograms.cc/advertise?utm_source=github&utm_medium=repo&utm_campaign=q1_2027_sponsor)
 
 ## January 2027 Creator Stacks & Q1 SaaS/Fintech Recruiting
 
@@ -123,3 +123,11 @@ Running a B2B SaaS or AI affiliate program for 2027? Recruit verified affiliates
 - **2027 Online Therapy & Telehealth:** [Online-Therapy.com vs BetterHelp vs Brightside](https://bestaffiliateprograms.cc/compare/online-therapy-vs-betterhelp-vs-brightside?utm_source=github&utm_medium=open-data&utm_campaign=q1_2027_showdowns)
 - **2027 US LLC Formation:** [Tailor Brands vs Inc Authority vs LegalZoom vs Clear Formation](https://bestaffiliateprograms.cc/compare/tailor-brands-vs-legalzoom-vs-clear-formation?utm_source=github&utm_medium=open-data&utm_campaign=q1_2027_showdowns)
 - **Browse All 16 Showdowns:** [bestaffiliateprograms.cc/compare](https://bestaffiliateprograms.cc/compare?utm_source=github&utm_medium=open-data&utm_campaign=q1_2027_showdowns)
+
+## Q1 2027 Structured SaaS & B2B Dataset + AI Agent Skill
+
+- **Q1 2027 Recurring SaaS, AI & B2B Programs (1,127 rows):** [`data/2027-q1-saas-b2b-affiliate-programs.csv`](data/2027-q1-saas-b2b-affiliate-programs.csv) | [`JSON`](data/2027-q1-saas-b2b-affiliate-programs.json)
+- **19-Vertical Commission & Cookie Benchmarks:** [`data/2027-category-commission-benchmarks.csv`](data/2027-category-commission-benchmarks.csv) | [`JSON`](data/2027-category-commission-benchmarks.json)
+- **Drop-in AI Agent Skill (Claude Code / Codex / Cursor):** [`SKILL.md`](SKILL.md)
+- **AI Crawler Feed (`llms.txt`):** [`llms.txt`](llms.txt)
+- **Official MCP Registry (v1.4.0, 9 live tools):** `cc.bestaffiliateprograms/directory` (`https://bestaffiliateprograms.cc/v1/mcp`)
