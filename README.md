@@ -1,5 +1,7 @@
 # High-Paying Affiliate Programs Open Dataset & 2027 Payout Tables
 
+[English](README.md) · [Português](README.pt-BR.md) · [Español](README.es.md) · [Deutsch](README.de.md) · [Français](README.fr.md)
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/high-paying-affiliate-programs/blob/main/notebooks/2027-affiliate-epc-calculator.ipynb) [![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/founden-bot/affiliate-earnings-widget/tree/main/demo-stackblitz)
 
 
