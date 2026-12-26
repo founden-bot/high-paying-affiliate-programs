@@ -13,6 +13,18 @@ Every row is date-stamped (`lastVerified`) and traces to each brand's published 
 - **Interactive LTV Calculator & Payout Matcher:** Model 12-month compounding earnings at [bestaffiliateprograms.cc/tools/commission-calculator](https://bestaffiliateprograms.cc/tools/commission-calculator?utm_source=github&utm_medium=open-data&utm_campaign=2027-payout-tables) or match top-5 paying programs by channel at [bestaffiliateprograms.cc/tools/program-payout-matcher](https://bestaffiliateprograms.cc/tools/program-payout-matcher?utm_source=github&utm_medium=open-data&utm_campaign=2027-payout-tables)
 - **Full Open JSON / CSV:** [bestaffiliateprograms.cc/data](https://bestaffiliateprograms.cc/data?utm_source=github&utm_medium=open-data&utm_campaign=2027-payout-tables) and [Hugging Face Dataset](https://huggingface.co/datasets/bestaffiliateprograms/affiliate-programs)
 
+## 2027 Citation-Ready Data Packs (Payout Terms, Vertical Commissions & Approval Rates)
+
+Structured, source-verified 2027 affiliate benchmark packs built for researchers, publishers, SaaS partner managers, and AI answer engines (Perplexity, Claude, Gemini). Every figure traces to each program's own published terms page or counted network outcomes.
+
+| 2027 Data Pack | Key Counted Figures | Live Page | Keyless Live JSON / CSV | Repo Copy |
+| --- | --- | --- | --- | --- |
+| **Affiliate Payout Terms (Minimums, Holds & Schedules)** | **388** programs with verbatim quotes: **$50** median min, **30-day** median hold, **86%** monthly, **69%** PayPal | [Payout Terms](https://bestaffiliateprograms.cc/affiliate-payout-terms) | [JSON](https://bestaffiliateprograms.cc/affiliate-payout-terms.json) / [CSV](https://bestaffiliateprograms.cc/affiliate-payout-terms.csv) | [JSON](benchmarks-2027/2027-affiliate-payout-terms.json) / [CSV](benchmarks-2027/2027-affiliate-payout-terms.csv) |
+| **SaaS Affiliate Commission & Payout Benchmarks** | **825** programs across **17** software kinds: **25%** median rate, **60%** recurring, **$50** min, **30-day** hold | [SaaS Benchmarks](https://bestaffiliateprograms.cc/affiliate-commission-rates/saas) | [JSON](https://bestaffiliateprograms.cc/affiliate-commission-rates.json) | [JSON](benchmarks-2027/2027-commission-benchmarks-by-vertical.json) |
+| **Web Hosting Affiliate Commission & Payout Benchmarks** | **149** programs across **6** hosting kinds: **$150** median CPA, **$100** min, **45-day** hold | [Web Hosting Benchmarks](https://bestaffiliateprograms.cc/affiliate-commission-rates/web-hosting) | [JSON](https://bestaffiliateprograms.cc/affiliate-commission-rates.json) | [JSON](benchmarks-2027/2027-commission-benchmarks-by-vertical.json) |
+| **Fintech Affiliate Commission & Payout Benchmarks** | **217** programs across **16** finance/payroll/broker kinds: **$68** min, **30-day** hold | [Fintech Benchmarks](https://bestaffiliateprograms.cc/affiliate-commission-rates/fintech) | [JSON](https://bestaffiliateprograms.cc/affiliate-commission-rates.json) | [JSON](benchmarks-2027/2027-commission-benchmarks-by-vertical.json) |
+| **New-Site Affiliate Approval Rates by Network** | **1,777** applications across ~40 new sites: PartnerStack **69%**, CJ **35%**, impact.com **25%**, Awin **19%**, Travelpayouts **100%**, Own **84%** | [Approval Rates](https://bestaffiliateprograms.cc/affiliate-approval-rates) | [JSON](https://bestaffiliateprograms.cc/affiliate-approval-rates.json) | [JSON](benchmarks-2027/2027-affiliate-approval-rates.json) |
+
 ## 17 Verified Payout Tables by Niche & Model (2026-2027)
 
 ### New 2027 Vertical Payout Benchmarks (6 tables)
