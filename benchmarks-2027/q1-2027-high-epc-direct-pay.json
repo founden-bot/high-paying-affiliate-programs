@@ -1,0 +1,287 @@
+{
+  "updated": "2026-12-26",
+  "source": "https://bestaffiliateprograms.cc",
+  "count": 28,
+  "programs": [
+    {
+      "slug": "rippling",
+      "name": "Rippling",
+      "niche": "B2B SaaS & HR",
+      "commission": "$600 SQL + $1,000 closed-won ($1,600 total)",
+      "model": "High-Ticket CPA",
+      "cookie_days": 90,
+      "url": "https://bestaffiliateprograms.cc/programs/rippling",
+      "hub": "https://bestaffiliateprograms.cc/best/recurring-b2b-saas"
+    },
+    {
+      "slug": "deel",
+      "name": "Deel",
+      "niche": "B2B SaaS & Global HR",
+      "commission": "$500 SQL + $1,000 new paying customer ($1,500 total)",
+      "model": "High-Ticket CPA",
+      "cookie_days": 90,
+      "url": "https://bestaffiliateprograms.cc/programs/deel",
+      "hub": "https://bestaffiliateprograms.cc/compare/deel-vs-remote-vs-oyster"
+    },
+    {
+      "slug": "kinsta",
+      "name": "Kinsta",
+      "niche": "Managed WordPress Hosting",
+      "commission": "Up to $500 CPA + 10% lifetime recurring",
+      "model": "Hybrid CPA + Recurring",
+      "cookie_days": 60,
+      "url": "https://bestaffiliateprograms.cc/programs/kinsta",
+      "hub": "https://bestaffiliateprograms.cc/compare/kinsta-vs-cloudways-vs-wp-engine"
+    },
+    {
+      "slug": "systeme-io",
+      "name": "Systeme.io",
+      "niche": "Creator & Funnel Platforms",
+      "commission": "60% lifetime recurring on every payment",
+      "model": "Lifetime Recurring",
+      "cookie_days": 180,
+      "url": "https://bestaffiliateprograms.cc/programs/systeme-io",
+      "hub": "https://bestaffiliateprograms.cc/best/creator-tools"
+    },
+    {
+      "slug": "beehiiv",
+      "name": "beehiiv",
+      "niche": "Newsletter Platforms",
+      "commission": "50% recurring for 12 months (up to 60% at higher tiers)",
+      "model": "12-Month Recurring",
+      "cookie_days": 60,
+      "url": "https://bestaffiliateprograms.cc/programs/beehiiv",
+      "hub": "https://bestaffiliateprograms.cc/compare/beehiiv-vs-kit-vs-ghost"
+    },
+    {
+      "slug": "convertkit",
+      "name": "Kit (ConvertKit)",
+      "niche": "Newsletter Platforms",
+      "commission": "50% recurring for 12 months + 10% second-tier",
+      "model": "12-Month Recurring",
+      "cookie_days": 90,
+      "url": "https://bestaffiliateprograms.cc/programs/convertkit",
+      "hub": "https://bestaffiliateprograms.cc/best/email-marketing"
+    },
+    {
+      "slug": "elementor",
+      "name": "Elementor",
+      "niche": "WordPress & Site Builders",
+      "commission": "45% to 55% per new Editor Pro or Host sale",
+      "model": "High Percentage CPA",
+      "cookie_days": 90,
+      "url": "https://bestaffiliateprograms.cc/programs/elementor",
+      "hub": "https://bestaffiliateprograms.cc/best/web-hosting-cpa"
+    },
+    {
+      "slug": "hostinger",
+      "name": "Hostinger",
+      "niche": "Web Hosting",
+      "commission": "40%+ per new customer sale (volume tiers)",
+      "model": "High Percentage CPA",
+      "cookie_days": 30,
+      "url": "https://bestaffiliateprograms.cc/programs/hostinger",
+      "hub": "https://bestaffiliateprograms.cc/best/web-hosting-cpa"
+    },
+    {
+      "slug": "activecampaign",
+      "name": "ActiveCampaign",
+      "niche": "Email & Marketing Automation",
+      "commission": "30% recurring for up to 12 months",
+      "model": "12-Month Recurring",
+      "cookie_days": 90,
+      "url": "https://bestaffiliateprograms.cc/programs/activecampaign",
+      "hub": "https://bestaffiliateprograms.cc/best/email-marketing"
+    },
+    {
+      "slug": "freshbooks",
+      "name": "FreshBooks",
+      "niche": "B2B Accounting SaaS",
+      "commission": "$10 per free trial (US/CA) + $200 per Select plan",
+      "model": "Trial + Paid CPA",
+      "cookie_days": 90,
+      "url": "https://bestaffiliateprograms.cc/programs/freshbooks",
+      "hub": "https://bestaffiliateprograms.cc/best/recurring-b2b-saas"
+    },
+    {
+      "slug": "snov-io",
+      "name": "Snov.io",
+      "niche": "B2B Sales & Cold Email",
+      "commission": "40% recurring on plan payments",
+      "model": "Recurring",
+      "cookie_days": 90,
+      "url": "https://bestaffiliateprograms.cc/programs/snov-io",
+      "hub": "https://bestaffiliateprograms.cc/best/recurring-b2b-saas"
+    },
+    {
+      "slug": "se-ranking",
+      "name": "SE Ranking",
+      "niche": "SEO & Publisher Software",
+      "commission": "30% lifetime recurring on every subscription order",
+      "model": "Lifetime Recurring",
+      "cookie_days": 120,
+      "url": "https://bestaffiliateprograms.cc/programs/se-ranking",
+      "hub": "https://bestaffiliateprograms.cc/best/recurring-b2b-saas"
+    },
+    {
+      "slug": "neuronwriter",
+      "name": "NeuronWriter",
+      "niche": "AI Content & SEO Tools",
+      "commission": "30% lifetime recurring on every payment",
+      "model": "Lifetime Recurring",
+      "cookie_days": 60,
+      "url": "https://bestaffiliateprograms.cc/programs/neuronwriter",
+      "hub": "https://bestaffiliateprograms.cc/best/high-ticket-ai-affiliate-programs"
+    },
+    {
+      "slug": "rankiq",
+      "name": "RankIQ",
+      "niche": "Blogging & SEO Tools",
+      "commission": "$100 per customer + monthly volume bonuses",
+      "model": "Flat CPA + Bonus",
+      "cookie_days": 60,
+      "url": "https://bestaffiliateprograms.cc/programs/rankiq",
+      "hub": "https://bestaffiliateprograms.cc/best/creator-tools"
+    },
+    {
+      "slug": "mangools",
+      "name": "Mangools",
+      "niche": "SEO Keyword Research",
+      "commission": "25% lifetime recurring including renewals",
+      "model": "Lifetime Recurring",
+      "cookie_days": 30,
+      "url": "https://bestaffiliateprograms.cc/programs/mangools",
+      "hub": "https://bestaffiliateprograms.cc/best/creator-tools"
+    },
+    {
+      "slug": "proton-vpn",
+      "name": "Proton VPN",
+      "niche": "Privacy & Security",
+      "commission": "40% revenue share including renewals",
+      "model": "Lifetime Recurring",
+      "cookie_days": 730,
+      "url": "https://bestaffiliateprograms.cc/programs/proton-vpn",
+      "hub": "https://bestaffiliateprograms.cc/compare/proton-vpn-vs-nordvpn-vs-1password"
+    },
+    {
+      "slug": "1password",
+      "name": "1Password",
+      "niche": "B2B Security",
+      "commission": "25% of first-year revenue",
+      "model": "12-Month Rev Share",
+      "cookie_days": 90,
+      "url": "https://bestaffiliateprograms.cc/programs/1password",
+      "hub": "https://bestaffiliateprograms.cc/best/vpn-security"
+    },
+    {
+      "slug": "tailor-brands",
+      "name": "Tailor Brands",
+      "niche": "US LLC & Business Formation",
+      "commission": "$50 (Lite), $150 (Essential), or $250 (Elite) per LLC",
+      "model": "Tiered CPA",
+      "cookie_days": 30,
+      "url": "https://bestaffiliateprograms.cc/programs/tailor-brands",
+      "hub": "https://bestaffiliateprograms.cc/compare/tailor-brands-vs-legalzoom-vs-clear-formation"
+    },
+    {
+      "slug": "teachable",
+      "name": "Teachable",
+      "niche": "Course & Creator Platforms",
+      "commission": "30% recurring for 12 months",
+      "model": "12-Month Recurring",
+      "cookie_days": 30,
+      "url": "https://bestaffiliateprograms.cc/programs/teachable",
+      "hub": "https://bestaffiliateprograms.cc/best/creator-tools"
+    },
+    {
+      "slug": "sellfy",
+      "name": "Sellfy",
+      "niche": "Creator Storefronts",
+      "commission": "25% lifetime recurring ($50 minimum payout)",
+      "model": "Lifetime Recurring",
+      "cookie_days": 90,
+      "url": "https://bestaffiliateprograms.cc/programs/sellfy",
+      "hub": "https://bestaffiliateprograms.cc/best/creator-tools"
+    },
+    {
+      "slug": "brand24",
+      "name": "Brand24",
+      "niche": "Social Listening SaaS",
+      "commission": "20% lifetime recurring",
+      "model": "Lifetime Recurring",
+      "cookie_days": 90,
+      "url": "https://bestaffiliateprograms.cc/programs/brand24",
+      "hub": "https://bestaffiliateprograms.cc/best/recurring-b2b-saas"
+    },
+    {
+      "slug": "tidio",
+      "name": "Tidio",
+      "niche": "AI Support & Live Chat",
+      "commission": "20% to 25% recurring for 24 months",
+      "model": "24-Month Recurring",
+      "cookie_days": 90,
+      "url": "https://bestaffiliateprograms.cc/programs/tidio",
+      "hub": "https://bestaffiliateprograms.cc/best/high-ticket-ai-affiliate-programs"
+    },
+    {
+      "slug": "chatbase",
+      "name": "Chatbase",
+      "niche": "AI Agents & Support",
+      "commission": "30% recurring for 12 months",
+      "model": "12-Month Recurring",
+      "cookie_days": 60,
+      "url": "https://bestaffiliateprograms.cc/programs/chatbase",
+      "hub": "https://bestaffiliateprograms.cc/best/high-ticket-ai-affiliate-programs"
+    },
+    {
+      "slug": "demio",
+      "name": "Demio",
+      "niche": "B2B Webinar SaaS",
+      "commission": "25% recurring for up to 36 months",
+      "model": "36-Month Recurring",
+      "cookie_days": 60,
+      "url": "https://bestaffiliateprograms.cc/programs/demio",
+      "hub": "https://bestaffiliateprograms.cc/best/recurring-b2b-saas"
+    },
+    {
+      "slug": "greengeeks",
+      "name": "GreenGeeks",
+      "niche": "Eco Web Hosting",
+      "commission": "$50 to $100 per sale by monthly volume",
+      "model": "Tiered CPA",
+      "cookie_days": 30,
+      "url": "https://bestaffiliateprograms.cc/programs/greengeeks",
+      "hub": "https://bestaffiliateprograms.cc/best/web-hosting-cpa"
+    },
+    {
+      "slug": "aweber",
+      "name": "AWeber",
+      "niche": "Email Marketing",
+      "commission": "30% lifetime recurring (scales to 40% to 50%)",
+      "model": "Lifetime Recurring",
+      "cookie_days": 365,
+      "url": "https://bestaffiliateprograms.cc/programs/aweber",
+      "hub": "https://bestaffiliateprograms.cc/best/email-marketing"
+    },
+    {
+      "slug": "rewardful",
+      "name": "Rewardful",
+      "niche": "SaaS Affiliate Software",
+      "commission": "25% recurring for 12 months",
+      "model": "12-Month Recurring",
+      "cookie_days": 60,
+      "url": "https://bestaffiliateprograms.cc/programs/rewardful",
+      "hub": "https://bestaffiliateprograms.cc/best/recurring-b2b-saas"
+    },
+    {
+      "slug": "firstpromoter",
+      "name": "FirstPromoter",
+      "niche": "SaaS Affiliate Software",
+      "commission": "25% to 35% recurring for 12 months",
+      "model": "12-Month Recurring",
+      "cookie_days": 120,
+      "url": "https://bestaffiliateprograms.cc/programs/firstpromoter",
+      "hub": "https://bestaffiliateprograms.cc/best/recurring-b2b-saas"
+    }
+  ]
+}
