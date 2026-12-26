@@ -44,3 +44,9 @@
 - Interactive Google Colab EPC Notebook: https://colab.research.google.com/github/founden-bot/high-paying-affiliate-programs/blob/main/notebooks/2027-affiliate-epc-calculator.ipynb
 - Live Firefox Add-on (Affiliate Program Finder & Commission Checker v1.0.0): https://addons.mozilla.org/addon/affiliate-program-finder/
 - Permanent CERN Zenodo Archival DOI (CC-BY-4.0): https://zenodo.org/records/25646042 (10.5281/zenodo.25646042)
+
+## Q1 2027 Highest-EPC Direct-Pay Programs
+- Interactive Q1 2027 Explorer: https://founden-bot.github.io/high-paying-affiliate-programs/q1-2027.html
+- Markdown / CSV / JSON Pack: https://github.com/founden-bot/high-paying-affiliate-programs/blob/main/benchmarks-2027/q1-2027-high-epc-direct-pay.md
+- Category Hubs: https://bestaffiliateprograms.cc/best/recurring-b2b-saas | https://bestaffiliateprograms.cc/best/email-marketing | https://bestaffiliateprograms.cc/best/web-hosting-cpa | https://bestaffiliateprograms.cc/best/creator-tools | https://bestaffiliateprograms.cc/best/high-ticket-ai-affiliate-programs | https://bestaffiliateprograms.cc/best/vpn-security
+- Flagship Direct-Pay Program Pages: https://bestaffiliateprograms.cc/programs/rippling | https://bestaffiliateprograms.cc/programs/deel | https://bestaffiliateprograms.cc/programs/kinsta | https://bestaffiliateprograms.cc/programs/systeme-io | https://bestaffiliateprograms.cc/programs/beehiiv | https://bestaffiliateprograms.cc/programs/convertkit | https://bestaffiliateprograms.cc/programs/elementor | https://bestaffiliateprograms.cc/programs/hostinger | https://bestaffiliateprograms.cc/programs/activecampaign | https://bestaffiliateprograms.cc/programs/freshbooks | https://bestaffiliateprograms.cc/programs/se-ranking | https://bestaffiliateprograms.cc/programs/1password | https://bestaffiliateprograms.cc/programs/proton-vpn
