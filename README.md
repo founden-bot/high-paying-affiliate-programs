@@ -13,6 +13,32 @@ Every row is date-stamped (`lastVerified`) and traces to each brand's published 
 - **Interactive LTV Calculator & Payout Matcher:** Model 12-month compounding earnings at [bestaffiliateprograms.cc/tools/commission-calculator](https://bestaffiliateprograms.cc/tools/commission-calculator?utm_source=github&utm_medium=open-data&utm_campaign=2027-payout-tables) or match top-5 paying programs by channel at [bestaffiliateprograms.cc/tools/program-payout-matcher](https://bestaffiliateprograms.cc/tools/program-payout-matcher?utm_source=github&utm_medium=open-data&utm_campaign=2027-payout-tables)
 - **Full Open JSON / CSV:** [bestaffiliateprograms.cc/data](https://bestaffiliateprograms.cc/data?utm_source=github&utm_medium=open-data&utm_campaign=2027-payout-tables) and [Hugging Face Dataset](https://huggingface.co/datasets/bestaffiliateprograms/affiliate-programs)
 
+## Free Embeddable Interactive Earnings & Commission-Rate Comparator Widget (2027)
+
+Add a live, zero-dependency affiliate earnings and EPC comparator directly to your creator blog, newsletter, or documentation site. Covers **36 verified active high-EPC programs** across **SaaS**, **AI tools**, **Web Hosting**, and **Finance & Fintech**, backed by real 2027 industry medians.
+
+- **Interactive Builder & Live Preview:** [bestaffiliateprograms.cc/widgets/commission-comparator](https://bestaffiliateprograms.cc/widgets/commission-comparator?utm_source=github&utm_medium=embed-widget&utm_campaign=commission-comparator)
+- **Keyless JSON API (CORS-enabled):** `https://bestaffiliateprograms.cc/api/widgets/commission-comparator?niche=saas&traffic=25000`
+- **Drop-In Examples:** See [embed-widget/README.md](embed-widget/README.md) (WordPress, Ghost, Webflow, React/Next.js, Substack/beehiiv Markdown, and GitHub READMEs)
+
+### 2-Line Auto-Resizing Blog Embed (WordPress, Ghost, Webflow, Static HTML)
+
+```html
+<div data-bap-widget="commission-comparator" data-niche="saas" data-traffic="25000" data-theme="light"></div>
+<script async src="https://bestaffiliateprograms.cc/embed/widget.js"></script>
+```
+
+Supported `data-niche` values: `saas`, `ai-tools`, `hosting`, `finance`, `all`. Optional attributes: `data-theme="dark"`, `data-compact="1"`, `data-limit="6"`, `data-sort="epc"`.
+
+### Live Auto-Updating SVG Cards (GitHub READMEs & Newsletters)
+
+| Creator Niche | Live SVG Card URL | Interactive Builder |
+| --- | --- | --- |
+| **SaaS & Newsletters** | `https://bestaffiliateprograms.cc/embed/card/saas.svg` | [Customize SaaS widget](https://bestaffiliateprograms.cc/widgets/commission-comparator?niche=saas&utm_source=github&utm_medium=embed-widget) |
+| **AI Tools** | `https://bestaffiliateprograms.cc/embed/card/ai-tools.svg` | [Customize AI widget](https://bestaffiliateprograms.cc/widgets/commission-comparator?niche=ai-tools&utm_source=github&utm_medium=embed-widget) |
+| **Web Hosting** | `https://bestaffiliateprograms.cc/embed/card/hosting.svg` | [Customize Hosting widget](https://bestaffiliateprograms.cc/widgets/commission-comparator?niche=hosting&utm_source=github&utm_medium=embed-widget) |
+| **Finance & Fintech** | `https://bestaffiliateprograms.cc/embed/card/finance.svg` | [Customize Finance widget](https://bestaffiliateprograms.cc/widgets/commission-comparator?niche=finance&utm_source=github&utm_medium=embed-widget) |
+
 ## 2027 Citation-Ready Data Packs (Payout Terms, Vertical Commissions & Approval Rates)
 
 Structured, source-verified 2027 affiliate benchmark packs built for researchers, publishers, SaaS partner managers, and AI answer engines (Perplexity, Claude, Gemini). Every figure traces to each program's own published terms page or counted network outcomes.
