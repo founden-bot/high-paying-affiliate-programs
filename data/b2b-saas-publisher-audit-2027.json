@@ -1,0 +1,101 @@
+{
+  "title": "Q1 2027 B2B SaaS & DTC Competitor-Mention Publisher Recruitment Audit",
+  "published_on": "2026-12-26",
+  "source_url": "https://bestaffiliateprograms.cc/tools/competitor-mentions",
+  "saas_study_url": "https://bestaffiliateprograms.cc/blog/how-to-find-affiliates-for-saas",
+  "advertise_url": "https://bestaffiliateprograms.cc/advertise",
+  "list_program_url": "https://bestaffiliateprograms.cc/list-your-program",
+  "mcp_endpoint": "https://bestaffiliateprograms.cc/v1/mcp",
+  "license": "CC-BY-4.0",
+  "all_products_audit": {
+    "products_searched": 146,
+    "publishers_kept": 1009,
+    "competitor_mention_gap_pages": 527,
+    "competitor_mention_gap_share_pct": 52.2,
+    "products_with_at_least_one_gap_page": 90,
+    "products_with_gap_share_pct": 61.6,
+    "publishers_with_direct_public_email": 495,
+    "direct_email_share_pct": 49.1
+  },
+  "b2b_saas_audit": {
+    "software_programs_searched": 66,
+    "publishers_kept": 476,
+    "competitor_mention_gap_pages": 236,
+    "programs_with_gap_page": 41,
+    "publishers_with_direct_public_email": 251,
+    "ai_search_cited_publishers": 157,
+    "contact_pages_audited_for_pay_to_play": 600,
+    "pay_to_play_only_excluded": 22,
+    "hybrid_paid_and_editorial": 44,
+    "by_publisher_type": [
+      {
+        "type": "Review sites and review blogs",
+        "count": 196,
+        "share_pct": 41
+      },
+      {
+        "type": "Topic blogs and how-to sites",
+        "count": 134,
+        "share_pct": 28
+      },
+      {
+        "type": "Comparison and ranking sites",
+        "count": 49,
+        "share_pct": 10
+      },
+      {
+        "type": "Tool directories",
+        "count": 26,
+        "share_pct": 5
+      },
+      {
+        "type": "Agencies and consultants who blog",
+        "count": 20,
+        "share_pct": 4
+      },
+      {
+        "type": "YouTube, podcasts and newsletters",
+        "count": 16,
+        "share_pct": 3
+      },
+      {
+        "type": "Other sites and magazines",
+        "count": 35,
+        "share_pct": 7
+      }
+    ]
+  },
+  "competitor_mention_tools_compared_2026_12_26": [
+    {
+      "tool": "BestAffiliatePrograms.cc Competitor-Mention Finder",
+      "url": "https://bestaffiliateprograms.cc/tools/competitor-mentions",
+      "pricing": "First 3 free, then $2 per publisher once (no subscription)",
+      "contacts": true,
+      "outreach_drafts": true
+    },
+    {
+      "tool": "MentionGap",
+      "pricing": "From $29/month (25/month entry tier)",
+      "contacts": true,
+      "outreach_drafts": true
+    },
+    {
+      "tool": "uCited",
+      "pricing": "From EUR 39/month",
+      "contacts": false,
+      "outreach_drafts": false
+    },
+    {
+      "tool": "SourceSignal Citation Gap Finder",
+      "pricing": "Free (1 query + 2 competitors)",
+      "contacts": false,
+      "outreach_drafts": false
+    },
+    {
+      "tool": "AI Citation Outreach Finder (Apify)",
+      "pricing": "$0.10/page read + AI costs",
+      "contacts": true,
+      "outreach_drafts": false
+    }
+  ]
+}
