@@ -87,3 +87,10 @@ Most SaaS and creator-tool affiliate managers review applications manually in Ja
 - **388 Source-Quoted Payout Terms (CSV/JSON):** https://bestaffiliateprograms.cc/affiliate-payout-terms (`=IMPORTDATA("https://bestaffiliateprograms.cc/affiliate-payout-terms.csv")`)
 - **Permanent Archival Dataset DOI (CERN Zenodo, CC-BY-4.0):** https://zenodo.org/records/25646042 (`10.5281/zenodo.25646042`)
 - **Engineering & Open-Data Walkthrough (DEV.to):** https://dev.to/bestaffiliateprograms/building-a-zero-dependency-cross-origin-affiliate-epc-widget-live-svg-cards-and-2027-open-1l33
+
+## Q1 2027 Direct-Pay High-EPC Benchmark Pack and Active Reader Codes
+
+- **Interactive Q1 2027 Explorer (28 Audited Direct-Pay Programs)**: https://founden-bot.github.io/high-paying-affiliate-programs/q1-2027.html
+- **Live CSV / JSON / Markdown Pack**: `benchmarks-2027/q1-2027-high-epc-direct-pay.{csv,json,md}`
+- **Verified Reader Codes**: Refgrow (`BAP15` for 15% off first 3 months on monthly plans until March 31, 2027) and Cloudways (`CW20` for 20% off first month on new customer first invoice)
+- **Top Direct-Pay Hubs**: [Recurring B2B SaaS](https://bestaffiliateprograms.cc/best/recurring-b2b-saas) | [Email Marketing](https://bestaffiliateprograms.cc/best/email-marketing) | [Web Hosting CPA](https://bestaffiliateprograms.cc/best/web-hosting-cpa) | [Creator Tools](https://bestaffiliateprograms.cc/best/creator-tools) | [Commission Calculator](https://bestaffiliateprograms.cc/tools/commission-calculator)
