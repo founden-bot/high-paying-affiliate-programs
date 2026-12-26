@@ -1,0 +1,29 @@
+# High-Paying Affiliate Programs (2027 Open Dataset by BestAffiliatePrograms.cc)
+
+> Machine-readable Q1 2027 recurring SaaS, AI, hosting, fintech, security, and B2B affiliate commission benchmarks and live keyless MCP server directory.
+
+## Live Keyless MCP Server (Streamable HTTP, No API Key)
+- Endpoint: https://bestaffiliateprograms.cc/v1/mcp (alias: https://bestaffiliateprograms.cc/api/mcp)
+- Official MCP Registry: cc.bestaffiliateprograms/directory (v1.4.0, 9 read-only tools)
+- Discovery: https://bestaffiliateprograms.cc/.well-known/mcp.json
+- OpenAPI Spec: https://bestaffiliateprograms.cc/v1/openapi.json
+
+## Structured Q1 2027 Datasets (CC-BY-4.0)
+- Q1 2027 Recurring SaaS, AI & B2B Programs (1,127 rows, CSV): https://raw.githubusercontent.com/founden-bot/high-paying-affiliate-programs/main/data/2027-q1-saas-b2b-affiliate-programs.csv
+- Q1 2027 Recurring SaaS, AI & B2B Programs (1,127 rows, JSON): https://raw.githubusercontent.com/founden-bot/high-paying-affiliate-programs/main/data/2027-q1-saas-b2b-affiliate-programs.json
+- 19-Vertical Commission & Cookie Benchmarks (CSV): https://raw.githubusercontent.com/founden-bot/high-paying-affiliate-programs/main/data/2027-category-commission-benchmarks.csv
+- 19-Vertical Commission & Cookie Benchmarks (JSON): https://raw.githubusercontent.com/founden-bot/high-paying-affiliate-programs/main/data/2027-category-commission-benchmarks.json
+- Full Live Open Catalog (4,363 programs JSON): https://bestaffiliateprograms.cc/affiliate-programs.json
+- Hugging Face Dataset: https://huggingface.co/datasets/bestaffiliateprograms/affiliate-programs
+- Agent Skill (Claude Code / Codex / Cursor): https://raw.githubusercontent.com/founden-bot/high-paying-affiliate-programs/main/SKILL.md
+
+## Live 2027 Interactive Calculators & Category Hubs
+- Niche Affiliate Stack Builder: https://bestaffiliateprograms.cc/stack-builder
+- Top-5 Payout Matcher: https://bestaffiliateprograms.cc/tools/program-payout-matcher
+- 12-Month Recurring LTV Calculator: https://bestaffiliateprograms.cc/tools/commission-calculator
+- Recurring B2B SaaS Hub: https://bestaffiliateprograms.cc/best/recurring-b2b-saas
+- High-Ticket AI Affiliate Hub: https://bestaffiliateprograms.cc/best/high-ticket-ai-affiliate-programs
+- Web Hosting CPA Hub: https://bestaffiliateprograms.cc/best/web-hosting-cpa
+- Email Marketing Affiliate Hub: https://bestaffiliateprograms.cc/best/email-marketing
+- Crypto & Fintech Affiliate Hub: https://bestaffiliateprograms.cc/best/crypto-fintech
+- VPN & Security Affiliate Hub: https://bestaffiliateprograms.cc/best/vpn-security
