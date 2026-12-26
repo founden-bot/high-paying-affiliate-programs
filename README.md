@@ -10,6 +10,15 @@ Source-verified commission rates, cookie windows, payout minimums, recurring str
 Every row is date-stamped (`lastVerified`) and traces to each brand's published affiliate page or network listing. Programs never pay to be listed or ranked. Any program run by the same operator as this directory is explicitly labelled `(same owner)`.
 
 
+## For B2B SaaS Founders, DTC Growth Leads & Affiliate Managers (Q1 2027)
+
+We audited **1,009 publishers across 146 SaaS & DTC products**: **527 (52%)** compare competitors and leave your product out, and **495 (49%)** publish a direct email address.
+
+- **Try free (no account):** [Find Articles That Mention Your Competitors but Not You](https://bestaffiliateprograms.cc/tools/competitor-mentions) (first 3 publishers + outreach drafts free; extra checked publishers $2 each via Stripe, no subscription).
+- **Full SaaS study (476 publishers):** [How to Find Affiliates for Your SaaS](https://bestaffiliateprograms.cc/blog/how-to-find-affiliates-for-saas) | [GitHub Pages Data Brief](https://founden-bot.github.io/high-paying-affiliate-programs/competitor-mentions-2027.html).
+- **Q1 2027 Sponsored Program Card:** [10 free Join clicks, then $1/Join click](https://bestaffiliateprograms.cc/advertise) | [List Your Program Free](https://bestaffiliateprograms.cc/list-your-program).
+
+
 ## Q1 2027 Highest-EPC Direct-Pay Playbook (28 Verified Programs)
 
 Active affiliate publishers, newsletter operators, SaaS creators, and B2B bloggers planning Q1 2027 monetization can pull verified primary-source payouts, cookie windows, and direct breakdown links from:
