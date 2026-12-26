@@ -132,3 +132,4 @@ Running a B2B SaaS or AI affiliate program for 2027? Recruit verified affiliates
 - **Drop-in AI Agent Skill (Claude Code / Codex / Cursor):** [`SKILL.md`](SKILL.md)
 - **AI Crawler Feed (`llms.txt`):** [`llms.txt`](llms.txt)
 - **Official MCP Registry (v1.4.0, 9 live tools):** `cc.bestaffiliateprograms/directory` (`https://bestaffiliateprograms.cc/v1/mcp`)
+- **Postman Public API Network:** [BestAffiliatePrograms.cc Affiliate Programs API & MCP](https://www.postman.com/bestaffiliateprograms-1174680/bestaffiliateprograms-cc-affiliate-programs-api-mcp)
