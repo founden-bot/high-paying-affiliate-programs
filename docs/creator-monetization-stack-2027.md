@@ -78,3 +78,12 @@ Most SaaS and creator-tool affiliate managers review applications manually in Ja
 - Build and export your custom 2027 stack CSV in the [Niche Affiliate Stack Builder](https://bestaffiliateprograms.cc/stack-builder?utm_source=github&utm_medium=repo&utm_campaign=jan2027_creator_stack).
 - Compare 12-month compounding math side by side in the [Recurring Affiliate Income Calculator](https://bestaffiliateprograms.cc/recurring-affiliate-calculator?utm_source=github&utm_medium=repo&utm_campaign=jan2027_creator_stack).
 - Browse [companies actively looking for affiliates](https://bestaffiliateprograms.cc/companies-looking-for-affiliates?utm_source=github&utm_medium=repo&utm_campaign=jan2027_creator_stack) whose teams submitted their programs directly to this directory.
+
+## Live 2027 Interactive Tools, Embeds & External Open-Data Mirrors
+
+- **Free Embeddable Niche Affiliate Earnings Comparator Widget:** https://bestaffiliateprograms.cc/widgets/commission-comparator (`founden-bot/affiliate-earnings-widget` v1.1.0, live StackBlitz sandbox: https://stackblitz.com/github/founden-bot/affiliate-earnings-widget/tree/main/demo-stackblitz)
+- **Interactive 2027 Affiliate EPC Calculator (Google Colab):** https://colab.research.google.com/github/founden-bot/high-paying-affiliate-programs/blob/main/notebooks/2027-affiliate-epc-calculator.ipynb
+- **Interactive 12-Month Recurring Calculator:** https://bestaffiliateprograms.cc/recurring-affiliate-calculator
+- **388 Source-Quoted Payout Terms (CSV/JSON):** https://bestaffiliateprograms.cc/affiliate-payout-terms (`=IMPORTDATA("https://bestaffiliateprograms.cc/affiliate-payout-terms.csv")`)
+- **Permanent Archival Dataset DOI (CERN Zenodo, CC-BY-4.0):** https://zenodo.org/records/25646042 (`10.5281/zenodo.25646042`)
+- **Engineering & Open-Data Walkthrough (DEV.to):** https://dev.to/bestaffiliateprograms/building-a-zero-dependency-cross-origin-affiliate-epc-widget-live-svg-cards-and-2027-open-1l33
