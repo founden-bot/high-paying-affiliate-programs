@@ -7,6 +7,17 @@ Source-verified commission rates, cookie windows, payout minimums, recurring str
 
 Every row is date-stamped (`lastVerified`) and traces to each brand's published affiliate page or network listing. Programs never pay to be listed or ranked. Any program run by the same operator as this directory is explicitly labelled `(same owner)`.
 
+
+## Q1 2027 Highest-EPC Direct-Pay Playbook (28 Verified Programs)
+
+Active affiliate publishers, newsletter operators, SaaS creators, and B2B bloggers planning Q1 2027 monetization can pull verified primary-source payouts, cookie windows, and direct breakdown links from:
+
+- Markdown Playbook: [](benchmarks-2027/q1-2027-high-epc-direct-pay.md)
+- JSON Dataset: [](benchmarks-2027/q1-2027-high-epc-direct-pay.json)
+- CSV Export: [](benchmarks-2027/q1-2027-high-epc-direct-pay.csv)
+- Category Hubs: [Recurring B2B SaaS](https://bestaffiliateprograms.cc/best/recurring-b2b-saas) | [Email & Newsletter](https://bestaffiliateprograms.cc/best/email-marketing) | [Web Hosting CPA](https://bestaffiliateprograms.cc/best/web-hosting-cpa) | [High-Ticket AI](https://bestaffiliateprograms.cc/best/high-ticket-ai-affiliate-programs) | [Creator Tools](https://bestaffiliateprograms.cc/best/creator-tools) | [VPN & Security](https://bestaffiliateprograms.cc/best/vpn-security)
+- Flagship Direct Breakdowns: [Rippling (,600 CPA)](https://bestaffiliateprograms.cc/programs/rippling) | [Deel (,500 CPA)](https://bestaffiliateprograms.cc/programs/deel) | [Kinsta (up to  + 10% life)](https://bestaffiliateprograms.cc/programs/kinsta) | [Systeme.io (60% life)](https://bestaffiliateprograms.cc/programs/systeme-io) | [beehiiv (50% to 60%)](https://bestaffiliateprograms.cc/programs/beehiiv) | [Kit (50% 12m)](https://bestaffiliateprograms.cc/programs/convertkit) | [SE Ranking (30% life)](https://bestaffiliateprograms.cc/programs/se-ranking)
+
 ## Interactive Tools & Machine-Readable Access (2027)
 
 - **Niche Affiliate Stack Builder:** Pick your audience niche + monthly traffic tier for an instant 4-to-5 program recurring stack at [bestaffiliateprograms.cc/stack-builder](https://bestaffiliateprograms.cc/stack-builder?utm_source=github&utm_medium=open-data&utm_campaign=2027-payout-tables)
