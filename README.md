@@ -125,6 +125,7 @@ Running a B2B SaaS or AI affiliate program for 2027? Recruit verified affiliates
 - **Browse All 16 Showdowns:** [bestaffiliateprograms.cc/compare](https://bestaffiliateprograms.cc/compare?utm_source=github&utm_medium=open-data&utm_campaign=q1_2027_showdowns)
 
 ## Q1 2027 Structured SaaS & B2B Dataset + AI Agent Skill
+- **Permanent Zenodo Archival DOI (CC-BY-4.0):** [`10.5281/zenodo.25646042`](https://zenodo.org/records/25646042) (Concept DOI: `10.5281/zenodo.25646041`)
 
 - **Q1 2027 Recurring SaaS, AI & B2B Programs (1,127 rows):** [`data/2027-q1-saas-b2b-affiliate-programs.csv`](data/2027-q1-saas-b2b-affiliate-programs.csv) | [`JSON`](data/2027-q1-saas-b2b-affiliate-programs.json)
 - **19-Vertical Commission & Cookie Benchmarks:** [`data/2027-category-commission-benchmarks.csv`](data/2027-category-commission-benchmarks.csv) | [`JSON`](data/2027-category-commission-benchmarks.json)
