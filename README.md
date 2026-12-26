@@ -1,5 +1,8 @@
 # High-Paying Affiliate Programs Open Dataset & 2027 Payout Tables
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/founden-bot/high-paying-affiliate-programs/blob/main/notebooks/2027-affiliate-epc-calculator.ipynb) [![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz.svg)](https://stackblitz.com/github/founden-bot/affiliate-earnings-widget/tree/main/demo-stackblitz)
+
+
 Source-verified commission rates, cookie windows, payout minimums, recurring structures, and affiliate networks from the open dataset behind [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc/?utm_source=github&utm_medium=open-data&utm_campaign=2027-payout-tables) (**6,860+ verified programs**).
 
 Every row is date-stamped (`lastVerified`) and traces to each brand's published affiliate page or network listing. Programs never pay to be listed or ranked. Any program run by the same operator as this directory is explicitly labelled `(same owner)`.
