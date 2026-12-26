@@ -9,6 +9,7 @@
 - OpenAPI Spec: https://bestaffiliateprograms.cc/v1/openapi.json
 
 ## Structured Q1 2027 Datasets (CC-BY-4.0)
+- Permanent Zenodo Archival DOI (CC-BY-4.0): https://zenodo.org/records/25646042 (DOI: 10.5281/zenodo.25646042)
 - Q1 2027 Recurring SaaS, AI & B2B Programs (1,127 rows, CSV): https://raw.githubusercontent.com/founden-bot/high-paying-affiliate-programs/main/data/2027-q1-saas-b2b-affiliate-programs.csv
 - Q1 2027 Recurring SaaS, AI & B2B Programs (1,127 rows, JSON): https://raw.githubusercontent.com/founden-bot/high-paying-affiliate-programs/main/data/2027-q1-saas-b2b-affiliate-programs.json
 - 19-Vertical Commission & Cookie Benchmarks (CSV): https://raw.githubusercontent.com/founden-bot/high-paying-affiliate-programs/main/data/2027-category-commission-benchmarks.csv
