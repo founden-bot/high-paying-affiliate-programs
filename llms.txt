@@ -27,3 +27,9 @@
 - Email Marketing Affiliate Hub: https://bestaffiliateprograms.cc/best/email-marketing
 - Crypto & Fintech Affiliate Hub: https://bestaffiliateprograms.cc/best/crypto-fintech
 - VPN & Security Affiliate Hub: https://bestaffiliateprograms.cc/best/vpn-security
+
+## For B2B SaaS Founders, DTC Growth Leads & Affiliate Managers (Q1 2027)
+- [Competitor-Mention & Publisher Finder](https://bestaffiliateprograms.cc/tools/competitor-mentions): Find comparison articles covering competitors and leaving your product out (52% of 1,009 audited publishers across 146 products). First 3 free, then $2/publisher one-time.
+- [How to Find Affiliates for Your SaaS (476 Publishers Counted)](https://bestaffiliateprograms.cc/blog/how-to-find-affiliates-for-saas)
+- [Sponsored Program Cards (10 free Join clicks, then $1/Join click)](https://bestaffiliateprograms.cc/advertise)
+- [Q1 2027 Dataset JSON](https://raw.githubusercontent.com/founden-bot/high-paying-affiliate-programs/main/data/b2b-saas-publisher-audit-2027.json)
