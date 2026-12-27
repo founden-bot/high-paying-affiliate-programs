@@ -54,3 +54,17 @@ Once your terms and tracking are live, you need qualified affiliates discovering
 - Confirm your program is listed accurately on [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc/list-your-program?utm_source=github&utm_medium=repo&utm_campaign=q1_2027_sponsor) so publishers and AI assistants cite current 2027 terms.
 - Activate a [$25, $50, or $100 self-serve Stripe click pack](https://bestaffiliateprograms.cc/advertise?utm_source=github&utm_medium=repo&utm_campaign=q1_2027_sponsor#packs) for priority category placement during January's stack-building surge.
 - Respond to new publisher applications within 48 hours: our [affiliate approval rates study](https://bestaffiliateprograms.cc/affiliate-approval-rates?utm_source=github&utm_medium=repo&utm_campaign=q1_2027_sponsor) shows that slow or silent review queues are the main reason publishers switch to a competing brand.
+---
+
+## Update (26 Dec 2026): Competitor-Mention Publisher Audit (1,009 Publishers, 146 Products)
+
+For B2B SaaS founders, DTC growth leads, and affiliate managers executing Q1 2027 partner recruitment:
+- **527 of 1,009 audited publishers (52%)** already compare competitors while leaving your product out (found across 90 of 146 products).
+- **495 of 1,009 (49%)** publish a direct email on their own domain.
+- **476 B2B SaaS publishers (66 software programs):** 41% review sites (196), 28% topic blogs (134), 10% comparison sites (49), and **157 (33%) already cited upstream by AI search (Perplexity, Claude, ChatGPT)**.
+
+### Self-Serve Q1 2027 Tools
+- **Competitor-Mention & Publisher Finder (first 3 free, no account; extra checked publishers $2 once via Stripe):** https://bestaffiliateprograms.cc/tools/competitor-mentions
+- **Full 476-Publisher SaaS Study:** https://bestaffiliateprograms.cc/blog/how-to-find-affiliates-for-saas
+- **Sponsored Program Card (10 free Join clicks, then $1/Join click via prepaid $25/$50/$100 packs):** https://bestaffiliateprograms.cc/advertise
+- **HTML Data Brief:** https://founden-bot.github.io/high-paying-affiliate-programs/competitor-mentions-2027.html
