@@ -1,6 +1,7 @@
 # Q1 2027 B2B SaaS & DTC Affiliate Recruitment Data: 1,009 Publishers Audited Across 146 Products
 
 **Published:** December 26, 2026
+**Permanent Zenodo DOI:** [10.5281/zenodo.25671746](https://zenodo.org/records/25671746)
 **Source:** [BestAffiliatePrograms.cc](https://bestaffiliateprograms.cc/tools/competitor-mentions) (verified live dataset)
 **Interactive Tool (first 3 publishers free, no account):** [Find Articles That Mention Your Competitors but Not You](https://bestaffiliateprograms.cc/tools/competitor-mentions)
 **Sponsored Program Placement (10 free Join clicks, then $1/Join click):** [BestAffiliatePrograms.cc/advertise](https://bestaffiliateprograms.cc/advertise)
