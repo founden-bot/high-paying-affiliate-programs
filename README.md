@@ -15,7 +15,7 @@ Every row is date-stamped (`lastVerified`) and traces to each brand's published 
 We audited **1,009 publishers across 146 SaaS & DTC products**: **527 (52%)** compare competitors and leave your product out, and **495 (49%)** publish a direct email address.
 
 - **Try free (no account):** [Find Articles That Mention Your Competitors but Not You](https://bestaffiliateprograms.cc/tools/competitor-mentions) (first 3 publishers + outreach drafts free; extra checked publishers $2 each via Stripe, no subscription).
-- **Full SaaS study (476 publishers):** [How to Find Affiliates for Your SaaS](https://bestaffiliateprograms.cc/blog/how-to-find-affiliates-for-saas) | [GitHub Pages Data Brief](https://founden-bot.github.io/high-paying-affiliate-programs/competitor-mentions-2027.html).
+- **Full SaaS study (476 publishers):** [How to Find Affiliates for Your SaaS](https://bestaffiliateprograms.cc/blog/how-to-find-affiliates-for-saas) | [GitHub Pages Data Brief](https://founden-bot.github.io/high-paying-affiliate-programs/competitor-mentions-2027.html) | [Zenodo DOI 10.5281/zenodo.25671746](https://zenodo.org/records/25671746).
 - **Q1 2027 Sponsored Program Card:** [10 free Join clicks, then $1/Join click](https://bestaffiliateprograms.cc/advertise) | [List Your Program Free](https://bestaffiliateprograms.cc/list-your-program).
 
 
