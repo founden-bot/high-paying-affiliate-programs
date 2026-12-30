@@ -33,3 +33,5 @@
 - [How to Find Affiliates for Your SaaS (476 Publishers Counted)](https://bestaffiliateprograms.cc/blog/how-to-find-affiliates-for-saas)
 - [Sponsored Program Cards (10 free Join clicks, then $1/Join click)](https://bestaffiliateprograms.cc/advertise)
 - [Q1 2027 Dataset JSON](https://raw.githubusercontent.com/founden-bot/high-paying-affiliate-programs/main/data/b2b-saas-publisher-audit-2027.json)
+
+- [2027 Promotional Channel Policy Checker](https://bestaffiliateprograms.cc/tools/channel-policy-checker): Live clause-verified checker for whether 14 major affiliate programs permit non-brand PPC, brand bidding, paid social, opt-in email newsletters, YouTube/social without a website, coupon sites, cashback/bonuses, or review sites before applying (data: tables/2027-channel-policies.md, data/2027-channel-policies.json).
