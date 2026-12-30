@@ -1,0 +1,973 @@
+{
+  "dataset": "BestAffiliatePrograms.cc 2027 Promotional Channel Policies",
+  "verified_date": "2026-12-30",
+  "interactive_checker": "https://bestaffiliateprograms.cc/tools/channel-policy-checker",
+  "deep_links": {
+    "non_brand_ppc": "https://bestaffiliateprograms.cc/tools/channel-policy-checker?channel=ppc-nonbrand",
+    "non_brand_ppc_direct_link": "https://bestaffiliateprograms.cc/tools/channel-policy-checker?channel=ppc-nonbrand&directLink=1",
+    "paid_social": "https://bestaffiliateprograms.cc/tools/channel-policy-checker?channel=paid-social",
+    "email_newsletter": "https://bestaffiliateprograms.cc/tools/channel-policy-checker?channel=newsletter",
+    "social_video_no_website": "https://bestaffiliateprograms.cc/tools/channel-policy-checker?channel=social-no-site",
+    "coupon_deals": "https://bestaffiliateprograms.cc/tools/channel-policy-checker?channel=coupon-deals",
+    "cashback_incentive": "https://bestaffiliateprograms.cc/tools/channel-policy-checker?channel=cashback-incentive",
+    "content_review": "https://bestaffiliateprograms.cc/tools/channel-policy-checker?channel=content-review"
+  },
+  "programs": [
+    {
+      "slug": "kinsta",
+      "name": "Kinsta",
+      "category": "Web hosting",
+      "network": "In-house",
+      "commission": "$50-$500 one-time + 10% recurring",
+      "cookie": "60 days",
+      "program_page": "https://bestaffiliateprograms.cc/programs/kinsta",
+      "checker_anchor": "https://bestaffiliateprograms.cc/tools/channel-policy-checker#policy-kinsta",
+      "official_sources": [
+        {
+          "label": "Kinsta Affiliate Program Terms",
+          "url": "https://kinsta.com/legal/affiliate-terms/"
+        }
+      ],
+      "reviewed": "2026-12-30",
+      "watch_out": "Putting \"kinsta\" in a domain or subdomain is banned, though using it in a URL path like /kinsta-review is explicitly allowed (Section 4).",
+      "channels": {
+        "ppc-nonbrand": {
+          "verdict": "prohibited",
+          "short_rule": "All PPC advertising prohibited",
+          "detail": "Section 4 explicitly prohibits referring traffic through PPC advertising, pay-to-click, banner exchanges, pop-ups/unders, or press releases.",
+          "clause_ref": "Section 4 (Affiliate Code of Conduct)"
+        },
+        "ppc-brand": {
+          "verdict": "prohibited",
+          "short_rule": "No brand or misspelling bidding",
+          "detail": "Section 4 prohibits bidding on any Kinsta trademarks, service marks, registered URLs, abbreviations, or misspellings in PPC or PPM campaigns.",
+          "clause_ref": "Section 4 (Affiliate Code of Conduct)"
+        },
+        "paid-social": {
+          "verdict": "prohibited",
+          "short_rule": "Paid social & direct social links banned",
+          "detail": "Section 4 prohibits PPC advertising and prohibits placing affiliate links directly on third-party social networks.",
+          "clause_ref": "Section 4 (Affiliate Code of Conduct)"
+        },
+        "newsletter": {
+          "verdict": "conditional",
+          "short_rule": "Opt-in only with affiliate disclosure",
+          "detail": "Section 4 bans spam or illegal advertising and requires clear disclosure of your marketing relationship with Kinsta; no unsolicited email.",
+          "clause_ref": "Section 4 (Affiliate Advertising & Code of Conduct)"
+        },
+        "social-no-site": {
+          "verdict": "conditional",
+          "short_rule": "YouTube & GitHub OK; social feeds banned",
+          "detail": "Section 4 bans placing affiliate links directly on third-party social networks, but explicitly carves out video streaming platforms (such as YouTube) and open-source code repositories.",
+          "clause_ref": "Section 4 (Affiliate Code of Conduct)"
+        },
+        "coupon-deals": {
+          "verdict": "prohibited",
+          "short_rule": "Coupon websites strictly prohibited",
+          "detail": "Section 4 prohibits placing links to Kinsta or referring to Kinsta in any way on coupon websites, and bans promoting non-existing discounts.",
+          "clause_ref": "Section 4 (Affiliate Code of Conduct)"
+        },
+        "cashback-incentive": {
+          "verdict": "prohibited",
+          "short_rule": "Cashback, rewards & incentives banned",
+          "detail": "Section 4 prohibits promoting Kinsta in any incentivized program offering rewards, discounts, or cashback without written approval.",
+          "clause_ref": "Section 4 (Affiliate Code of Conduct)"
+        },
+        "content-review": {
+          "verdict": "permitted",
+          "short_rule": "Permitted with disclosure; /kinsta-review path OK",
+          "detail": "Content sites are permitted with clear affiliate disclosure. \"Kinsta\" is allowed in a page path (e.g. /kinsta-review) but prohibited in any domain or subdomain name.",
+          "clause_ref": "Section 4 (Affiliate Advertising & Code of Conduct)"
+        }
+      }
+    },
+    {
+      "slug": "hostinger",
+      "name": "Hostinger",
+      "category": "Web hosting",
+      "network": "In-house",
+      "commission": "40% base, up to 60%",
+      "cookie": "30 days",
+      "program_page": "https://bestaffiliateprograms.cc/programs/hostinger",
+      "checker_anchor": "https://bestaffiliateprograms.cc/tools/channel-policy-checker#policy-hostinger",
+      "official_sources": [
+        {
+          "label": "Hostinger Affiliate Program Agreement",
+          "url": "https://www.hostinger.com/legal/affiliate-program-agreement"
+        }
+      ],
+      "reviewed": "2026-12-30",
+      "watch_out": "Cloaking or masking links to promote on websites or networks not listed in your affiliate profile is prohibited; violations can cancel all due commissions (Section 4).",
+      "channels": {
+        "ppc-nonbrand": {
+          "verdict": "conditional",
+          "short_rule": "Own landing page only; no direct linking",
+          "detail": "Section 4 prohibits brand-term bidding without prior approval and strictly forbids using Hostinger as a display URL or direct-linking/redirecting paid ads to Hostinger.",
+          "clause_ref": "Section 4 (Affiliate Advertising)"
+        },
+        "ppc-brand": {
+          "verdict": "prohibited",
+          "short_rule": "No brand bidding without prior approval",
+          "detail": "Section 4 prohibits bidding on keywords or phrases containing the \"Hostinger\" trademark, variations, or misspellings on Google, Bing, Yahoo, or other search engines without prior approval.",
+          "clause_ref": "Section 4 (Affiliate Advertising)"
+        },
+        "paid-social": {
+          "verdict": "conditional",
+          "short_rule": "Own landing page only; no display URL misuse",
+          "detail": "Paid media ads must send visitors to your own page first: Section 4 bans direct-linking or using Hostinger websites as a display URL in paid media ads.",
+          "clause_ref": "Section 4 (Affiliate Advertising)"
+        },
+        "newsletter": {
+          "verdict": "conditional",
+          "short_rule": "Opt-in only; declare channel in profile",
+          "detail": "Section 4 bans unsolicited email and spam, and forbids hiding or cloaking traffic sources not listed in your affiliate profile.",
+          "clause_ref": "Section 4 (Affiliate Advertising)"
+        },
+        "social-no-site": {
+          "verdict": "conditional",
+          "short_rule": "Video OK if not coupon-focused; no forum spam",
+          "detail": "Video promotion is allowed if focused on Hostinger services rather than coupon/discount keywords; unauthorized link placement in forums or message boards is banned.",
+          "clause_ref": "Section 4 (Affiliate Advertising)"
+        },
+        "coupon-deals": {
+          "verdict": "prohibited",
+          "short_rule": "Coupons, vouchers & coupon videos banned",
+          "detail": "Section 4 prohibits offering coupons, vouchers, or discount codes without prior approval, and even bans videos whose primary purpose or metadata targets coupon codes.",
+          "clause_ref": "Section 4 (Affiliate Advertising)"
+        },
+        "cashback-incentive": {
+          "verdict": "prohibited",
+          "short_rule": "Cashback & incentives banned without approval",
+          "detail": "Section 4 prohibits providing cashbacks, rewards, or any other incentives to obtain a sale without prior approval.",
+          "clause_ref": "Section 4 (Affiliate Advertising)"
+        },
+        "content-review": {
+          "verdict": "permitted",
+          "short_rule": "Permitted with approved assets; no brand domains",
+          "detail": "Original content websites are permitted using approved Affiliate Assets; domains, logos, or project names cannot contain Hostinger trademarks without prior approval.",
+          "clause_ref": "Section 4 (Affiliate Advertising)"
+        }
+      }
+    },
+    {
+      "slug": "a2-hosting",
+      "name": "hosting.com",
+      "category": "Web hosting",
+      "network": "FirstPromoter",
+      "commission": "50% of the first hosting invoice (up to $400 per sale); up to 20% on domain-only sales",
+      "cookie": "Not publicly posted on the brand's affiliate page",
+      "program_page": "https://bestaffiliateprograms.cc/programs/a2-hosting",
+      "checker_anchor": "https://bestaffiliateprograms.cc/tools/channel-policy-checker#policy-a2-hosting",
+      "official_sources": [
+        {
+          "label": "hosting.com Affiliate Policy",
+          "url": "https://terms.hosting.com/affiliate-policy"
+        }
+      ],
+      "reviewed": "2026-12-30",
+      "watch_out": "Unreached commission balances below $100 expire after 18 months; browser extensions and affiliate sub-networks require prior written approval (Sections 4 and 5).",
+      "channels": {
+        "ppc-nonbrand": {
+          "verdict": "permitted",
+          "short_rule": "Non-brand paid search explicitly permitted",
+          "detail": "Section 7.4 states affiliates may engage in paid search advertising subject to the terms, excluding brand keywords unless authorized in writing.",
+          "clause_ref": "Section 7.4 (Paid search / PPC)"
+        },
+        "ppc-brand": {
+          "verdict": "prohibited",
+          "short_rule": "No hosting.com or A2 Hosting brand bidding",
+          "detail": "Section 7.4 prohibits bidding on \"hosting.com\", \"A2 hosting\", or any trademarks, misspellings, variations, or combinations without express written authorization.",
+          "clause_ref": "Section 7.4 (Paid search / PPC)"
+        },
+        "paid-social": {
+          "verdict": "conditional",
+          "short_rule": "Allowed with accurate claims & no impersonation",
+          "detail": "Section 7.1 and 7.5 allow truthful promotional ads with disclosure, provided you do not disguise destinations, frame pages, or imply official affiliation.",
+          "clause_ref": "Sections 5, 7.1, 7.2, 7.5"
+        },
+        "newsletter": {
+          "verdict": "permitted",
+          "short_rule": "Consent-based email & SMS explicitly allowed",
+          "detail": "Section 6 permits email and electronic marketing where you hold valid recipient consent, use truthful sender headers, and provide a working opt-out.",
+          "clause_ref": "Section 6 (Electronic Marketing and Anti-Spam)"
+        },
+        "social-no-site": {
+          "verdict": "conditional",
+          "short_rule": "Allowed; no brand trademarks in handles",
+          "detail": "Section 7.5 allows social channels so long as usernames and account names do not contain hosting.com trademarks or misspellings, with proper disclosure.",
+          "clause_ref": "Sections 7.2 & 7.5"
+        },
+        "coupon-deals": {
+          "verdict": "conditional",
+          "short_rule": "Authorized affiliate program coupons only",
+          "detail": "Section 7.3 allows advertising only coupon codes, discounts, or offers explicitly authorized through the Affiliate Program (no expired, unauthorized, or fake-exclusive codes).",
+          "clause_ref": "Section 7.3 (Coupons, discounts and promotional offers)"
+        },
+        "cashback-incentive": {
+          "verdict": "prohibited",
+          "short_rule": "Incentive traffic banned without written approval",
+          "detail": "Section 5 prohibits traffic exchanges and incentive-based traffic without prior written approval; Section 7.7 bars promoting to audiences signing up solely for an incentive.",
+          "clause_ref": "Sections 5 & 7.7"
+        },
+        "content-review": {
+          "verdict": "permitted",
+          "short_rule": "Permitted with disclosure; no brand domains",
+          "detail": "Accurate, disclosed editorial and review sites are permitted; domain names cannot contain hosting.com trademarks without prior written approval.",
+          "clause_ref": "Sections 7.1, 7.2, 7.5"
+        }
+      }
+    },
+    {
+      "slug": "greengeeks",
+      "name": "GreenGeeks",
+      "category": "Web hosting",
+      "network": "In-house",
+      "commission": "$50-$100 per qualifying signup (tiered)",
+      "cookie": "Not publicly posted (set per-advertiser inside the network)",
+      "program_page": "https://bestaffiliateprograms.cc/programs/greengeeks",
+      "checker_anchor": "https://bestaffiliateprograms.cc/tools/channel-policy-checker#policy-greengeeks",
+      "official_sources": [
+        {
+          "label": "GreenGeeks Affiliate Terms of Service",
+          "url": "https://www.greengeeks.com/legal/atoc"
+        }
+      ],
+      "reviewed": "2026-12-30",
+      "watch_out": "Any coupon used at checkout overrides your affiliate tracking code and pays $0 commission; accounts violating terms are deactivated and balances set to $0.",
+      "channels": {
+        "ppc-nonbrand": {
+          "verdict": "permitted",
+          "short_rule": "Non-brand PPC permitted; no trademark bidding",
+          "detail": "Advertising Compliance restricts PPC only on trademark keywords (unless authorized), leaving non-brand search campaigns allowed with accurate, unmodified tracking links.",
+          "clause_ref": "Advertising Compliance (ATOC)"
+        },
+        "ppc-brand": {
+          "verdict": "prohibited",
+          "short_rule": "Trademark PPC bidding forfeits commissions",
+          "detail": "Affiliates may not bid on trademark keywords on Google, Yahoo, MSN, or Ask unless authorized; violations can trigger deactivation and forfeited commissions.",
+          "clause_ref": "Advertising Compliance (ATOC)"
+        },
+        "paid-social": {
+          "verdict": "unstated",
+          "short_rule": "Not stated in public terms",
+          "detail": "The Affiliate Terms of Service do not explicitly mention paid social or display networks; standard truthfulness, FTC disclosure, and unmodified tracking links apply.",
+          "clause_ref": "Advertising Compliance (ATOC)"
+        },
+        "newsletter": {
+          "verdict": "unstated",
+          "short_rule": "Not stated; email-offer orders earn $0",
+          "detail": "Newsletters are not explicitly addressed, but orders using GreenGeeks internal email offers or non-standard promotional rates are ineligible for commission.",
+          "clause_ref": "Commission Eligibility (ATOC)"
+        },
+        "social-no-site": {
+          "verdict": "unstated",
+          "short_rule": "Not stated; strict FTC Disclosure label required",
+          "detail": "Social-only accounts are not explicitly addressed, but every review or recommendation must display a visible disclosure starting with the word \"Disclosure\".",
+          "clause_ref": "Federal Trade Commission (ATOC)"
+        },
+        "coupon-deals": {
+          "verdict": "prohibited",
+          "short_rule": "Coupons banned & override tracking to $0",
+          "detail": "Rate-reducing coupons require written approval, and all GreenGeeks-issued coupons take precedence over affiliate tracking codes so coupon orders earn $0.",
+          "clause_ref": "Advertising Compliance (ATOC)"
+        },
+        "cashback-incentive": {
+          "verdict": "prohibited",
+          "short_rule": "Cashback, rewards & incentives banned",
+          "detail": "Affiliates may not offer cashback, rate-reducing coupons, rewards, or incentives without written approval from GreenGeeks.",
+          "clause_ref": "Advertising Compliance (ATOC)"
+        },
+        "content-review": {
+          "verdict": "permitted",
+          "short_rule": "Permitted with prominent FTC Disclosure text",
+          "detail": "Review and comparison sites are permitted and must include a clear disclosure starting with \"Disclosure\" in text at least as large as surrounding copy.",
+          "clause_ref": "Federal Trade Commission (ATOC)"
+        }
+      }
+    },
+    {
+      "slug": "elementor",
+      "name": "Elementor",
+      "category": "WordPress & hosting",
+      "network": "In-house",
+      "commission": "Up to 55% per sale (45% Editor Pro and Elementor Host, 55% Elementor One)",
+      "cookie": "45 days",
+      "program_page": "https://bestaffiliateprograms.cc/programs/elementor",
+      "checker_anchor": "https://bestaffiliateprograms.cc/tools/channel-policy-checker#policy-elementor",
+      "official_sources": [
+        {
+          "label": "Elementor Affiliate Program Terms",
+          "url": "https://elementor.com/terms/affiliate-program-terms-and-conditions/"
+        },
+        {
+          "label": "Elementor PPC Guide for Affiliates",
+          "url": "https://elementor.com/terms/ppc-guide-for-elementor-affiliates/"
+        }
+      ],
+      "reviewed": "2026-12-30",
+      "watch_out": "Elementor requires a visible Privacy Policy on every platform where you promote, requires clear labeling on all AI-generated promo content (no deepfakes), and can demand traffic-source proof within 5 business days.",
+      "channels": {
+        "ppc-nonbrand": {
+          "verdict": "conditional",
+          "short_rule": "Mandatory negative-keyword list required",
+          "detail": "Non-brand PPC is allowed if you add Elementor's published Mandatory Negative Keyword List (Broad, Phrase, or Exact match across brand, product, and misspellings) and exclude \"Elementor\" from your display URL main domain.",
+          "clause_ref": "Section 5 & PPC Guide (Sections 1-4)"
+        },
+        "ppc-brand": {
+          "verdict": "prohibited",
+          "short_rule": "All brand/product/misspelling bids banned",
+          "detail": "Bidding on Elementor trademarked terms, product names, translations, or misspellings is strictly banned across Broad, Phrase, and Exact match on all search engines.",
+          "clause_ref": "Section 5 & PPC Guide (Sections 1 & 3)"
+        },
+        "paid-social": {
+          "verdict": "conditional",
+          "short_rule": "Privacy policy, AI labeling & 5-day audit ready",
+          "detail": "Must maintain a visible Privacy Policy on every promotion platform, clearly label any AI-generated content (no deepfakes), disclose #ad/Commissions Earned, and supply traffic evidence within 5 business days if asked.",
+          "clause_ref": "Section 4 (Marketing Standards & GDPR/CCPA)"
+        },
+        "newsletter": {
+          "verdict": "conditional",
+          "short_rule": "GDPR/CCPA compliant, no spam, clear disclosure",
+          "detail": "You act as an independent data controller under GDPR/CCPA, must never send spam, and must visibly disclose your affiliate relationship in every promotion.",
+          "clause_ref": "Section 4 (Data Compliance & FTC)"
+        },
+        "social-no-site": {
+          "verdict": "conditional",
+          "short_rule": "Visible Privacy Policy & #ad disclosure required",
+          "detail": "Allowed on social/video platforms if you maintain a visible Privacy Policy on each platform, include clear FTC disclosure (#ad or Commissions Earned), and avoid synthetic deepfakes.",
+          "clause_ref": "Section 4 (Your Responsibilities)"
+        },
+        "coupon-deals": {
+          "verdict": "prohibited",
+          "short_rule": "Discount domains & unauthorized incentives banned",
+          "detail": "Section 5 prohibits discount/cybersquatting domains (such as Elementor-Discount.com), Section 4 bans unauthorized incentives, and PPC rules ban deal/pricing brand keywords.",
+          "clause_ref": "Sections 4 & 5"
+        },
+        "cashback-incentive": {
+          "verdict": "prohibited",
+          "short_rule": "Unauthorized incentives banned",
+          "detail": "Section 4 prohibits unauthorized incentives, and Section 7 deducts discounts, coupons, and promotional credits from commissionable transaction value.",
+          "clause_ref": "Sections 4 & 7"
+        },
+        "content-review": {
+          "verdict": "permitted",
+          "short_rule": "Permitted with Privacy Policy, disclosure & AI labels",
+          "detail": "Permitted on editorial sites using approved Affiliate Asset Folder materials, a visible Privacy Policy, explicit FTC disclosure, and clear labels on any AI-generated promo content.",
+          "clause_ref": "Section 4 (Marketing Standards & FTC)"
+        }
+      }
+    },
+    {
+      "slug": "activecampaign",
+      "name": "ActiveCampaign",
+      "category": "Email & marketing",
+      "network": "PartnerStack",
+      "commission": "20-30% recurring for up to 12 months",
+      "cookie": "90 days",
+      "program_page": "https://bestaffiliateprograms.cc/programs/activecampaign",
+      "checker_anchor": "https://bestaffiliateprograms.cc/tools/channel-policy-checker#policy-activecampaign",
+      "official_sources": [
+        {
+          "label": "ActiveCampaign Affiliate Partner Program Terms",
+          "url": "https://www.activecampaign.com/legal/affiliate-partner-terms"
+        }
+      ],
+      "reviewed": "2026-12-30",
+      "watch_out": "Section 3(c) conditions ongoing commissions on referring at least 2 new customers within the prior 12 months (with at least 1 in the last 6 months).",
+      "channels": {
+        "ppc-nonbrand": {
+          "verdict": "prohibited",
+          "short_rule": "Paid advertising & paid search prohibited",
+          "detail": "Section 6(a)(xiv) explicitly prohibits using paid advertising, search, or social pages for promoting affiliate links.",
+          "clause_ref": "Section 6(a)(xiv)"
+        },
+        "ppc-brand": {
+          "verdict": "prohibited",
+          "short_rule": "Brand keyword bidding strictly prohibited",
+          "detail": "Section 6(a)(xiv) prohibits using any search engine marketing platform to purchase or bid on ActiveCampaign marks, branding, variations, or misspellings.",
+          "clause_ref": "Section 6(a)(xiv)"
+        },
+        "paid-social": {
+          "verdict": "prohibited",
+          "short_rule": "Paid social pages & paid ads prohibited",
+          "detail": "Section 6(a)(xiv) prohibits using paid advertising, search, or social pages for promoting affiliate links.",
+          "clause_ref": "Section 6(a)(xiv)"
+        },
+        "newsletter": {
+          "verdict": "conditional",
+          "short_rule": "Email allowed, but bulk-email blasts banned",
+          "detail": "The preamble explicitly includes e-mail communications as an Affiliate Site, but Section 6(a)(xiii) prohibits spam or sending bulk-emails containing affiliate links.",
+          "clause_ref": "Preamble & Section 6(a)(xiii)"
+        },
+        "social-no-site": {
+          "verdict": "permitted",
+          "short_rule": "Organic social platforms explicitly permitted",
+          "detail": "The preamble explicitly defines an Affiliate Site to include social media platforms and software applications (organic only; no paid social link ads and no posting inside ActiveCampaign's own forums or social pages).",
+          "clause_ref": "Preamble & Section 6(a)(viii)"
+        },
+        "coupon-deals": {
+          "verdict": "prohibited",
+          "short_rule": "Coupons & discounts banned without consent",
+          "detail": "Section 6(a)(ix) prohibits offering any discounts, coupons, free trials, or promotional offers not expressly approved by ActiveCampaign in writing.",
+          "clause_ref": "Section 6(a)(ix)"
+        },
+        "cashback-incentive": {
+          "verdict": "prohibited",
+          "short_rule": "Rebates & kickbacks strictly prohibited",
+          "detail": "Section 6(a)(ix) prohibits offering rebates, kickbacks, or unapproved promotional offers for ActiveCampaign services.",
+          "clause_ref": "Section 6(a)(ix)"
+        },
+        "content-review": {
+          "verdict": "permitted",
+          "short_rule": "Permitted; no ActiveCampaign in domain name",
+          "detail": "Websites and content reviews are permitted provided your domain does not include \"ActiveCampaign\" (or both \"Active\" and \"Campaign\") and your site does not mimic ActiveCampaign's look and feel.",
+          "clause_ref": "Preamble & Section 6(a)(vii, x)"
+        }
+      }
+    },
+    {
+      "slug": "se-ranking",
+      "name": "SE Ranking",
+      "category": "SEO & marketing",
+      "network": "In-house",
+      "commission": "30% recurring",
+      "cookie": "120 days",
+      "program_page": "https://bestaffiliateprograms.cc/programs/se-ranking",
+      "checker_anchor": "https://bestaffiliateprograms.cc/tools/channel-policy-checker#policy-se-ranking",
+      "official_sources": [
+        {
+          "label": "SE Ranking Affiliate Program Terms",
+          "url": "https://seranking.com/legal/affiliate.html"
+        }
+      ],
+      "reviewed": "2026-12-30",
+      "watch_out": "Uncollected commissions can be forfeited after 12 months if W-9 / W-8BEN tax forms are not submitted (Section 8.2).",
+      "channels": {
+        "ppc-nonbrand": {
+          "verdict": "prohibited",
+          "short_rule": "All paid search placement prohibited",
+          "detail": "Section 11 prohibits using any paid search placement purchased by bidding on keywords, search terms, or identifiers, and prohibits ad networks without prior consent.",
+          "clause_ref": "Section 11 (Qualifying standards)"
+        },
+        "ppc-brand": {
+          "verdict": "prohibited",
+          "short_rule": "Brand keywords in PPC & Google Ads banned",
+          "detail": "Sections 6 and 11 forbid using SE Ranking's brand name in any PPC/Google Ads activity, including phrases like \"SE Ranking reviews\" or \"SE Ranking discounts\".",
+          "clause_ref": "Sections 6 & 11"
+        },
+        "paid-social": {
+          "verdict": "prohibited",
+          "short_rule": "Ad networks require prior written consent",
+          "detail": "Section 11 prohibits using any advertising networks to promote SE Ranking products without prior consent from SE Ranking.",
+          "clause_ref": "Section 11 (Qualifying standards)"
+        },
+        "newsletter": {
+          "verdict": "conditional",
+          "short_rule": "Opt-in only; any spam complaint ends account",
+          "detail": "Section 11 prohibits unsolicited communications, junk email, or spam, and allows termination if unsolicited messages generate complaints about SE Ranking.",
+          "clause_ref": "Section 11 (Qualifying standards)"
+        },
+        "social-no-site": {
+          "verdict": "conditional",
+          "short_rule": "Other channels OK; no brand marks in handles",
+          "detail": "Section 2 allows promoting links on your site or through other channels, provided no SE Ranking trademarks appear in social media accounts or community names (Section 11).",
+          "clause_ref": "Sections 2 & 11"
+        },
+        "coupon-deals": {
+          "verdict": "prohibited",
+          "short_rule": "Coupon & aggregation sites barred from joining",
+          "detail": "Section 11 explicitly states coupon distribution and coupon aggregation sites are not allowed to register; non-coupon affiliates may only share codes generated through SE Ranking.",
+          "clause_ref": "Sections 8.1 & 11"
+        },
+        "cashback-incentive": {
+          "verdict": "prohibited",
+          "short_rule": "Non-approved signup incentives prohibited",
+          "detail": "Section 11 prohibits offering non-approved incentives to encourage purchases or signups.",
+          "clause_ref": "Section 11 (Qualifying standards)"
+        },
+        "content-review": {
+          "verdict": "permitted",
+          "short_rule": "Permitted (30% recurring for non-coupon sites)",
+          "detail": "Non-coupon content and SEO review websites earn 30% recurring commissions on 120-day last-click attribution; no SE Ranking trademarks in domain names.",
+          "clause_ref": "Sections 5, 8.1 & 11"
+        }
+      }
+    },
+    {
+      "slug": "snov-io",
+      "name": "Snov.io",
+      "category": "Sales & outreach",
+      "network": "FirstPromoter",
+      "commission": "40% lifetime recurring (plus 20% on LinkedIn slots)",
+      "cookie": "Not publicly posted (set per-advertiser inside the network)",
+      "program_page": "https://bestaffiliateprograms.cc/programs/snov-io",
+      "checker_anchor": "https://bestaffiliateprograms.cc/tools/channel-policy-checker#policy-snov-io",
+      "official_sources": [
+        {
+          "label": "Snov.io Affiliate Terms and Conditions",
+          "url": "https://snov.io/affiliate-terms"
+        }
+      ],
+      "reviewed": "2026-12-30",
+      "watch_out": "PPC campaigns MUST use Snov.io's exact Google Ads tracking template ({lpurl}?utm_source=google&utm_medium=cpc-affiliate&utm_campaign={campaignid}&utm_term={keyword}) and brand negative keywords or commissions can be withheld (Section 6).",
+      "channels": {
+        "ppc-nonbrand": {
+          "verdict": "conditional",
+          "short_rule": "Mandatory UTM template + brand negative keywords",
+          "detail": "Sections 5 and 6 permit non-brand PPC only if you add Snov.io/Snov/Snovio as negative keywords AND set the exact Campaign URL tracking template: {lpurl}?utm_source=google&utm_medium=cpc-affiliate&utm_campaign={campaignid}&utm_term={keyword}.",
+          "clause_ref": "Sections 5 & 6 (PPC policy)"
+        },
+        "ppc-brand": {
+          "verdict": "prohibited",
+          "short_rule": "No brand PPC without written permission",
+          "detail": "Section 6 prohibits bidding on Snov.io, Snov, or Snovio brand names in any PPC ad without prior written permission and requires adding them as negative keywords.",
+          "clause_ref": "Section 6 (PPC policy)"
+        },
+        "paid-social": {
+          "verdict": "permitted",
+          "short_rule": "Online & offline ads explicitly permitted",
+          "detail": "Section 5 explicitly allows advertising Snov.io in online and offline ads, magazines, and newspapers, subject to accurate claims, FTC disclosure, and no brand bidding.",
+          "clause_ref": "Section 5 (Affiliate links)"
+        },
+        "newsletter": {
+          "verdict": "permitted",
+          "short_rule": "Email messages explicitly permitted (no spam)",
+          "detail": "Section 5 explicitly allows placing graphic and text links in email messages, while Section 4 prohibits mass-email spam and misleading claims.",
+          "clause_ref": "Sections 4 & 5"
+        },
+        "social-no-site": {
+          "verdict": "permitted",
+          "short_rule": "Social media posts explicitly permitted",
+          "detail": "Section 5 explicitly permits placing graphic and text affiliate links in social media posts with required FTC endorsement disclosure.",
+          "clause_ref": "Sections 4 & 5"
+        },
+        "coupon-deals": {
+          "verdict": "unstated",
+          "short_rule": "Not stated in public terms",
+          "detail": "Snov.io's published affiliate terms do not explicitly address coupon or deal aggregator sites; confirm with the team in your FirstPromoter application before running coupon traffic.",
+          "clause_ref": "Sections 4-6"
+        },
+        "cashback-incentive": {
+          "verdict": "unstated",
+          "short_rule": "Not stated in public terms",
+          "detail": "Snov.io's published affiliate terms do not explicitly address cashback or buyer rebates; ask the team before offering incentives.",
+          "clause_ref": "Sections 4-6"
+        },
+        "content-review": {
+          "verdict": "permitted",
+          "short_rule": "Permitted on websites with FTC disclosure",
+          "detail": "Section 5 explicitly permits graphic and text links on websites (using Snov.io assets or compliant custom content) with FTC endorsement disclosure.",
+          "clause_ref": "Sections 4 & 5"
+        }
+      }
+    },
+    {
+      "slug": "systeme-io",
+      "name": "Systeme.io",
+      "category": "Funnels & email",
+      "network": "In-house",
+      "commission": "60% lifetime recurring",
+      "cookie": "Lifetime (permanent referral tag)",
+      "program_page": "https://bestaffiliateprograms.cc/programs/systeme-io",
+      "checker_anchor": "https://bestaffiliateprograms.cc/tools/channel-policy-checker#policy-systeme-io",
+      "official_sources": [
+        {
+          "label": "Systeme.io Affiliate Program Agreement",
+          "url": "https://systeme.io/affiliate-agreement"
+        }
+      ],
+      "reviewed": "2026-12-30",
+      "watch_out": "Leads must sign up for a free account to lock in lifetime email attribution; if a lead later checks out through another affiliate's link on a payment page, that affiliate gets that purchase.",
+      "channels": {
+        "ppc-nonbrand": {
+          "verdict": "unstated",
+          "short_rule": "Not stated; no misleading trademark use",
+          "detail": "The agreement does not specifically restrict non-brand PPC, but bars misleading trademark use, deceptive marketing, or implying Systeme.io endorsement.",
+          "clause_ref": "Brand promotion & Legal stipulations"
+        },
+        "ppc-brand": {
+          "verdict": "unstated",
+          "short_rule": "Not stated; misleading brand use prohibited",
+          "detail": "No explicit keyword-bidding clause is published, though trademark use must not mislead or imply endorsement, and Systeme.io can demand immediate discontinuation.",
+          "clause_ref": "Brand promotion"
+        },
+        "paid-social": {
+          "verdict": "unstated",
+          "short_rule": "Not stated; unaltered brand assets only",
+          "detail": "Paid social is not specifically addressed; any promotion must use unaltered official trademark resources and comply with applicable advertising laws.",
+          "clause_ref": "Brand promotion & Legal stipulations"
+        },
+        "newsletter": {
+          "verdict": "permitted",
+          "short_rule": "Email explicitly permitted (anti-spam required)",
+          "detail": "The agreement explicitly covers placing your link in email and other communications, subject to laws governing unsolicited emails.",
+          "clause_ref": "Age Limit & Legal stipulations"
+        },
+        "social-no-site": {
+          "verdict": "permitted",
+          "short_rule": "Open to other channels; no website minimum",
+          "detail": "Definitions and enrollment explicitly cover placing your link on your site, email, or other channels/communications, with open enrollment at 18+.",
+          "clause_ref": "Definitions & Age Limit"
+        },
+        "coupon-deals": {
+          "verdict": "unstated",
+          "short_rule": "Not stated in public terms",
+          "detail": "The published affiliate agreement does not specifically address coupon or deal sites; confirm before building a coupon-only property.",
+          "clause_ref": "Legal stipulations"
+        },
+        "cashback-incentive": {
+          "verdict": "unstated",
+          "short_rule": "Not stated; self/family referrals barred",
+          "detail": "Cashback is not explicitly addressed, while purchases by you, your employees, spouse, or family members are excluded and misuse can void commissions.",
+          "clause_ref": "Customer Transactions (Point 2)"
+        },
+        "content-review": {
+          "verdict": "permitted",
+          "short_rule": "Permitted; lifetime attribution on free signup",
+          "detail": "Reviews, articles, and product descriptions are explicitly covered; you remain responsible for copyright/trademark compliance and accurate representation.",
+          "clause_ref": "Brand promotion"
+        }
+      }
+    },
+    {
+      "slug": "sellfy",
+      "name": "Sellfy",
+      "category": "Ecommerce & creator",
+      "network": "PartnerStack",
+      "commission": "25% lifetime recurring, tiered up to 40% (30% at 6-15, 35% at 16-40, 40% at 41+ referred sales/month)",
+      "cookie": "90 days (via PartnerStack; not on Sellfy's own page)",
+      "program_page": "https://bestaffiliateprograms.cc/programs/sellfy",
+      "checker_anchor": "https://bestaffiliateprograms.cc/tools/channel-policy-checker#policy-sellfy",
+      "official_sources": [
+        {
+          "label": "Sellfy Affiliate Program Terms",
+          "url": "https://sellfy.com/affiliates/terms/"
+        }
+      ],
+      "reviewed": "2026-12-30",
+      "watch_out": "Breaking any promotion rule lets Sellfy cancel unpaid commissions earned through that violation and remove your account (Section 7).",
+      "channels": {
+        "ppc-nonbrand": {
+          "verdict": "permitted",
+          "short_rule": "Non-brand PPC permitted; no brand terms",
+          "detail": "Section 6 prohibits paid search ads only on \"Sellfy\", misspellings, and coupon/discount phrases, leaving generic non-brand search campaigns open.",
+          "clause_ref": "Section 6 (What's not allowed)"
+        },
+        "ppc-brand": {
+          "verdict": "prohibited",
+          "short_rule": "Brand, misspelling & coupon bidding banned",
+          "detail": "Section 6 strictly prohibits Google Ads / paid search on \"Sellfy\", \"selfy\", \"selffy\", \"sellfly\", \"sellify\", \"sell fy\", \"Sellfy coupons\", or \"Sellfy discounts\".",
+          "clause_ref": "Section 6 (What's not allowed)"
+        },
+        "paid-social": {
+          "verdict": "permitted",
+          "short_rule": "Permitted with disclosure & no impersonation",
+          "detail": "Paid social is not restricted so long as ads accurately describe Sellfy, include clear affiliate disclosure, and avoid official-looking handles or pages.",
+          "clause_ref": "Sections 5 & 6"
+        },
+        "newsletter": {
+          "verdict": "permitted",
+          "short_rule": "Opt-in email permitted (CAN-SPAM & GDPR)",
+          "detail": "Section 5 permits email promotion that follows CAN-SPAM and GDPR and avoids spam or unsolicited bulk messages.",
+          "clause_ref": "Section 5 (How you may promote Sellfy)"
+        },
+        "social-no-site": {
+          "verdict": "permitted",
+          "short_rule": "Creators & YouTube explicitly welcomed",
+          "detail": "Open to bloggers, creators, marketers, and businesses; Section 5 explicitly covers disclosing affiliate links next to the link or in the video (no \"Sellfy\" in social handles).",
+          "clause_ref": "Sections 2, 5 & 6"
+        },
+        "coupon-deals": {
+          "verdict": "prohibited",
+          "short_rule": "Coupon & deal sites banned without consent",
+          "detail": "Section 6 prohibits traffic from coupon sites or deal sites without Sellfy's written consent.",
+          "clause_ref": "Section 6 (What's not allowed)"
+        },
+        "cashback-incentive": {
+          "verdict": "prohibited",
+          "short_rule": "Cashback, rewards & signup bonuses banned",
+          "detail": "Section 6 prohibits cashback or reward sites, and prohibits paying or rewarding people to sign up without written consent.",
+          "clause_ref": "Section 6 (What's not allowed)"
+        },
+        "content-review": {
+          "verdict": "permitted",
+          "short_rule": "Permitted with FTC/ASA disclosure next to link",
+          "detail": "Bloggers and reviewers are explicitly welcomed with clear FTC/UK ASA disclosure next to the link and no \"Sellfy\" in domains.",
+          "clause_ref": "Sections 5 & 6"
+        }
+      }
+    },
+    {
+      "slug": "teachable",
+      "name": "Teachable",
+      "category": "Online courses",
+      "network": "PartnerStack",
+      "commission": "30% recurring for the first year of each referred subscription",
+      "cookie": "30 days",
+      "program_page": "https://bestaffiliateprograms.cc/programs/teachable",
+      "checker_anchor": "https://bestaffiliateprograms.cc/tools/channel-policy-checker#policy-teachable",
+      "official_sources": [
+        {
+          "label": "Teachable Affiliate Program Terms of Service",
+          "url": "https://www.teachable.com/legal/affiliate-terms-of-service"
+        }
+      ],
+      "reviewed": "2026-12-30",
+      "watch_out": "Section 3.3 permanently ends recurring commissions if you go 12 consecutive months without generating at least one new Qualified Referral.",
+      "channels": {
+        "ppc-nonbrand": {
+          "verdict": "conditional",
+          "short_rule": "Own landing page + negative keywords required",
+          "detail": "Section 6.4 explicitly permits paid search ads ONLY if traffic goes to your own website/page first (no direct linking), excludes Teachable trademarks from copy/display URL, adds Teachable negative keywords, and shares campaign reports on request.",
+          "clause_ref": "Section 6.4 (Paid advertising)"
+        },
+        "ppc-brand": {
+          "verdict": "prohibited",
+          "short_rule": "Brand, pricing & coupon keywords banned",
+          "detail": "Section 6.4(i) permanently prohibits bidding on \"Teachable\", product names, misspellings, translations, or combinations like \"Teachable pricing\" or \"Teachable coupon\", even with consent.",
+          "clause_ref": "Section 6.4(i)"
+        },
+        "paid-social": {
+          "verdict": "conditional",
+          "short_rule": "Display, social & video ads to own page only",
+          "detail": "Section 6.4 explicitly allows display, social, video, native, push, and marketplace ads ONLY when sending traffic to your own website/page first (no direct linking, no Teachable marks in ad copy).",
+          "clause_ref": "Section 6.4 (Paid advertising)"
+        },
+        "newsletter": {
+          "verdict": "conditional",
+          "short_rule": "Allowed with physical address & unsubscribe",
+          "detail": "Section 6.7 permits marketing emails only if CAN-SPAM compliant, including a physical mailing address, working unsubscribe link, and clear sender identity (you, not Teachable).",
+          "clause_ref": "Section 6.7 (Prohibited practices)"
+        },
+        "social-no-site": {
+          "verdict": "conditional",
+          "short_rule": "Organic social OK with inline disclosure",
+          "detail": "Section 6.2 requires affiliate disclosure close to each link/recommendation (not just a disclosures page) and no Teachable marks in handles; paid ads still require your own landing page.",
+          "clause_ref": "Sections 6.2 & 6.4"
+        },
+        "coupon-deals": {
+          "verdict": "prohibited",
+          "short_rule": "Coupon, deal & extension sites/apps banned",
+          "detail": "Section 6.5 prohibits publishing or sharing any Teachable code on coupon, deal, or browser-extension websites or apps; unauthorized codes earn $0.",
+          "clause_ref": "Section 6.5 (Coupons and promotional codes)"
+        },
+        "cashback-incentive": {
+          "verdict": "prohibited",
+          "short_rule": "Cashback, loyalty & rewards sites banned",
+          "detail": "Section 6.5 strictly prohibits cashback, loyalty, and rewards websites or apps; Section 6.7 bans paid-to-click and purchased traffic without consent.",
+          "clause_ref": "Sections 6.5 & 6.7"
+        },
+        "content-review": {
+          "verdict": "permitted",
+          "short_rule": "Permitted; inline disclosure & never call it free",
+          "detail": "Editorial reviews and comparisons are permitted with close-to-link FTC disclosure; you may not advertise Teachable as a free product or use domain forwarding.",
+          "clause_ref": "Sections 6.2 & 6.7"
+        }
+      }
+    },
+    {
+      "slug": "marblism",
+      "name": "Marblism",
+      "category": "AI SaaS",
+      "network": "Dub",
+      "commission": "30% recurring for the customer's lifetime",
+      "cookie": "Not publicly posted",
+      "program_page": "https://bestaffiliateprograms.cc/programs/marblism",
+      "checker_anchor": "https://bestaffiliateprograms.cc/tools/channel-policy-checker#policy-marblism",
+      "official_sources": [
+        {
+          "label": "Marblism Partner Program Terms of Use",
+          "url": "https://www.marblism.com/partner-terms"
+        }
+      ],
+      "reviewed": "2026-12-30",
+      "watch_out": "Partners caught using a domain containing \"Marblism\" or impersonating the brand are deactivated immediately and forfeit commissions including ones already paid (Section 7).",
+      "channels": {
+        "ppc-nonbrand": {
+          "verdict": "prohibited",
+          "short_rule": "Written approval required before ANY paid ads",
+          "detail": "Section 8 states that if you want to run paid ads, you must obtain written approval first; unauthorized ads can trigger immediate suspension and commission forfeiture.",
+          "clause_ref": "Section 8 (Paid Advertising Restrictions)"
+        },
+        "ppc-brand": {
+          "verdict": "prohibited",
+          "short_rule": "Brand & active campaign keywords banned",
+          "detail": "Section 8 prohibits bidding on the Marblism brand name, trademarks, variations, or campaign keywords Marblism actively targets.",
+          "clause_ref": "Section 8 (Paid Advertising Restrictions)"
+        },
+        "paid-social": {
+          "verdict": "prohibited",
+          "short_rule": "Written approval required; no direct linking",
+          "detail": "Section 8 requires written approval before running any paid ads and bans direct-linking partner links in paid ads without written approval.",
+          "clause_ref": "Section 8 (Paid Advertising Restrictions)"
+        },
+        "newsletter": {
+          "verdict": "conditional",
+          "short_rule": "Opt-in only with anti-spam & FTC disclosure",
+          "detail": "Sections 2 and 7 require compliance with anti-spam regulations and clear disclosure that partner links are used.",
+          "clause_ref": "Sections 2 & 7"
+        },
+        "social-no-site": {
+          "verdict": "permitted",
+          "short_rule": "Creator & social content permitted (no brand handles)",
+          "detail": "Original creator and social content is permitted with transparent link disclosure; social handles and app names cannot contain \"Marblism\" or impersonate official accounts.",
+          "clause_ref": "Sections 6 & 7"
+        },
+        "coupon-deals": {
+          "verdict": "prohibited",
+          "short_rule": "Coupon extensions & unauthorized tools banned",
+          "detail": "Section 6 prohibits embedding partner links in coupon extensions or unauthorized tools; official referral discounts (10% to 25%) apply automatically through your Dub partner link.",
+          "clause_ref": "Sections 4 & 6"
+        },
+        "cashback-incentive": {
+          "verdict": "unstated",
+          "short_rule": "Not stated; unauthorized tools/manipulation banned",
+          "detail": "Cashback is not named directly, though Section 5 and 6 allow withholding commissions for manipulation or unauthorized tools; ask Marblism before offering buyer rebates.",
+          "clause_ref": "Sections 5 & 6"
+        },
+        "content-review": {
+          "verdict": "permitted",
+          "short_rule": "Educational reviews OK; no brand SEO traps",
+          "detail": "Original educational content is welcomed, but Section 7 prohibits pages built to rank for brand keywords, SEO traps intercepting brand searches, or domains containing \"Marblism\".",
+          "clause_ref": "Section 7 (Brand & Promotion Guidelines)"
+        }
+      }
+    },
+    {
+      "slug": "originality-ai",
+      "name": "Originality.ai",
+      "category": "AI & SEO SaaS",
+      "network": "Rewardful",
+      "commission": "25% recurring for 12 months",
+      "cookie": "90 days",
+      "program_page": "https://bestaffiliateprograms.cc/programs/originality-ai",
+      "checker_anchor": "https://bestaffiliateprograms.cc/tools/channel-policy-checker#policy-originality-ai",
+      "official_sources": [
+        {
+          "label": "Originality.ai Affiliate Program Agreement",
+          "url": "https://originality.ai/affiliate-program-agreement-terms-of-service"
+        }
+      ],
+      "reviewed": "2026-12-30",
+      "watch_out": "Spamming triggers immediate termination with forfeiture of all pending balances (Section 8.1); toolbars, shopping wallets, and deceptive pop-ups are banned (Section 8.4).",
+      "channels": {
+        "ppc-nonbrand": {
+          "verdict": "permitted",
+          "short_rule": "Non-brand PPC permitted",
+          "detail": "Section 8.2 restricts PPC only when bidding on originality.ai brand keywords without routing through your own website first; non-brand PPC is permitted.",
+          "clause_ref": "Section 8.2 (Promotion Restrictions)"
+        },
+        "ppc-brand": {
+          "verdict": "conditional",
+          "short_rule": "Must route to your own website first (no direct link)",
+          "detail": "Unusual clause: Section 8.2 treats brand-keyword PPC as a trademark violation causing a ban if you do not direct traffic to your own website prior to redirecting to Originality.ai.",
+          "clause_ref": "Section 8.2 (Promotion Restrictions)"
+        },
+        "paid-social": {
+          "verdict": "conditional",
+          "short_rule": "Allowed; no pop-unders, interstitials or masking",
+          "detail": "Sections 8.1 and 8.4 allow transparent advertising so long as you never conceal your identity/domain or use interstitials, deceptive pop-ups/unders, or toolbar software.",
+          "clause_ref": "Sections 8.1 & 8.4"
+        },
+        "newsletter": {
+          "verdict": "permitted",
+          "short_rule": "Opt-in customer/subscriber mailings explicitly OK",
+          "detail": "Section 8.1 explicitly allows email mailings if recipients are already customers or subscribers of your services or website and have an opt-out option.",
+          "clause_ref": "Section 8.1 (Promotion Restrictions)"
+        },
+        "social-no-site": {
+          "verdict": "conditional",
+          "short_rule": "Independent identity; commercial-friendly groups only",
+          "detail": "Section 8.1 requires clearly representing yourself as independent and allows posting in groups/communities only where commercial messages are specifically welcomed.",
+          "clause_ref": "Section 8.1 (Promotion Restrictions)"
+        },
+        "coupon-deals": {
+          "verdict": "prohibited",
+          "short_rule": "Shopping apps, wallets & toolbars prohibited",
+          "detail": "Section 8.4 strictly prohibits shopping assistance applications, shopping wallets, toolbar installations/add-ons, and parasitic marketing.",
+          "clause_ref": "Section 8.4 (Promotion Restrictions)"
+        },
+        "cashback-incentive": {
+          "verdict": "prohibited",
+          "short_rule": "Shopping wallets & toolbar add-ons prohibited",
+          "detail": "Section 8.4 prohibits shopping wallets, shopping assistance apps, and toolbar add-ons between click and checkout.",
+          "clause_ref": "Section 8.4 (Promotion Restrictions)"
+        },
+        "content-review": {
+          "verdict": "permitted",
+          "short_rule": "Explicitly free to promote on your own websites",
+          "detail": "Section 8.1 states you are free to promote on your own websites provided you clearly represent yourself as independent from Originality.ai.",
+          "clause_ref": "Section 8.1 (Promotion Restrictions)"
+        }
+      }
+    },
+    {
+      "slug": "livechat",
+      "name": "LiveChat",
+      "category": "B2B SaaS",
+      "network": "In-house",
+      "commission": "Up to 22% recurring for as long as the customer stays subscribed (20% at the starting tier)",
+      "cookie": "120 days",
+      "program_page": "https://bestaffiliateprograms.cc/programs/livechat",
+      "checker_anchor": "https://bestaffiliateprograms.cc/tools/channel-policy-checker#policy-livechat",
+      "official_sources": [
+        {
+          "label": "Text.com (LiveChat) Partner Program Terms",
+          "url": "https://www.text.com/legal/partner-program-terms/"
+        }
+      ],
+      "reviewed": "2026-12-30",
+      "watch_out": "Referral fees are calculated net of discounts, rebates, coupons, and promotional credits; Text.com can require repayment or offset improperly earned fees.",
+      "channels": {
+        "ppc-nonbrand": {
+          "verdict": "permitted",
+          "short_rule": "Search & Google Ads explicitly permitted",
+          "detail": "Partner Responsibilities explicitly allow registering with search, referral, or advertising services (such as Google AdWords), subject to compliant placements and no IP infringement.",
+          "clause_ref": "Partner Responsibilities"
+        },
+        "ppc-brand": {
+          "verdict": "prohibited",
+          "short_rule": "IP-infringing search keywords prohibited",
+          "detail": "Partner Responsibilities prohibit purchasing or registering search keywords or AdWords that infringe intellectual property rights or breach Text's brand usage guidelines.",
+          "clause_ref": "Partner Responsibilities"
+        },
+        "paid-social": {
+          "verdict": "permitted",
+          "short_rule": "Advertising services permitted (no ad overlays)",
+          "detail": "Advertising services are explicitly permitted provided placements comply with brand guidelines and never use adware or browser extensions that overlay third-party websites.",
+          "clause_ref": "Partner Responsibilities"
+        },
+        "newsletter": {
+          "verdict": "unstated",
+          "short_rule": "Not stated in public terms",
+          "detail": "The Text.com Partner Program Terms do not contain a dedicated newsletter clause; standard lawful marketing and brand usage guidelines apply.",
+          "clause_ref": "Partner Responsibilities"
+        },
+        "social-no-site": {
+          "verdict": "conditional",
+          "short_rule": "Compliant placements OK; follow brand guidelines",
+          "detail": "You may post any number of referral links across compliant placements so long as you follow Text's brand usage guidelines and avoid confusingly similar names.",
+          "clause_ref": "Partner Responsibilities"
+        },
+        "coupon-deals": {
+          "verdict": "conditional",
+          "short_rule": "No coupon extensions; discounts cut net fee",
+          "detail": "Browser extensions or scripts that inject/overlay ads or offers on third-party sites are prohibited, and any coupon or discount is deducted from commissionable net revenue.",
+          "clause_ref": "Partner Responsibilities & Referral Fees"
+        },
+        "cashback-incentive": {
+          "verdict": "unstated",
+          "short_rule": "Not stated; rebates deducted from net fee",
+          "detail": "Cashback portals are not explicitly banned or approved, though rebates and promotional credits are deducted from net revenue and overlay extensions are prohibited.",
+          "clause_ref": "Partner Responsibilities & Referral Fees"
+        },
+        "content-review": {
+          "verdict": "permitted",
+          "short_rule": "Permitted; any number of links on compliant sites",
+          "detail": "Affiliates may post any number of Referral Links on compliant websites provided domains are not identical or confusingly similar to Text/LiveChat brands.",
+          "clause_ref": "Partner Responsibilities"
+        }
+      }
+    }
+  ]
+}
