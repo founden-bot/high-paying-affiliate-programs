@@ -12,7 +12,7 @@ Every row is date-stamped (`lastVerified`) and traces to each brand's published 
 
 ## 2027 Realistic 12-Month Payout per 1,000 Clicks (119 Verified Programs)
 
-Compare realistic 12-month payouts per 1,000 outbound clicks across **119 source-verified affiliate programs** (90 recurring/hybrid, 29 one-time CPA) modeling 2% click-to-paid conversion, 8% refund haircut, and 6% monthly churn:
+Compare realistic 12-month payouts per 1,000 outbound clicks across **119 source-verified affiliate programs** (95 recurring/hybrid, 29 one-time CPA) modeling 2% click-to-paid conversion, 8% refund haircut, and 6% monthly churn:
 
 - Interactive tool: **[Affiliate Earnings Estimator](https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator)**
 - Benchmark table: [tables/2027-payout-per-1000-clicks.md](tables/2027-payout-per-1000-clicks.md) | CSV: [tables/2027-payout-per-1000-clicks.csv](tables/2027-payout-per-1000-clicks.csv)

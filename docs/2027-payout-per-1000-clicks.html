@@ -1,362 +1,114 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>2027 Realistic 12-Month Affiliate Payout per 1,000 Clicks | BestAffiliatePrograms.cc</title>
-  <meta name="description" content="Compare realistic 12-month affiliate payouts per 1,000 clicks across 119 verified programs for newsletter operators, YouTubers, niche publishers, and indie SaaS reviewers." />
-  <style>
-    body { margin: 0; font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #F6F7F9; color: #0F172A; line-height: 1.55; }
-    .wrap { max-width: 960px; margin: 0 auto; padding: 32px 20px 64px; }
-    .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 24px; }
-    .brand a { color: #0F172A; text-decoration: none; font-weight: 800; font-size: 18px; }
-    .hero { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 16px; padding: 28px; margin-bottom: 24px; }
-    .kicker { font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: #0E3320; }
-    h1 { margin: 8px 0 10px; font-size: 32px; line-height: 1.15; }
-    .lede { color: #475569; margin: 0 0 18px; font-size: 16px; }
-    .hero-cta { display: inline-block; background: #CDFD02; color: #0E3320; font-weight: 800; text-decoration: none; padding: 12px 20px; border-radius: 10px; }
-    .meta { margin-top: 14px; font-size: 13px; color: #64748B; }
-    .card { background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 14px; padding: 20px; margin-bottom: 18px; overflow-x: auto; }
-    .card-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
-    .card h2 { margin: 0; font-size: 20px; }
-    .cta { font-size: 13px; font-weight: 700; color: #0E3320; background: #CDFD02; padding: 6px 12px; border-radius: 8px; text-decoration: none; }
-    table { width: 100%; border-collapse: collapse; font-size: 14px; }
-    th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid #EEF2F6; }
-    th { font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; color: #64748B; }
-    td a { color: #0F172A; font-weight: 700; text-decoration: none; }
-    td a:hover { text-decoration: underline; }
-    .num { text-align: right; white-space: nowrap; }
-    .strong { font-weight: 800; color: #0E3320; }
-    .callout { margin: 12px 0 0; font-size: 13px; background: #0E3320; color: #FFFFFF; padding: 10px 14px; border-radius: 10px; }
-    .foot { margin-top: 28px; font-size: 13px; color: #64748B; }
-  </style>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>2027 Affiliate Payout per 1,000 Clicks Benchmark (124 Verified Programs) | BestAffiliatePrograms.cc</title>
+<meta name="description" content="Compare 124 verified active affiliate programs (95 recurring or hybrid, 29 one-time CPA) by realistic 12-month payout per 1,000 outbound clicks." />
+<link rel="canonical" href="https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator" />
+<style>
+  :root { --lime:#CDFD02; --forest:#0E3320; --ink:#0F172A; --muted:#475569; --surface:#F6F7F9; --border:#E2E8F0; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; color:var(--ink); background:#fff; line-height:1.5; }
+  .wrap { max-width:1120px; margin:0 auto; padding:28px 20px 64px; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:15px; color:var(--ink); text-decoration:none; margin-bottom:24px; }
+  .mark { width:28px; height:28px; border-radius:7px; background:var(--lime); color:var(--forest); display:inline-flex; align-items:center; justify-content:center; font-weight:900; font-size:16px; }
+  h1 { font-size:clamp(26px,4vw,38px); line-height:1.15; margin:0 0 12px; letter-spacing:-0.02em; }
+  .lead { color:var(--muted); max-width:760px; margin:0 0 20px; font-size:16px; }
+  .cta-bar { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:24px; }
+  .btn-primary { background:var(--lime); color:var(--forest); font-weight:700; text-decoration:none; padding:10px 18px; border-radius:999px; font-size:14px; border:1px solid #b6e300; }
+  .btn-secondary { background:var(--surface); color:var(--ink); font-weight:600; text-decoration:none; padding:10px 16px; border-radius:999px; font-size:14px; border:1px solid var(--border); }
+  .stats { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:20px; }
+  .stat { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:12px 16px; min-width:150px; }
+  .stat strong { display:block; font-size:20px; color:var(--ink); }
+  .stat span { font-size:12px; color:var(--muted); }
+  .controls { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:16px; }
+  input, select { padding:9px 12px; border:1px solid var(--border); border-radius:10px; font-size:14px; background:#fff; color:var(--ink); }
+  input { min-width:220px; flex:1; max-width:340px; }
+  .table-wrap { overflow-x:auto; border:1px solid var(--border); border-radius:14px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th { text-align:left; background:var(--surface); padding:11px 12px; border-bottom:1px solid var(--border); font-weight:600; white-space:nowrap; }
+  td { padding:10px 12px; border-bottom:1px solid var(--border); vertical-align:middle; }
+  tr:last-child td { border-bottom:none; }
+  .num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .pill { display:inline-block; padding:2px 8px; border-radius:999px; font-size:12px; font-weight:600; background:var(--surface); border:1px solid var(--border); }
+  .pill-rec { background:#ECFDF5; color:#065F46; border-color:#A7F3D0; }
+  a.prog { color:var(--ink); font-weight:600; text-decoration:none; }
+  a.prog:hover { text-decoration:underline; }
+  .disc { margin-top:16px; font-size:13px; color:var(--muted); }
+</style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="brand">
-      <svg width="36" height="36" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="15" fill="#CDFD02"/><line x1="21" y1="43" x2="43" y2="21" stroke="#0E3320" stroke-width="8" stroke-linecap="round"/><circle cx="23" cy="23" r="6.5" fill="#0E3320"/><circle cx="41" cy="41" r="6.5" fill="#0E3320"/></svg>
-      <a href="https://bestaffiliateprograms.cc/?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">BestAffiliatePrograms.cc</a>
-    </div>
-    <div class="hero">
-      <div class="kicker">Q1 2027 Creator &amp; Publisher Benchmark</div>
-      <h1>Realistic 12-Month Affiliate Payout per 1,000 Clicks</h1>
-      <p class="lede">Built for newsletter operators, YouTubers, niche publishers, and indie SaaS reviewers planning 2027 monetization. Models 119 verified active programs (90 recurring/hybrid, 29 one-time CPA) at 2% click-to-paid conversion, 8% refund haircut (18.4 net buyers per 1,000 clicks), and 6% monthly subscription churn.</p>
-      <a class="hero-cta" href="https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Open Interactive Affiliate Earnings Estimator &rarr;</a>
-      <div class="meta">Raw data: <a href="https://github.com/founden-bot/high-paying-affiliate-programs/blob/main/tables/2027-payout-per-1000-clicks.csv">CSV (119 programs)</a> | <a href="https://github.com/founden-bot/high-paying-affiliate-programs/blob/main/tables/2027-payout-per-1000-clicks.md">Markdown table</a> | Updated 2027-01-01</div>
-    </div>
-    
-    <section class="card">
-      <div class="card-head">
-        <h2>Newsletter & Creator</h2>
-        <a class="cta" href="https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?niche=email-creator&utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Model your clicks &rarr;</a>
-      </div>
-      <table>
-        <thead><tr><th>Rank</th><th>Program</th><th>Commission</th><th>Model</th><th>Cookie</th><th class="num">Month 1 / 1k</th><th class="num">12-Month / 1k</th></tr></thead>
-        <tbody>
-        <tr>
-          <td><strong>#1</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/teachable?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Teachable</a></td>
-          <td>30% (12 mo)</td>
-          <td>recurring</td>
-          <td>30d</td>
-          <td class="num">$657</td>
-          <td class="num strong">$5,738</td>
-        </tr>
-        <tr>
-          <td><strong>#2</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/systeme-io?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Systeme.io</a></td>
-          <td>60% lifetime</td>
-          <td>recurring</td>
-          <td>Lifetime</td>
-          <td class="num">$519</td>
-          <td class="num strong">$4,532</td>
-        </tr>
-        <tr>
-          <td><strong>#3</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/beehiiv?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">beehiiv</a></td>
-          <td>50% (12 mo)</td>
-          <td>recurring</td>
-          <td>60d</td>
-          <td class="num">$451</td>
-          <td class="num strong">$3,938</td>
-        </tr></tbody>
-      </table>
-      <p class="callout">Break-even check: <strong>Teachable</strong> ($5,738/1k over 12 mo) overtakes <strong>Elementor</strong> ($489/1k upfront) in Month 1.</p>
-    </section>
-
-    <section class="card">
-      <div class="card-head">
-        <h2>AI & Video Tools</h2>
-        <a class="cta" href="https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?niche=ai-tools&utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Model your clicks &rarr;</a>
-      </div>
-      <table>
-        <thead><tr><th>Rank</th><th>Program</th><th>Commission</th><th>Model</th><th>Cookie</th><th class="num">Month 1 / 1k</th><th class="num">12-Month / 1k</th></tr></thead>
-        <tbody>
-        <tr>
-          <td><strong>#1</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/outrank?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Outrank</a></td>
-          <td>30% lifetime</td>
-          <td>recurring</td>
-          <td>60d</td>
-          <td class="num">$546</td>
-          <td class="num strong">$4,773</td>
-        </tr>
-        <tr>
-          <td><strong>#2</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/chatbase?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Chatbase</a></td>
-          <td>30% (12 mo)</td>
-          <td>recurring</td>
-          <td>Not posted</td>
-          <td class="num">$221</td>
-          <td class="num strong">$1,929</td>
-        </tr>
-        <tr>
-          <td><strong>#3</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/marblism?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Marblism</a></td>
-          <td>30% lifetime</td>
-          <td>recurring</td>
-          <td>Not posted</td>
-          <td class="num">$215</td>
-          <td class="num strong">$1,880</td>
-        </tr></tbody>
-      </table>
-      
-    </section>
-
-    <section class="card">
-      <div class="card-head">
-        <h2>B2B SaaS</h2>
-        <a class="cta" href="https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?niche=recurring-b2b-saas&utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Model your clicks &rarr;</a>
-      </div>
-      <table>
-        <thead><tr><th>Rank</th><th>Program</th><th>Commission</th><th>Model</th><th>Cookie</th><th class="num">Month 1 / 1k</th><th class="num">12-Month / 1k</th></tr></thead>
-        <tbody>
-        <tr>
-          <td><strong>#1</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/convert-com?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Convert</a></td>
-          <td>20% (12 mo)</td>
-          <td>recurring</td>
-          <td>90d</td>
-          <td class="num">$1,100</td>
-          <td class="num strong">$9,611</td>
-        </tr>
-        <tr>
-          <td><strong>#2</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/remote-com?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Remote.com</a></td>
-          <td>10%-15% (12 mo)</td>
-          <td>recurring</td>
-          <td>90d</td>
-          <td class="num">$550</td>
-          <td class="num strong">$4,805</td>
-        </tr>
-        <tr>
-          <td><strong>#3</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/landerlab?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">LanderLab</a></td>
-          <td>30% lifetime</td>
-          <td>recurring</td>
-          <td>30d</td>
-          <td class="num">$491</td>
-          <td class="num strong">$4,291</td>
-        </tr></tbody>
-      </table>
-      <p class="callout">Break-even check: <strong>Convert</strong> ($9,611/1k over 12 mo) overtakes <strong>1Password</strong> ($184/1k upfront) in Month 1.</p>
-    </section>
-
-    <section class="card">
-      <div class="card-head">
-        <h2>Web Hosting & WP</h2>
-        <a class="cta" href="https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?niche=web-hosting-cpa&utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Model your clicks &rarr;</a>
-      </div>
-      <table>
-        <thead><tr><th>Rank</th><th>Program</th><th>Commission</th><th>Model</th><th>Cookie</th><th class="num">Month 1 / 1k</th><th class="num">12-Month / 1k</th></tr></thead>
-        <tbody>
-        <tr>
-          <td><strong>#1</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/kinsta?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Kinsta</a></td>
-          <td>$50-$500 + 10%</td>
-          <td>hybrid</td>
-          <td>60d</td>
-          <td class="num">$1,969</td>
-          <td class="num strong">$2,965</td>
-        </tr>
-        <tr>
-          <td><strong>#2</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/pressable?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Pressable</a></td>
-          <td>First payment + up to $300</td>
-          <td>bounty</td>
-          <td>180d</td>
-          <td class="num">$2,760</td>
-          <td class="num strong">$2,760</td>
-        </tr>
-        <tr>
-          <td><strong>#3</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/greengeeks?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">GreenGeeks</a></td>
-          <td>$50 to $100 per sale by month</td>
-          <td>bounty</td>
-          <td>Not posted</td>
-          <td class="num">$1,840</td>
-          <td class="num strong">$1,840</td>
-        </tr></tbody>
-      </table>
-      <p class="callout">Break-even check: <strong>Kinsta</strong> ($2,965/1k over 12 mo) overtakes <strong>Pressable</strong> ($2,760/1k upfront) in Month 10.</p>
-    </section>
-
-    <section class="card">
-      <div class="card-head">
-        <h2>SEO & Content</h2>
-        <a class="cta" href="https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?niche=seo-content&utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Model your clicks &rarr;</a>
-      </div>
-      <table>
-        <thead><tr><th>Rank</th><th>Program</th><th>Commission</th><th>Model</th><th>Cookie</th><th class="num">Month 1 / 1k</th><th class="num">12-Month / 1k</th></tr></thead>
-        <tbody>
-        <tr>
-          <td><strong>#1</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/alli-ai?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Alli AI</a></td>
-          <td>30% recurring</td>
-          <td>recurring</td>
-          <td>90d</td>
-          <td class="num">$1,650</td>
-          <td class="num strong">$14,416</td>
-        </tr>
-        <tr>
-          <td><strong>#2</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/brand24?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Brand24</a></td>
-          <td>20% lifetime</td>
-          <td>recurring</td>
-          <td>90d</td>
-          <td class="num">$548</td>
-          <td class="num strong">$4,789</td>
-        </tr>
-        <tr>
-          <td><strong>#3</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/babylovegrowth?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">BabyLoveGrowth</a></td>
-          <td>25%-35% (12 mo)</td>
-          <td>recurring</td>
-          <td>60d</td>
-          <td class="num">$455</td>
-          <td class="num strong">$3,978</td>
-        </tr></tbody>
-      </table>
-      <p class="callout">Break-even check: <strong>Alli AI</strong> ($14,416/1k over 12 mo) overtakes <strong>RankIQ</strong> ($1,840/1k upfront) in Month 2.</p>
-    </section>
-
-    <section class="card">
-      <div class="card-head">
-        <h2>Finance & Business</h2>
-        <a class="cta" href="https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?niche=finance-b2b&utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Model your clicks &rarr;</a>
-      </div>
-      <table>
-        <thead><tr><th>Rank</th><th>Program</th><th>Commission</th><th>Model</th><th>Cookie</th><th class="num">Month 1 / 1k</th><th class="num">12-Month / 1k</th></tr></thead>
-        <tbody>
-        <tr>
-          <td><strong>#1</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/deel?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Deel</a></td>
-          <td>$1,000 per sale + $500 if qualified</td>
-          <td>bounty</td>
-          <td>90d</td>
-          <td class="num">$18,400</td>
-          <td class="num strong">$18,400</td>
-        </tr>
-        <tr>
-          <td><strong>#2</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/rippling?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Rippling</a></td>
-          <td>$1,000 per sale + $600 if qualified</td>
-          <td>bounty</td>
-          <td>90d</td>
-          <td class="num">$18,400</td>
-          <td class="num strong">$18,400</td>
-        </tr>
-        <tr>
-          <td><strong>#3</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/baremetrics?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Baremetrics</a></td>
-          <td>20% lifetime</td>
-          <td>recurring</td>
-          <td>60d</td>
-          <td class="num">$475</td>
-          <td class="num strong">$4,147</td>
-        </tr></tbody>
-      </table>
-      
-    </section>
-
-    <section class="card">
-      <div class="card-head">
-        <h2>Health & Telehealth</h2>
-        <a class="cta" href="https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?niche=health-wellness&utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Model your clicks &rarr;</a>
-      </div>
-      <table>
-        <thead><tr><th>Rank</th><th>Program</th><th>Commission</th><th>Model</th><th>Cookie</th><th class="num">Month 1 / 1k</th><th class="num">12-Month / 1k</th></tr></thead>
-        <tbody>
-        <tr>
-          <td><strong>#1</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/healthrx?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">HealthRX</a></td>
-          <td>$100 first + 10% (mo 2-7)</td>
-          <td>hybrid</td>
-          <td>Not posted</td>
-          <td class="num">$1,840</td>
-          <td class="num strong">$3,181</td>
-        </tr>
-        <tr>
-          <td><strong>#2</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/brightside?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Brightside Health</a></td>
-          <td>$80 per online sale</td>
-          <td>bounty</td>
-          <td>30d</td>
-          <td class="num">$1,472</td>
-          <td class="num strong">$1,472</td>
-        </tr>
-        <tr>
-          <td><strong>#3</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/smartguard-rx?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">SmartGuard Rx</a></td>
-          <td>30% per sale</td>
-          <td>bounty</td>
-          <td>30d</td>
-          <td class="num">$828</td>
-          <td class="num strong">$828</td>
-        </tr></tbody>
-      </table>
-      <p class="callout">Break-even check: <strong>HealthRX</strong> ($3,181/1k over 12 mo) overtakes <strong>Brightside Health</strong> ($1,472/1k upfront) in Month 1.</p>
-    </section>
-
-    <section class="card">
-      <div class="card-head">
-        <h2>Affiliate Software</h2>
-        <a class="cta" href="https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?niche=affiliate-software&utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Model your clicks &rarr;</a>
-      </div>
-      <table>
-        <thead><tr><th>Rank</th><th>Program</th><th>Commission</th><th>Model</th><th>Cookie</th><th class="num">Month 1 / 1k</th><th class="num">12-Month / 1k</th></tr></thead>
-        <tbody>
-        <tr>
-          <td><strong>#1</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/affiliate-software/partnero-pricing?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Partnero</a></td>
-          <td>50% first, then 30% (24 mo)</td>
-          <td>hybrid</td>
-          <td>60d</td>
-          <td class="num">$911</td>
-          <td class="num strong">$5,138</td>
-        </tr>
-        <tr>
-          <td><strong>#2</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/affiliate-software/reditus-pricing?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">Reditus</a></td>
-          <td>30% recurring</td>
-          <td>recurring</td>
-          <td>Not posted</td>
-          <td class="num">$546</td>
-          <td class="num strong">$4,773</td>
-        </tr>
-        <tr>
-          <td><strong>#3</strong></td>
-          <td><a href="https://bestaffiliateprograms.cc/programs/firstpromoter?utm_source=github_pages&utm_medium=benchmark&utm_campaign=jan2027_estimator">FirstPromoter</a></td>
-          <td>25%-35% (12 mo)</td>
-          <td>recurring</td>
-          <td>120d</td>
-          <td class="num">$455</td>
-          <td class="num strong">$3,978</td>
-        </tr></tbody>
-      </table>
-      
-    </section>
-    <p class="foot">Disclosure: BestAffiliatePrograms.cc publishes source-verified affiliate terms. Some links on BestAffiliatePrograms.cc are partner links and may earn a commission if you click one. Order amounts use published entry-tier pricing as illustrative baselines, not guaranteed payouts.</p>
+<div class="wrap">
+  <a class="brand" href="https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator"><span class="mark">%</span>BestAffiliatePrograms.cc</a>
+  <h1>2027 Affiliate Payout per 1,000 Clicks Benchmark</h1>
+  <p class="lead">Realistic 12-month payout per 1,000 outbound clicks across <strong>124 verified active affiliate programs</strong> (95 recurring or hybrid, 29 one-time CPA), modeled at 2% conversion, 8% refund allowance, and 6% monthly subscriber churn (18.4 net paid customers per 1,000 clicks).</p>
+  <div class="cta-bar">
+    <a class="btn-primary" href="https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator">Open Interactive Earnings Estimator</a>
+    <a class="btn-secondary" href="https://github.com/founden-bot/high-paying-affiliate-programs/blob/main/tables/2027-payout-per-1000-clicks.csv">Download 124-Program CSV</a>
+    <a class="btn-secondary" href="https://huggingface.co/datasets/bestaffiliateprograms/affiliate-programs">Hugging Face Dataset</a>
   </div>
+  <div class="stats">
+    <div class="stat"><strong>124</strong><span>Verified active programs</span></div>
+    <div class="stat"><strong>95</strong><span>Recurring or hybrid</span></div>
+    <div class="stat"><strong>29</strong><span>One-time CPA</span></div>
+    <div class="stat"><strong>2% / 6% / 8%</strong><span>Conv / monthly churn / refunds</span></div>
+  </div>
+  <div class="controls">
+    <input id="q" type="search" placeholder="Filter by program or niche..." aria-label="Filter programs" />
+    <select id="niche" aria-label="Filter by niche"><option value="">All niches</option></select>
+    <select id="kind" aria-label="Filter by payout model">
+      <option value="">All models</option>
+      <option value="recurring">Recurring &amp; hybrid only</option>
+      <option value="bounty">One-time CPA only</option>
+    </select>
+  </div>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>#</th><th>Program</th><th>Niche</th><th>Model</th><th>Commission</th><th>Entry Plan</th><th>Cookie</th><th class="num">Month 1 / 1k</th><th class="num">12-Month / 1k</th><th class="num">12m EPC</th></tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+  <p class="disc">Some of the links on BestAffiliatePrograms.cc are from our partners. We might earn a commission if you click one.</p>
+</div>
+<script>
+const DATA = [{"name": "Rippling", "niche": "Finance & Business", "kind": "bounty", "commission": "$1,000 per sale + $600 if qualified", "plan": "$250/mo", "cookie": "90d", "m1": 18400.0, "y1": 18400.0, "epc": 18.4, "url": "https://bestaffiliateprograms.cc/programs/rippling"}, {"name": "Deel", "niche": "Finance & Business", "kind": "bounty", "commission": "$1,000 per sale + $500 if qualified", "plan": "$300/mo", "cookie": "90d", "m1": 18400.0, "y1": 18400.0, "epc": 18.4, "url": "https://bestaffiliateprograms.cc/programs/deel"}, {"name": "Alli AI", "niche": "SEO & Content", "kind": "recurring", "commission": "30% recurring", "plan": "$299/mo", "cookie": "90d", "m1": 1650.0, "y1": 14416.0, "epc": 14.42, "url": "https://bestaffiliateprograms.cc/programs/alli-ai"}, {"name": "Convert", "niche": "B2B SaaS", "kind": "recurring", "commission": "20% (12 mo)", "plan": "$299/mo", "cookie": "90d", "m1": 1100.0, "y1": 9611.0, "epc": 9.61, "url": "https://bestaffiliateprograms.cc/programs/convert-com"}, {"name": "Teachable", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "30% (12 mo)", "plan": "$119/mo", "cookie": "30d", "m1": 657.0, "y1": 5738.0, "epc": 5.74, "url": "https://bestaffiliateprograms.cc/programs/teachable"}, {"name": "Partnero", "niche": "Affiliate Software", "kind": "hybrid", "commission": "50% first, then 30% (24 mo)", "plan": "$99/mo", "cookie": "60d", "m1": 911.0, "y1": 5138.0, "epc": 5.14, "url": "https://bestaffiliateprograms.cc/affiliate-software/partnero-pricing"}, {"name": "Remote.com", "niche": "B2B SaaS", "kind": "recurring", "commission": "10%-15% (12 mo)", "plan": "$299/mo", "cookie": "90d", "m1": 550.0, "y1": 4805.0, "epc": 4.8, "url": "https://bestaffiliateprograms.cc/programs/remote-com"}, {"name": "Brand24", "niche": "SEO & Content", "kind": "recurring", "commission": "20% lifetime", "plan": "$149/mo", "cookie": "90d", "m1": 548.0, "y1": 4789.0, "epc": 4.79, "url": "https://bestaffiliateprograms.cc/programs/brand24"}, {"name": "Reditus", "niche": "Affiliate Software", "kind": "recurring", "commission": "30% recurring", "plan": "$99/mo", "cookie": "Not posted", "m1": 546.0, "y1": 4773.0, "epc": 4.77, "url": "https://bestaffiliateprograms.cc/affiliate-software/reditus-pricing"}, {"name": "Outrank", "niche": "AI & Video Tools", "kind": "recurring", "commission": "30% lifetime", "plan": "$99/mo", "cookie": "60d", "m1": 546.0, "y1": 4773.0, "epc": 4.77, "url": "https://bestaffiliateprograms.cc/programs/outrank"}, {"name": "Systeme.io", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "60% lifetime", "plan": "$47/mo", "cookie": "Lifetime", "m1": 519.0, "y1": 4532.0, "epc": 4.53, "url": "https://bestaffiliateprograms.cc/programs/systeme-io"}, {"name": "LanderLab", "niche": "B2B SaaS", "kind": "recurring", "commission": "30% lifetime", "plan": "$89/mo", "cookie": "30d", "m1": 491.0, "y1": 4291.0, "epc": 4.29, "url": "https://bestaffiliateprograms.cc/programs/landerlab"}, {"name": "Baremetrics", "niche": "Finance & Business", "kind": "recurring", "commission": "20% lifetime", "plan": "$129/mo", "cookie": "60d", "m1": 475.0, "y1": 4147.0, "epc": 4.15, "url": "https://bestaffiliateprograms.cc/programs/baremetrics"}, {"name": "FirstPromoter", "niche": "Affiliate Software", "kind": "recurring", "commission": "25%-35% (12 mo)", "plan": "$99/mo", "cookie": "120d", "m1": 455.0, "y1": 3978.0, "epc": 3.98, "url": "https://bestaffiliateprograms.cc/programs/firstpromoter"}, {"name": "Rewardful", "niche": "Affiliate Software", "kind": "recurring", "commission": "25% (12 mo)", "plan": "$99/mo", "cookie": "60d", "m1": 455.0, "y1": 3978.0, "epc": 3.98, "url": "https://bestaffiliateprograms.cc/programs/rewardful"}, {"name": "BabyLoveGrowth", "niche": "SEO & Content", "kind": "recurring", "commission": "25%-35% (12 mo)", "plan": "$99/mo", "cookie": "60d", "m1": 455.0, "y1": 3978.0, "epc": 3.98, "url": "https://bestaffiliateprograms.cc/programs/babylovegrowth"}, {"name": "beehiiv", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "50% (12 mo)", "plan": "$49/mo", "cookie": "60d", "m1": 451.0, "y1": 3938.0, "epc": 3.94, "url": "https://bestaffiliateprograms.cc/programs/beehiiv"}, {"name": "HeyReach", "niche": "B2B SaaS", "kind": "recurring", "commission": "30% lifetime", "plan": "$79/mo", "cookie": "45d", "m1": 436.0, "y1": 3809.0, "epc": 3.81, "url": "https://bestaffiliateprograms.cc/programs/heyreach"}, {"name": "FreshBooks", "niche": "Finance & Business", "kind": "bounty", "commission": "Up to $200 per sale", "plan": "$38/mo", "cookie": "Not posted", "m1": 3680.0, "y1": 3680.0, "epc": 3.68, "url": "https://bestaffiliateprograms.cc/programs/freshbooks"}, {"name": "Leavo", "niche": "B2B SaaS", "kind": "recurring", "commission": "35% lifetime", "plan": "$60/mo", "cookie": "90d", "m1": 386.0, "y1": 3375.0, "epc": 3.38, "url": "https://bestaffiliateprograms.cc/programs/leavo"}, {"name": "Hyros", "niche": "B2B SaaS", "kind": "recurring", "commission": "10% (12 mo), up to 40%", "plan": "$199/mo", "cookie": "Not posted", "m1": 366.0, "y1": 3198.0, "epc": 3.2, "url": "https://bestaffiliateprograms.cc/programs/hyros"}, {"name": "Cloud Campaign", "niche": "B2B SaaS", "kind": "recurring", "commission": "20%-25% (12 mo)", "plan": "$99/mo", "cookie": "Not posted", "m1": 364.0, "y1": 3182.0, "epc": 3.18, "url": "https://bestaffiliateprograms.cc/programs/cloud-campaign"}, {"name": "HealthRX", "niche": "Health & Telehealth", "kind": "hybrid", "commission": "$100 first + 10% (mo 2-7)", "plan": "$150/mo", "cookie": "Not posted", "m1": 1840.0, "y1": 3181.0, "epc": 3.18, "url": "https://bestaffiliateprograms.cc/programs/healthrx"}, {"name": "Joiin", "niche": "Finance & Business", "kind": "recurring", "commission": "40% (12 mo)", "plan": "$49/mo", "cookie": "90d", "m1": 361.0, "y1": 3150.0, "epc": 3.15, "url": "https://bestaffiliateprograms.cc/programs/joiin"}, {"name": "Snov.io", "niche": "B2B SaaS", "kind": "recurring", "commission": "40% lifetime", "plan": "$49/mo", "cookie": "Not posted", "m1": 361.0, "y1": 3150.0, "epc": 3.15, "url": "https://bestaffiliateprograms.cc/programs/snov-io"}, {"name": "SocialPost.ai", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "40% (12 mo)", "plan": "$49/mo", "cookie": "90d", "m1": 361.0, "y1": 3150.0, "epc": 3.15, "url": "https://bestaffiliateprograms.cc/programs/socialpost-ai"}, {"name": "SE Ranking", "niche": "SEO & Content", "kind": "recurring", "commission": "30% lifetime", "plan": "$65/mo", "cookie": "120d", "m1": 359.0, "y1": 3134.0, "epc": 3.13, "url": "https://bestaffiliateprograms.cc/programs/se-ranking"}, {"name": "Kit", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "50% (12 mo)", "plan": "$39/mo", "cookie": "90d", "m1": 359.0, "y1": 3134.0, "epc": 3.13, "url": "https://bestaffiliateprograms.cc/programs/convertkit"}, {"name": "SendOwl", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "50% (12 mo)", "plan": "$39/mo", "cookie": "90d", "m1": 359.0, "y1": 3134.0, "epc": 3.13, "url": "https://bestaffiliateprograms.cc/programs/sendowl"}, {"name": "CloseBot", "niche": "AI & Video Tools", "kind": "recurring", "commission": "20% lifetime", "plan": "$97/mo", "cookie": "30d", "m1": 357.0, "y1": 3118.0, "epc": 3.12, "url": "https://bestaffiliateprograms.cc/programs/closebot"}, {"name": "Kinsta", "niche": "Web Hosting & WP", "kind": "hybrid", "commission": "$50-$500 + 10%", "plan": "$70/mo", "cookie": "60d", "m1": 1969.0, "y1": 2965.0, "epc": 2.96, "url": "https://bestaffiliateprograms.cc/programs/kinsta"}, {"name": "Tapfiliate", "niche": "Affiliate Software", "kind": "recurring", "commission": "20% (12 mo)", "plan": "$89/mo", "cookie": "45d", "m1": 328.0, "y1": 2861.0, "epc": 2.86, "url": "https://bestaffiliateprograms.cc/programs/tapfiliate"}, {"name": "Pressable", "niche": "Web Hosting & WP", "kind": "bounty", "commission": "First payment + up to $300", "plan": "$45/mo", "cookie": "180d", "m1": 2760.0, "y1": 2760.0, "epc": 2.76, "url": "https://bestaffiliateprograms.cc/programs/pressable"}, {"name": "Patriot Software", "niche": "Finance & Business", "kind": "bounty", "commission": "$150 CPA", "plan": "$37/mo", "cookie": "Not posted", "m1": 2760.0, "y1": 2760.0, "epc": 2.76, "url": "https://bestaffiliateprograms.cc/programs/patriot-software"}, {"name": "Tailor Brands", "niche": "Finance & Business", "kind": "bounty", "commission": "$50-$250 / LLC", "plan": "$49/mo", "cookie": "30d", "m1": 2760.0, "y1": 2760.0, "epc": 2.76, "url": "https://bestaffiliateprograms.cc/programs/tailor-brands"}, {"name": "LeadDyno", "niche": "Affiliate Software", "kind": "recurring", "commission": "20% to 30% (12 mo)", "plan": "$79/mo", "cookie": "Not posted", "m1": 291.0, "y1": 2539.0, "epc": 2.54, "url": "https://bestaffiliateprograms.cc/programs/leaddyno"}, {"name": "ActiveCampaign", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "20% to 30% (12 mo)", "plan": "$79/mo", "cookie": "90d", "m1": 291.0, "y1": 2539.0, "epc": 2.54, "url": "https://bestaffiliateprograms.cc/programs/activecampaign"}, {"name": "Sellfy", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "25% lifetime", "plan": "$59/mo", "cookie": "90d", "m1": 271.0, "y1": 2371.0, "epc": 2.37, "url": "https://bestaffiliateprograms.cc/programs/sellfy"}, {"name": "Demio", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "25% (36 mo)", "plan": "$59/mo", "cookie": "60d", "m1": 271.0, "y1": 2371.0, "epc": 2.37, "url": "https://bestaffiliateprograms.cc/programs/demio"}, {"name": "HeySummit", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "30% lifetime", "plan": "$49/mo", "cookie": "Not posted", "m1": 270.0, "y1": 2363.0, "epc": 2.36, "url": "https://bestaffiliateprograms.cc/programs/heysummit"}, {"name": "Dub", "niche": "B2B SaaS", "kind": "recurring", "commission": "30% (12 mo)", "plan": "$49/mo", "cookie": "Not posted", "m1": 270.0, "y1": 2363.0, "epc": 2.36, "url": "https://bestaffiliateprograms.cc/programs/dub"}, {"name": "involve.me", "niche": "B2B SaaS", "kind": "recurring", "commission": "30% lifetime", "plan": "$49/mo", "cookie": "60d", "m1": 270.0, "y1": 2363.0, "epc": 2.36, "url": "https://bestaffiliateprograms.cc/programs/involve-me"}, {"name": "Frase", "niche": "SEO & Content", "kind": "recurring", "commission": "30% (12 mo)", "plan": "$45/mo", "cookie": "60d", "m1": 248.0, "y1": 2170.0, "epc": 2.17, "url": "https://bestaffiliateprograms.cc/programs/frase-io"}, {"name": "Sidechair", "niche": "Finance & Business", "kind": "recurring", "commission": "30% lifetime", "plan": "$44/mo", "cookie": "90d", "m1": 243.0, "y1": 2121.0, "epc": 2.12, "url": "https://bestaffiliateprograms.cc/programs/sidechair"}, {"name": "Mangools", "niche": "SEO & Content", "kind": "recurring", "commission": "25% to 35% lifetime", "plan": "$49/mo", "cookie": "30d", "m1": 225.0, "y1": 1969.0, "epc": 1.97, "url": "https://bestaffiliateprograms.cc/programs/mangools"}, {"name": "Chatbase", "niche": "AI & Video Tools", "kind": "recurring", "commission": "30% (12 mo)", "plan": "$40/mo", "cookie": "Not posted", "m1": 221.0, "y1": 1929.0, "epc": 1.93, "url": "https://bestaffiliateprograms.cc/programs/chatbase"}, {"name": "Post Affiliate Pro", "niche": "Affiliate Software", "kind": "recurring", "commission": "10% to 30% of net sales", "plan": "$129/mo", "cookie": "90d", "m1": 218.0, "y1": 1907.0, "epc": 1.91, "url": "https://bestaffiliateprograms.cc/programs/post-affiliate-pro"}, {"name": "Marblism", "niche": "AI & Video Tools", "kind": "recurring", "commission": "30% lifetime", "plan": "$39/mo", "cookie": "Not posted", "m1": 215.0, "y1": 1880.0, "epc": 1.88, "url": "https://bestaffiliateprograms.cc/programs/marblism"}, {"name": "ChatSEO", "niche": "SEO & Content", "kind": "recurring", "commission": "30% lifetime", "plan": "$39/mo", "cookie": "90d", "m1": 215.0, "y1": 1880.0, "epc": 1.88, "url": "https://bestaffiliateprograms.cc/programs/chatseo"}, {"name": "Refgrow", "niche": "Affiliate Software", "kind": "recurring", "commission": "40% lifetime", "plan": "$29/mo", "cookie": "30d", "m1": 213.0, "y1": 1864.0, "epc": 1.86, "url": "https://bestaffiliateprograms.cc/programs/refgrow"}, {"name": "Keyword Insights", "niche": "SEO & Content", "kind": "recurring", "commission": "20% recurring", "plan": "$58/mo", "cookie": "60d", "m1": 213.0, "y1": 1864.0, "epc": 1.86, "url": "https://bestaffiliateprograms.cc/programs/keyword-insights-affiliate"}, {"name": "GreenGeeks", "niche": "Web Hosting & WP", "kind": "bounty", "commission": "$50 to $100 per sale by month", "plan": "$15/mo", "cookie": "Not posted", "m1": 1840.0, "y1": 1840.0, "epc": 1.84, "url": "https://bestaffiliateprograms.cc/programs/greengeeks"}, {"name": "Inc Authority", "niche": "Finance & Business", "kind": "bounty", "commission": "$100 CPA", "plan": "$40/mo", "cookie": "30d", "m1": 1840.0, "y1": 1840.0, "epc": 1.84, "url": "https://bestaffiliateprograms.cc/programs/inc-authority"}, {"name": "RankIQ", "niche": "SEO & Content", "kind": "bounty", "commission": "$100-$225 CPA", "plan": "$49/mo", "cookie": "Not posted", "m1": 1840.0, "y1": 1840.0, "epc": 1.84, "url": "https://bestaffiliateprograms.cc/programs/rankiq"}, {"name": "NeuronWriter", "niche": "AI & Video Tools", "kind": "recurring", "commission": "30% lifetime", "plan": "$37/mo", "cookie": "60d", "m1": 204.0, "y1": 1784.0, "epc": 1.78, "url": "https://bestaffiliateprograms.cc/programs/neuronwriter"}, {"name": "Julius", "niche": "AI & Video Tools", "kind": "recurring", "commission": "50% (12 mo)", "plan": "$20/mo", "cookie": "Not posted", "m1": 184.0, "y1": 1607.0, "epc": 1.61, "url": "https://bestaffiliateprograms.cc/programs/julius-ai"}, {"name": "WebinarGeek", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "10%-20% lifetime", "plan": "$99/mo", "cookie": "30d", "m1": 182.0, "y1": 1591.0, "epc": 1.59, "url": "https://bestaffiliateprograms.cc/programs/webinargeek"}, {"name": "UpPromote", "niche": "B2B SaaS", "kind": "recurring", "commission": "20% lifetime", "plan": "$49/mo", "cookie": "Not posted", "m1": 180.0, "y1": 1575.0, "epc": 1.57, "url": "https://bestaffiliateprograms.cc/programs/uppromote"}, {"name": "PromoteKit", "niche": "Affiliate Software", "kind": "recurring", "commission": "25% (12 mo)", "plan": "$39/mo", "cookie": "Not posted", "m1": 179.0, "y1": 1567.0, "epc": 1.57, "url": "https://bestaffiliateprograms.cc/affiliate-software/promotekit-pricing"}, {"name": "Homebase", "niche": "Finance & Business", "kind": "bounty", "commission": "$40-$80 CPA", "plan": "$40/mo", "cookie": "30d", "m1": 1472.0, "y1": 1472.0, "epc": 1.47, "url": "https://bestaffiliateprograms.cc/programs/homebase"}, {"name": "Brightside Health", "niche": "Health & Telehealth", "kind": "bounty", "commission": "$80 per online sale", "plan": "$95/mo", "cookie": "30d", "m1": 1472.0, "y1": 1472.0, "epc": 1.47, "url": "https://bestaffiliateprograms.cc/programs/brightside"}, {"name": "AWeber", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "30%-50% life", "plan": "$30/mo", "cookie": "90d", "m1": 166.0, "y1": 1446.0, "epc": 1.45, "url": "https://bestaffiliateprograms.cc/programs/aweber"}, {"name": "Weav", "niche": "AI & Video Tools", "kind": "recurring", "commission": "30% (24 mo)", "plan": "$29/mo", "cookie": "Not posted", "m1": 160.0, "y1": 1398.0, "epc": 1.4, "url": "https://bestaffiliateprograms.cc/programs/weav"}, {"name": "ContentStudio", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "30% (12 mo)", "plan": "$29/mo", "cookie": "90d", "m1": 160.0, "y1": 1398.0, "epc": 1.4, "url": "https://bestaffiliateprograms.cc/programs/contentstudio"}, {"name": "Syllaby", "niche": "AI & Video Tools", "kind": "recurring", "commission": "30% lifetime", "plan": "$29/mo", "cookie": "60d", "m1": 160.0, "y1": 1398.0, "epc": 1.4, "url": "https://bestaffiliateprograms.cc/programs/syllaby"}, {"name": "PostOnce", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "30% lifetime", "plan": "$29/mo", "cookie": "90d", "m1": 160.0, "y1": 1398.0, "epc": 1.4, "url": "https://bestaffiliateprograms.cc/programs/postonce"}, {"name": "Ocoya", "niche": "AI & Video Tools", "kind": "recurring", "commission": "30% (12 mo)", "plan": "$29/mo", "cookie": "60d", "m1": 160.0, "y1": 1398.0, "epc": 1.4, "url": "https://bestaffiliateprograms.cc/programs/ocoya"}, {"name": "RivalBrief", "niche": "B2B SaaS", "kind": "recurring", "commission": "30% (12 mo)", "plan": "$29/mo", "cookie": "60d", "m1": 160.0, "y1": 1398.0, "epc": 1.4, "url": "https://bestaffiliateprograms.cc/programs/rivalbrief"}, {"name": "hosting.com", "niche": "Web Hosting & WP", "kind": "bounty", "commission": "50% first invoice, up to $400", "plan": "$150/mo", "cookie": "Not posted", "m1": 1380.0, "y1": 1380.0, "epc": 1.38, "url": "https://bestaffiliateprograms.cc/programs/a2-hosting"}, {"name": "WordPress.com", "niche": "Web Hosting & WP", "kind": "bounty", "commission": "Up to 100% on hosting, capped at $300", "plan": "$75/mo", "cookie": "30d", "m1": 1380.0, "y1": 1380.0, "epc": 1.38, "url": "https://bestaffiliateprograms.cc/programs/automattic"}, {"name": "DreamHost", "niche": "Web Hosting & WP", "kind": "bounty", "commission": "Web Hosting Growth, annual", "plan": "$20/mo", "cookie": "Not posted", "m1": 1288.0, "y1": 1288.0, "epc": 1.29, "url": "https://bestaffiliateprograms.cc/programs/dreamhost"}, {"name": "Vista Social", "niche": "B2B SaaS", "kind": "recurring", "commission": "20% (12 mo)", "plan": "$39/mo", "cookie": "60d", "m1": 144.0, "y1": 1254.0, "epc": 1.25, "url": "https://bestaffiliateprograms.cc/programs/vista-social"}, {"name": "Zebracat", "niche": "AI & Video Tools", "kind": "recurring", "commission": "20% lifetime", "plan": "$39/mo", "cookie": "60d", "m1": 144.0, "y1": 1254.0, "epc": 1.25, "url": "https://bestaffiliateprograms.cc/programs/zebracat"}, {"name": "Woodpecker", "niche": "B2B SaaS", "kind": "recurring", "commission": "20% lifetime", "plan": "$39/mo", "cookie": "Not posted", "m1": 144.0, "y1": 1254.0, "epc": 1.25, "url": "https://bestaffiliateprograms.cc/programs/woodpecker"}, {"name": "Divi (Elegant Themes)", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "50% recurring", "plan": "$15/mo", "cookie": "60d", "m1": 138.0, "y1": 1205.0, "epc": 1.21, "url": "https://bestaffiliateprograms.cc/programs/elegant-themes-divi"}, {"name": "Originality.ai", "niche": "AI & Video Tools", "kind": "recurring", "commission": "25% (12 mo)", "plan": "$30/mo", "cookie": "90d", "m1": 138.0, "y1": 1205.0, "epc": 1.21, "url": "https://bestaffiliateprograms.cc/programs/originality-ai"}, {"name": "Vizard", "niche": "AI & Video Tools", "kind": "recurring", "commission": "25% (12 mo)", "plan": "$30/mo", "cookie": "60d", "m1": 138.0, "y1": 1205.0, "epc": 1.21, "url": "https://bestaffiliateprograms.cc/programs/vizard-ai"}, {"name": "getimg.ai", "niche": "AI & Video Tools", "kind": "recurring", "commission": "25%-30% (12 mo)", "plan": "$29/mo", "cookie": "60d", "m1": 133.0, "y1": 1165.0, "epc": 1.17, "url": "https://bestaffiliateprograms.cc/programs/getimg-ai"}, {"name": "OpusClip (Opus Pro)", "niche": "AI & Video Tools", "kind": "recurring", "commission": "25% (12 mo)", "plan": "$29/mo", "cookie": "Not posted", "m1": 133.0, "y1": 1165.0, "epc": 1.17, "url": "https://bestaffiliateprograms.cc/programs/opusclip"}, {"name": "Keysearch", "niche": "SEO & Content", "kind": "recurring", "commission": "30% lifetime", "plan": "$24/mo", "cookie": "Not posted", "m1": 132.0, "y1": 1157.0, "epc": 1.16, "url": "https://bestaffiliateprograms.cc/programs/keysearch-affiliate"}, {"name": "Clear Formation", "niche": "Finance & Business", "kind": "bounty", "commission": "30% per order", "plan": "$200/mo", "cookie": "30d", "m1": 1104.0, "y1": 1104.0, "epc": 1.1, "url": "https://bestaffiliateprograms.cc/programs/clear-formation"}, {"name": "Hostinger", "niche": "Web Hosting & WP", "kind": "bounty", "commission": "40% base per sale", "plan": "$143.52/mo", "cookie": "30d", "m1": 1056.0, "y1": 1056.0, "epc": 1.06, "url": "https://bestaffiliateprograms.cc/programs/hostinger"}, {"name": "Speak AI", "niche": "AI & Video Tools", "kind": "recurring", "commission": "25% (12 mo)", "plan": "$25/mo", "cookie": "90d", "m1": 115.0, "y1": 1004.0, "epc": 1.0, "url": "https://bestaffiliateprograms.cc/programs/speak-ai"}, {"name": "LowFruits", "niche": "SEO & Content", "kind": "recurring", "commission": "20% recurring", "plan": "$29.9/mo", "cookie": "30d", "m1": 110.0, "y1": 961.0, "epc": 0.96, "url": "https://bestaffiliateprograms.cc/programs/lowfruits"}, {"name": "Nimbata", "niche": "B2B SaaS", "kind": "recurring", "commission": "15% lifetime", "plan": "$39/mo", "cookie": "60d", "m1": 108.0, "y1": 940.0, "epc": 0.94, "url": "https://bestaffiliateprograms.cc/programs/nimbata"}, {"name": "UptimeRobot", "niche": "B2B SaaS", "kind": "recurring", "commission": "20% lifetime", "plan": "$29/mo", "cookie": "30d", "m1": 107.0, "y1": 932.0, "epc": 0.93, "url": "https://bestaffiliateprograms.cc/programs/uptimerobot"}, {"name": "Tidio", "niche": "B2B SaaS", "kind": "recurring", "commission": "20% (24 mo)", "plan": "$29/mo", "cookie": "Not posted", "m1": 107.0, "y1": 932.0, "epc": 0.93, "url": "https://bestaffiliateprograms.cc/programs/tidio"}, {"name": "Audiorista", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "20% (12 mo)", "plan": "$29/mo", "cookie": "60d", "m1": 107.0, "y1": 932.0, "epc": 0.93, "url": "https://bestaffiliateprograms.cc/programs/audiorista"}, {"name": "Cloudways", "niche": "Web Hosting & WP", "kind": "bounty", "commission": "$50 CPA", "plan": "$28/mo", "cookie": "90d", "m1": 920.0, "y1": 920.0, "epc": 0.92, "url": "https://bestaffiliateprograms.cc/programs/cloudways"}, {"name": "InterServer", "niche": "Web Hosting & WP", "kind": "bounty", "commission": "80% of first 90 days, up to $300", "plan": "$20/mo", "cookie": "90d", "m1": 883.0, "y1": 883.0, "epc": 0.88, "url": "https://bestaffiliateprograms.cc/programs/interserver"}, {"name": "Fireflies.ai", "niche": "AI & Video Tools", "kind": "recurring", "commission": "30% (12 mo)", "plan": "$18/mo", "cookie": "90d", "m1": 99.0, "y1": 868.0, "epc": 0.87, "url": "https://bestaffiliateprograms.cc/programs/fireflies-ai"}, {"name": "Jenni AI", "niche": "AI & Video Tools", "kind": "recurring", "commission": "30% (6 mo)", "plan": "$30/mo", "cookie": "30d", "m1": 166.0, "y1": 856.0, "epc": 0.86, "url": "https://bestaffiliateprograms.cc/programs/jenni-ai"}, {"name": "SmartGuard Rx", "niche": "Health & Telehealth", "kind": "bounty", "commission": "30% per sale", "plan": "$150/mo", "cookie": "30d", "m1": 828.0, "y1": 828.0, "epc": 0.83, "url": "https://bestaffiliateprograms.cc/programs/smartguard-rx"}, {"name": "Mira", "niche": "AI & Video Tools", "kind": "recurring", "commission": "25% lifetime", "plan": "$20/mo", "cookie": "Not posted", "m1": 92.0, "y1": 804.0, "epc": 0.8, "url": "https://bestaffiliateprograms.cc/programs/mira"}, {"name": "LiveChat", "niche": "B2B SaaS", "kind": "recurring", "commission": "20% lifetime", "plan": "$25/mo", "cookie": "120d", "m1": 92.0, "y1": 804.0, "epc": 0.8, "url": "https://bestaffiliateprograms.cc/programs/livechat"}, {"name": "Pressidium", "niche": "Web Hosting & WP", "kind": "hybrid", "commission": "10% lifetime + $20", "plan": "$25/mo", "cookie": "60d", "m1": 414.0, "y1": 770.0, "epc": 0.77, "url": "https://bestaffiliateprograms.cc/programs/pressidium"}, {"name": "Captivate", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "25% lifetime", "plan": "$19/mo", "cookie": "Not posted", "m1": 87.0, "y1": 763.0, "epc": 0.76, "url": "https://bestaffiliateprograms.cc/programs/captivate-fm"}, {"name": "Castos", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "25% (12 mo)", "plan": "$19/mo", "cookie": "30d", "m1": 87.0, "y1": 763.0, "epc": 0.76, "url": "https://bestaffiliateprograms.cc/programs/castos"}, {"name": "Proton VPN", "niche": "B2B SaaS", "kind": "recurring", "commission": "40% recurring", "plan": "$10/mo", "cookie": "30d", "m1": 74.0, "y1": 643.0, "epc": 0.64, "url": "https://bestaffiliateprograms.cc/programs/proton-vpn"}, {"name": "Lasso", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "20% (12 mo)", "plan": "$19/mo", "cookie": "30d", "m1": 70.0, "y1": 611.0, "epc": 0.61, "url": "https://bestaffiliateprograms.cc/programs/lasso"}, {"name": "Warmup Inbox", "niche": "B2B SaaS", "kind": "recurring", "commission": "20% lifetime", "plan": "$19/mo", "cookie": "Not posted", "m1": 70.0, "y1": 611.0, "epc": 0.61, "url": "https://bestaffiliateprograms.cc/programs/warmup-inbox"}, {"name": "Creatify", "niche": "AI & Video Tools", "kind": "recurring", "commission": "25% (12 mo)", "plan": "$15/mo", "cookie": "30d", "m1": 69.0, "y1": 603.0, "epc": 0.6, "url": "https://bestaffiliateprograms.cc/programs/creatify"}, {"name": "HairMax", "niche": "Health & Telehealth", "kind": "bounty", "commission": "10% per sale", "plan": "$299/mo", "cookie": "30d", "m1": 550.0, "y1": 550.0, "epc": 0.55, "url": "https://bestaffiliateprograms.cc/programs/hairmax"}, {"name": "ShipStation", "niche": "Finance & Business", "kind": "bounty", "commission": "$28-$320 CPA", "plan": "$30/mo", "cookie": "30d", "m1": 515.0, "y1": 515.0, "epc": 0.52, "url": "https://bestaffiliateprograms.cc/programs/shipstation"}, {"name": "Elementor", "niche": "Newsletter & Creator", "kind": "bounty", "commission": "45% to 55% first purchase", "plan": "$59/mo", "cookie": "45d", "m1": 489.0, "y1": 489.0, "epc": 0.49, "url": "https://bestaffiliateprograms.cc/programs/elementor"}, {"name": "Aqua Voice", "niche": "AI & Video Tools", "kind": "recurring", "commission": "25% (12 mo)", "plan": "$12/mo", "cookie": "Not posted", "m1": 55.0, "y1": 482.0, "epc": 0.48, "url": "https://bestaffiliateprograms.cc/programs/aqua-voice"}, {"name": "GetMySocial", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "40% (12 mo)", "plan": "$7/mo", "cookie": "Not posted", "m1": 52.0, "y1": 450.0, "epc": 0.45, "url": "https://bestaffiliateprograms.cc/programs/getmysocial"}, {"name": "EmailOctopus", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "30% (12 mo)", "plan": "$9/mo", "cookie": "31d", "m1": 50.0, "y1": 434.0, "epc": 0.43, "url": "https://bestaffiliateprograms.cc/programs/emailoctopus"}, {"name": "Hostwinds", "niche": "Web Hosting & WP", "kind": "recurring", "commission": "10% recurring", "plan": "$25/mo", "cookie": "Not posted", "m1": 46.0, "y1": 402.0, "epc": 0.4, "url": "https://bestaffiliateprograms.cc/programs/hostwinds"}, {"name": "WebsitePolicies", "niche": "B2B SaaS", "kind": "recurring", "commission": "30% lifetime", "plan": "$8/mo", "cookie": "90d", "m1": 44.0, "y1": 386.0, "epc": 0.39, "url": "https://bestaffiliateprograms.cc/programs/websitepolicies"}, {"name": "Choice Home Warranty", "niche": "Finance & Business", "kind": "bounty", "commission": "$20 CPL", "plan": "$20/mo", "cookie": "Not posted", "m1": 368.0, "y1": 368.0, "epc": 0.37, "url": "https://bestaffiliateprograms.cc/programs/choice-home-warranty"}, {"name": "Higgsfield AI", "niche": "AI & Video Tools", "kind": "recurring", "commission": "10% (12 mo)", "plan": "$19/mo", "cookie": "Not posted", "m1": 35.0, "y1": 305.0, "epc": 0.3, "url": "https://bestaffiliateprograms.cc/programs/higgsfield"}, {"name": "eRank", "niche": "SEO & Content", "kind": "recurring", "commission": "30% (12 mo)", "plan": "$5.99/mo", "cookie": "60d", "m1": 33.0, "y1": 289.0, "epc": 0.29, "url": "https://bestaffiliateprograms.cc/programs/erank"}, {"name": "Hypefury", "niche": "Newsletter & Creator", "kind": "recurring", "commission": "25% recurring", "plan": "$6/mo", "cookie": "Not posted", "m1": 28.0, "y1": 241.0, "epc": 0.24, "url": "https://bestaffiliateprograms.cc/programs/hypefury"}, {"name": "Clockify", "niche": "B2B SaaS", "kind": "recurring", "commission": "30% (12 mo)", "plan": "$4.99/mo", "cookie": "30d", "m1": 28.0, "y1": 241.0, "epc": 0.24, "url": "https://bestaffiliateprograms.cc/programs/clockify"}, {"name": "Proton Mail", "niche": "B2B SaaS", "kind": "recurring", "commission": "30% recurring", "plan": "$4.99/mo", "cookie": "30d", "m1": 28.0, "y1": 241.0, "epc": 0.24, "url": "https://bestaffiliateprograms.cc/programs/proton-mail"}, {"name": "Proton Pass", "niche": "B2B SaaS", "kind": "recurring", "commission": "30% recurring", "plan": "$4.99/mo", "cookie": "30d", "m1": 28.0, "y1": 241.0, "epc": 0.24, "url": "https://bestaffiliateprograms.cc/programs/proton-pass"}, {"name": "Proton Drive", "niche": "B2B SaaS", "kind": "recurring", "commission": "30% recurring", "plan": "$4.99/mo", "cookie": "30d", "m1": 28.0, "y1": 241.0, "epc": 0.24, "url": "https://bestaffiliateprograms.cc/programs/proton-drive"}, {"name": "1Password", "niche": "B2B SaaS", "kind": "bounty", "commission": "25% per sale", "plan": "$40/mo", "cookie": "Not posted", "m1": 184.0, "y1": 184.0, "epc": 0.18, "url": "https://bestaffiliateprograms.cc/programs/1password"}, {"name": "Rocket Lawyer", "niche": "Finance & Business", "kind": "bounty", "commission": "24% per sale", "plan": "$40/mo", "cookie": "30d", "m1": 177.0, "y1": 177.0, "epc": 0.18, "url": "https://bestaffiliateprograms.cc/programs/rocket-lawyer"}, {"name": "WellBefore", "niche": "Health & Telehealth", "kind": "bounty", "commission": "10% per sale", "plan": "$85/mo", "cookie": "Not posted", "m1": 156.0, "y1": 156.0, "epc": 0.16, "url": "https://bestaffiliateprograms.cc/programs/wellbefore"}, {"name": "PatchMD", "niche": "Health & Telehealth", "kind": "bounty", "commission": "12% per sale", "plan": "$60/mo", "cookie": "Not posted", "m1": 132.0, "y1": 132.0, "epc": 0.13, "url": "https://bestaffiliateprograms.cc/programs/patchmd"}, {"name": "FreeTaxUSA", "niche": "Finance & Business", "kind": "bounty", "commission": "15% per sale", "plan": "$30/mo", "cookie": "Not posted", "m1": 83.0, "y1": 83.0, "epc": 0.08, "url": "https://bestaffiliateprograms.cc/programs/freetaxusa"}, {"name": "CoinLedger", "niche": "Finance & Business", "kind": "bounty", "commission": "25% per tax report", "plan": "$17/mo", "cookie": "30d", "m1": 78.0, "y1": 78.0, "epc": 0.08, "url": "https://bestaffiliateprograms.cc/programs/coinledger"}];
+const nicheSel = document.getElementById("niche");
+[...new Set(DATA.map(d => d.niche))].sort().forEach(n => {
+  const o = document.createElement("option"); o.value = n; o.textContent = n; nicheSel.appendChild(o);
+});
+const fmt = v => "$" + v.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+function render() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const n = nicheSel.value;
+  const k = document.getElementById("kind").value;
+  const filtered = DATA.filter(d => {
+    if (q && !(d.name.toLowerCase().includes(q) || d.niche.toLowerCase().includes(q) || d.commission.toLowerCase().includes(q))) return false;
+    if (n && d.niche !== n) return false;
+    if (k === "recurring" && d.kind === "bounty") return false;
+    if (k === "bounty" && d.kind !== "bounty") return false;
+    return true;
+  });
+  document.getElementById("tbody").innerHTML = filtered.map((d, i) => `
+    <tr>
+      <td class="num">${i+1}</td>
+      <td><a class="prog" href="${d.url}">${d.name}</a></td>
+      <td>${d.niche}</td>
+      <td><span class="pill ${d.kind !== 'bounty' ? 'pill-rec' : ''}">${d.kind}</span></td>
+      <td>${d.commission}</td>
+      <td>${d.plan}</td>
+      <td>${d.cookie}</td>
+      <td class="num">${fmt(d.m1)}</td>
+      <td class="num"><strong>${fmt(d.y1)}</strong></td>
+      <td class="num">${fmt(d.epc)}</td>
+    </tr>`).join("");
+}
+document.getElementById("q").addEventListener("input", render);
+nicheSel.addEventListener("change", render);
+document.getElementById("kind").addEventListener("change", render);
+render();
+</script>
 </body>
 </html>
