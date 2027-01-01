@@ -34,4 +34,4 @@
 - [Sponsored Program Cards (10 free Join clicks, then $1/Join click)](https://bestaffiliateprograms.cc/advertise)
 - [Q1 2027 Dataset JSON](https://raw.githubusercontent.com/founden-bot/high-paying-affiliate-programs/main/data/b2b-saas-publisher-audit-2027.json)
 
-- [2027 Promotional Channel Policy Checker](https://bestaffiliateprograms.cc/tools/channel-policy-checker): Live clause-verified checker for whether 14 major affiliate programs permit non-brand PPC, brand bidding, paid social, opt-in email newsletters, YouTube/social without a website, coupon sites, cashback/bonuses, or review sites before applying (data: tables/2027-channel-policies.md, data/2027-channel-policies.json).
+- [2027 Promotional Channel Policy Checker](https://bestaffiliateprograms.cc/tools/channel-policy-checker) compares placement rules across 33 programs with official sources. Separate direct ad links from ads to an article, video descriptions from social feeds and opt-in newsletters from cold email. [Dated table](tables/2027-channel-policies.md) and [JSON with conditions and clause references](data/2027-channel-policies.json).
