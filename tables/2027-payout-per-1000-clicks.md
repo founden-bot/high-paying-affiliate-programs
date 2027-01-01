@@ -1,8 +1,8 @@
-# 2027 Realistic 12-Month Affiliate Payout per 1,000 Clicks (111 Verified Programs)
+# 2027 Realistic 12-Month Affiliate Payout per 1,000 Clicks (119 Verified Programs)
 
 Interactive estimator: **[BestAffiliatePrograms.cc Affiliate Earnings Estimator](https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator)**
 
-Built for **newsletter operators, YouTubers, niche publishers, and indie SaaS reviewers** planning 2027 monetization. Compares **111 source-verified active affiliate programs** (82 recurring/hybrid, 29 one-time CPA) on a uniform 1,000-click cohort.
+Built for **newsletter operators, YouTubers, niche publishers, and indie SaaS reviewers** planning 2027 monetization. Compares **119 source-verified active affiliate programs** (90 recurring/hybrid, 29 one-time CPA) on a uniform 1,000-click cohort.
 
 ## Baseline Model Assumptions
 
@@ -88,7 +88,7 @@ Built for **newsletter operators, YouTubers, niche publishers, and indie SaaS re
 | 2 | [Reditus](https://bestaffiliateprograms.cc/affiliate-software/reditus-pricing?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | 30% recurring | recurring | Not posted | $546 | **$4,773** |
 | 3 | [FirstPromoter](https://bestaffiliateprograms.cc/programs/firstpromoter?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | 25%-35% (12 mo) | recurring | 120d | $455 | **$3,978** |
 
-## Full Dataset (111 Verified Programs)
+## Full Dataset (119 Verified Programs)
 
 Download CSV: [tables/2027-payout-per-1000-clicks.csv](./2027-payout-per-1000-clicks.csv)
 
@@ -119,6 +119,7 @@ Download CSV: [tables/2027-payout-per-1000-clicks.csv](./2027-payout-per-1000-cl
 | [HealthRX](https://bestaffiliateprograms.cc/programs/healthrx?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Health & Telehealth | $100 first + 10% (mo 2-7) | hybrid | Not posted | $25 | 14 days after the sale | $1,840 | $3,181 |
 | [Joiin](https://bestaffiliateprograms.cc/programs/joiin?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Finance & Business | 40% (12 mo) | recurring | 90d | Unstated | Unstated | $361 | $3,150 |
 | [Snov.io](https://bestaffiliateprograms.cc/programs/snov-io?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | B2B SaaS | 40% lifetime | recurring | Not posted | Unstated | Unstated | $361 | $3,150 |
+| [SocialPost.ai](https://bestaffiliateprograms.cc/programs/socialpost-ai?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Newsletter & Creator | 40% (12 mo) | recurring | 90d | $50 | 30 days after the sale | $361 | $3,150 |
 | [SE Ranking](https://bestaffiliateprograms.cc/programs/se-ranking?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | SEO & Content | 30% lifetime | recurring | 120d | $50 | Unstated | $359 | $3,134 |
 | [Kit](https://bestaffiliateprograms.cc/programs/convertkit?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Newsletter & Creator | 50% (12 mo) | recurring | 90d | Unstated | Unstated | $359 | $3,134 |
 | [SendOwl](https://bestaffiliateprograms.cc/programs/sendowl?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Newsletter & Creator | 50% (12 mo) | recurring | 90d | Unstated | Unstated | $359 | $3,134 |
@@ -140,6 +141,7 @@ Download CSV: [tables/2027-payout-per-1000-clicks.csv](./2027-payout-per-1000-cl
 | [Chatbase](https://bestaffiliateprograms.cc/programs/chatbase?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | AI & Video Tools | 30% (12 mo) | recurring | Not posted | Unstated | Unstated | $221 | $1,929 |
 | [Post Affiliate Pro](https://bestaffiliateprograms.cc/programs/post-affiliate-pro?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Affiliate Software | 10% to 30% of net sales | recurring | 90d | $250 | Unstated | $218 | $1,907 |
 | [Marblism](https://bestaffiliateprograms.cc/programs/marblism?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | AI & Video Tools | 30% lifetime | recurring | Not posted | $50 | 30 days after the month ends | $215 | $1,880 |
+| [ChatSEO](https://bestaffiliateprograms.cc/programs/chatseo?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | SEO & Content | 30% lifetime | recurring | 90d | Unstated | Unstated | $215 | $1,880 |
 | [Refgrow](https://bestaffiliateprograms.cc/programs/refgrow?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Affiliate Software | 40% lifetime | recurring | 30d | $10 | 15 days after the sale | $213 | $1,864 |
 | [Keyword Insights](https://bestaffiliateprograms.cc/programs/keyword-insights-affiliate?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | SEO & Content | 20% recurring | recurring | 60d | $100 | 15 days after the month ends | $213 | $1,864 |
 | [GreenGeeks](https://bestaffiliateprograms.cc/programs/greengeeks?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Web Hosting & WP | $50 to $100 per sale by month | bounty | Not posted | Unstated | Unstated | $1,840 | $1,840 |
@@ -158,6 +160,7 @@ Download CSV: [tables/2027-payout-per-1000-clicks.csv](./2027-payout-per-1000-cl
 | [Syllaby](https://bestaffiliateprograms.cc/programs/syllaby?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | AI & Video Tools | 30% lifetime | recurring | 60d | $50 | Unstated | $160 | $1,398 |
 | [PostOnce](https://bestaffiliateprograms.cc/programs/postonce?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Newsletter & Creator | 30% lifetime | recurring | 90d | No minimum | 30 days after the sale | $160 | $1,398 |
 | [Ocoya](https://bestaffiliateprograms.cc/programs/ocoya?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | AI & Video Tools | 30% (12 mo) | recurring | 60d | Unstated | Unstated | $160 | $1,398 |
+| [RivalBrief](https://bestaffiliateprograms.cc/programs/rivalbrief?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | B2B SaaS | 30% (12 mo) | recurring | 60d | $50 | 30 days after the sale | $160 | $1,398 |
 | [hosting.com](https://bestaffiliateprograms.cc/programs/a2-hosting?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Web Hosting & WP | 50% first invoice, up to $400 | bounty | Not posted | $100 | Unstated | $1,380 | $1,380 |
 | [WordPress.com](https://bestaffiliateprograms.cc/programs/automattic?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Web Hosting & WP | Up to 100% on hosting, capped at $300 | bounty | 30d | Unstated | Unstated | $1,380 | $1,380 |
 | [DreamHost](https://bestaffiliateprograms.cc/programs/dreamhost?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Web Hosting & WP | Web Hosting Growth, annual | bounty | Not posted | No minimum | 97 days after the sale | $1,288 | $1,288 |
@@ -172,9 +175,11 @@ Download CSV: [tables/2027-payout-per-1000-clicks.csv](./2027-payout-per-1000-cl
 | [Keysearch](https://bestaffiliateprograms.cc/programs/keysearch-affiliate?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | SEO & Content | 30% lifetime | recurring | Not posted | Unstated | Unstated | $132 | $1,157 |
 | [Clear Formation](https://bestaffiliateprograms.cc/programs/clear-formation?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Finance & Business | 30% per order | bounty | 30d | Unstated | Unstated | $1,104 | $1,104 |
 | [Hostinger](https://bestaffiliateprograms.cc/programs/hostinger?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Web Hosting & WP | 40% base per sale | bounty | 30d | $100 | Unstated | $1,056 | $1,056 |
+| [Speak AI](https://bestaffiliateprograms.cc/programs/speak-ai?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | AI & Video Tools | 25% (12 mo) | recurring | 90d | Unstated | Unstated | $115 | $1,004 |
 | [LowFruits](https://bestaffiliateprograms.cc/programs/lowfruits?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | SEO & Content | 20% recurring | recurring | 30d | Unstated | Unstated | $110 | $961 |
 | [UptimeRobot](https://bestaffiliateprograms.cc/programs/uptimerobot?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | B2B SaaS | 20% lifetime | recurring | 30d | $100 | Unstated | $107 | $932 |
 | [Tidio](https://bestaffiliateprograms.cc/programs/tidio?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | B2B SaaS | 20% (24 mo) | recurring | Not posted | Unstated | Unstated | $107 | $932 |
+| [Audiorista](https://bestaffiliateprograms.cc/programs/audiorista?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Newsletter & Creator | 20% (12 mo) | recurring | 60d | $100 | 30 days after the month ends | $107 | $932 |
 | [Cloudways](https://bestaffiliateprograms.cc/programs/cloudways?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Web Hosting & WP | $50 CPA | bounty | 90d | Unstated | Unstated | $920 | $920 |
 | [InterServer](https://bestaffiliateprograms.cc/programs/interserver?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Web Hosting & WP | 80% of first 90 days, up to $300 | bounty | 90d | Unstated | Unstated | $883 | $883 |
 | [Fireflies.ai](https://bestaffiliateprograms.cc/programs/fireflies-ai?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | AI & Video Tools | 30% (12 mo) | recurring | 90d | $50 | Unstated | $99 | $868 |
@@ -192,6 +197,7 @@ Download CSV: [tables/2027-payout-per-1000-clicks.csv](./2027-payout-per-1000-cl
 | [ShipStation](https://bestaffiliateprograms.cc/programs/shipstation?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Finance & Business | $28-$320 CPA | bounty | 30d | Unstated | Unstated | $515 | $515 |
 | [Elementor](https://bestaffiliateprograms.cc/programs/elementor?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Newsletter & Creator | 45% to 55% first purchase | bounty | 45d | $200 | 30 days after the sale | $489 | $489 |
 | [Aqua Voice](https://bestaffiliateprograms.cc/programs/aqua-voice?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | AI & Video Tools | 25% (12 mo) | recurring | Not posted | Unstated | Unstated | $55 | $482 |
+| [GetMySocial](https://bestaffiliateprograms.cc/programs/getmysocial?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Newsletter & Creator | 40% (12 mo) | recurring | Not posted | No minimum | Unstated | $52 | $450 |
 | [EmailOctopus](https://bestaffiliateprograms.cc/programs/emailoctopus?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Newsletter & Creator | 30% (12 mo) | recurring | 31d | $50 | 30 days after the month ends | $50 | $434 |
 | [Hostwinds](https://bestaffiliateprograms.cc/programs/hostwinds?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Web Hosting & WP | 10% recurring | recurring | Not posted | $100 | Unstated | $46 | $402 |
 | [WebsitePolicies](https://bestaffiliateprograms.cc/programs/websitepolicies?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | B2B SaaS | 30% lifetime | recurring | 90d | No minimum | Unstated | $44 | $386 |
@@ -199,6 +205,8 @@ Download CSV: [tables/2027-payout-per-1000-clicks.csv](./2027-payout-per-1000-cl
 | [Hypefury](https://bestaffiliateprograms.cc/programs/hypefury?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Newsletter & Creator | 25% recurring | recurring | Not posted | Unstated | Unstated | $28 | $241 |
 | [Clockify](https://bestaffiliateprograms.cc/programs/clockify?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | B2B SaaS | 30% (12 mo) | recurring | 30d | Unstated | Unstated | $28 | $241 |
 | [Proton Mail](https://bestaffiliateprograms.cc/programs/proton-mail?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | B2B SaaS | 30% recurring | recurring | 30d | $100 | Unstated | $28 | $241 |
+| [Proton Pass](https://bestaffiliateprograms.cc/programs/proton-pass?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | B2B SaaS | 30% recurring | recurring | 30d | $100 | Unstated | $28 | $241 |
+| [Proton Drive](https://bestaffiliateprograms.cc/programs/proton-drive?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | B2B SaaS | 30% recurring | recurring | 30d | $100 | Unstated | $28 | $241 |
 | [1Password](https://bestaffiliateprograms.cc/programs/1password?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | B2B SaaS | 25% per sale | bounty | Not posted | Unstated | Unstated | $184 | $184 |
 | [Rocket Lawyer](https://bestaffiliateprograms.cc/programs/rocket-lawyer?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Finance & Business | 24% per sale | bounty | 30d | Unstated | Unstated | $177 | $177 |
 | [WellBefore](https://bestaffiliateprograms.cc/programs/wellbefore?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator) | Health & Telehealth | 10% per sale | bounty | Not posted | Unstated | Unstated | $156 | $156 |
