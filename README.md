@@ -10,9 +10,9 @@ Source-verified commission rates, cookie windows, payout minimums, recurring str
 Every row is date-stamped (`lastVerified`) and traces to each brand's published affiliate page or network listing. Programs never pay to be listed or ranked. Any program run by the same operator as this directory is explicitly labelled `(same owner)`.
 
 
-## 2027 Realistic 12-Month Payout per 1,000 Clicks (104 Verified Programs)
+## 2027 Realistic 12-Month Payout per 1,000 Clicks (111 Verified Programs)
 
-Compare realistic 12-month payouts per 1,000 outbound clicks across **104 source-verified affiliate programs** (75 recurring/hybrid, 29 one-time CPA) modeling 2% click-to-paid conversion, 8% refund haircut, and 6% monthly churn:
+Compare realistic 12-month payouts per 1,000 outbound clicks across **111 source-verified affiliate programs** (82 recurring/hybrid, 29 one-time CPA) modeling 2% click-to-paid conversion, 8% refund haircut, and 6% monthly churn:
 
 - Interactive tool: **[Affiliate Earnings Estimator](https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?utm_source=github&utm_medium=open-data&utm_campaign=jan2027_estimator)**
 - Benchmark table: [tables/2027-payout-per-1000-clicks.md](tables/2027-payout-per-1000-clicks.md) | CSV: [tables/2027-payout-per-1000-clicks.csv](tables/2027-payout-per-1000-clicks.csv)
