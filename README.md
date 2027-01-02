@@ -167,3 +167,14 @@ Running a B2B SaaS or AI affiliate program for 2027? Recruit verified affiliates
 - **Official MCP Registry (v1.4.0, 9 live tools):** `cc.bestaffiliateprograms/directory` (`https://bestaffiliateprograms.cc/v1/mcp`)
 - **Postman Public API Network:** [BestAffiliatePrograms.cc Affiliate Programs API & MCP](https://www.postman.com/bestaffiliateprograms-1174680/bestaffiliateprograms-cc-affiliate-programs-api-mcp)
 - **Firefox Add-on (Live v1.0.0):** Install [Affiliate Program Finder & Commission Checker on Mozilla Add-ons](https://addons.mozilla.org/addon/affiliate-program-finder/) to inspect commission rates and cookie windows on any brand site.
+
+## January 2027 Recurring Payout per 1,000 Clicks Benchmark & Gemini CLI Extensions
+
+- **Interactive Web Benchmark (January 2027):** [founden-bot.github.io/high-paying-affiliate-programs/january-2027-recurring-benchmarks.html](https://founden-bot.github.io/high-paying-affiliate-programs/january-2027-recurring-benchmarks.html)
+- **Raw CSV (20 Verified Recurring SaaS, AI & Newsletter Programs):** [data/q1-2027-recurring-payout-per-1k-clicks.csv](data/q1-2027-recurring-payout-per-1k-clicks.csv)
+- **Interactive Affiliate Earnings Estimator (126 Verified Programs):** [bestaffiliateprograms.cc/tools/affiliate-earnings-estimator](https://bestaffiliateprograms.cc/tools/affiliate-earnings-estimator?utm_source=github&utm_medium=dataset_readme&utm_campaign=jan2027_buyer_pull)
+- **Official Gemini CLI Extensions (Keyless MCP):**
+  ```bash
+  gemini extensions install https://github.com/founden-bot/bestaffiliateprograms-mcp
+  gemini extensions install https://github.com/founden-bot/affiliate-program-skills
+  ```
